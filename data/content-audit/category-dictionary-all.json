@@ -1,0 +1,202 @@
+[
+  {
+    "key": "beverage",
+    "label": "Beverage",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 10558,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "myplate-food-archive",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "bowl",
+    "label": "Bowl",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 1,
+    "source_keys": [
+      "legacy-seed"
+    ]
+  },
+  {
+    "key": "bread",
+    "label": "Bread or pastry",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 5488,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "myplate-food-archive",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "breakfast",
+    "label": "Breakfast",
+    "kind": "meal",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 2924,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "myplate-food-archive",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "casserole",
+    "label": "Casserole or pie",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 2,
+    "source_keys": [
+      "legacy-seed"
+    ]
+  },
+  {
+    "key": "dessert",
+    "label": "Dessert",
+    "kind": "meal",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 12749,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "myplate-food-archive",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "dinner",
+    "label": "Dinner",
+    "kind": "meal",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 0,
+    "source_keys": []
+  },
+  {
+    "key": "dumpling",
+    "label": "Dumpling",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 104,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "lunch",
+    "label": "Lunch",
+    "kind": "meal",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 0,
+    "source_keys": []
+  },
+  {
+    "key": "main",
+    "label": "Main dish",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 10013,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "myplate-food-archive",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "pasta",
+    "label": "Pasta or noodles",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 296,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "myplate-food-archive",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "salad",
+    "label": "Salad",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 1379,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "myplate-food-archive",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "sauce",
+    "label": "Sauce or spread",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 5807,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "myplate-food-archive",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "side",
+    "label": "Side dish",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 2356,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "myplate-food-archive",
+      "open-recipe-archive-adambouhmad"
+    ]
+  },
+  {
+    "key": "snack",
+    "label": "Snack",
+    "kind": "meal",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 0,
+    "source_keys": []
+  },
+  {
+    "key": "soup",
+    "label": "Soup",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 7715,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "myplate-food-archive",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "wrap",
+    "label": "Wrap or sandwich",
+    "kind": "form",
+    "source": "target-taxonomy-proposal",
+    "observed_recipe_count": 4,
+    "source_keys": [
+      "legacy-seed"
+    ]
+  }
+]

@@ -44,7 +44,8 @@ Key variables:
 - `CORS_ORIGINS` (comma-separated)
 
 ## Local Development
-Prerequisite: Node.js `20.19.4` or newer. The repository pins the current baseline in `.nvmrc`.
+Prerequisite: Node.js `20.19.4` or newer and npm `10.8.2`. The repository pins the runtime
+baseline in `.nvmrc` and `package.json`.
 Run `npm run preflight` before installing or starting work.
 
 1. Start DB

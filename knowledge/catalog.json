@@ -91,8 +91,8 @@
       "wikiSlug": "RandoMeal--Governance--Agents",
       "status": "current",
       "authority": "canonical",
-      "summary": "Shared-baseline precedence, mandatory project instructions, design workflow, repository safety, selective knowledge retrieval, and the source-code comment prohibition.",
-      "tags": ["agents", "skill", "rules", "comments", "design anti slop", "агент", "правила", "комментарии"],
+      "summary": "Shared-baseline precedence, mandatory project instructions, SDD and TDD code workflow, pragmatic Linus Torvalds and SOLID engineering doctrine, design workflow, repository safety, selective knowledge retrieval, and the source-code comment prohibition.",
+      "tags": ["agents", "skill", "rules", "comments", "design anti slop", "sdd", "tdd", "solid", "specification-driven development", "test-driven development", "linus torvalds engineering", "агент", "правила", "комментарии"],
       "sources": ["AGENTS.md", ".agents/**", ".codex/**", "AI_CONTEXT.md"],
       "rules": [
         "Read and locally verify knowledge/general-ai-baseline.md before planning or coding, then use repository sources and the generated local project Wiki for project facts, nuances, contradictions, and technical contracts.",
@@ -102,6 +102,13 @@
         "Use the RandoMeal knowledge skill before code changes, reviews, architecture, data, API, QA, or design work.",
         "Use the design anti-slop skill before creating, reviewing, or changing user-facing design or UI.",
         "Use only the canonical Figma file key declared in design/figma-project.json and run the deny-by-default guard before every Figma MCP operation.",
+        "Every agent and subagent that writes or modifies code must use Specification-Driven Development and Test-Driven Development; SDD in this repository always means Specification-Driven Development.",
+        "Before production code, identify the governing source and establish scope, inputs, outputs, invariants, failure cases, compatibility constraints, and testable acceptance criteria; update the canonical specification first for new, ambiguous, or changed behavior, while avoiding ceremonial standalone documents for small changes already specified by accepted sources.",
+        "Map acceptance criteria to focused tests and follow Red-Green-Refactor: confirm the smallest relevant test fails for the expected reason, make the minimum production change that passes it, and refactor only while tests remain green.",
+        "Every automatable bug fix requires a regression test; when meaningful automation is impossible, record why and run the closest reproducible executable check instead of silently skipping verification.",
+        "Apply the technical Linus Torvalds engineering approach by choosing data structures that eliminate special cases, keeping control flow direct and nesting shallow, preferring small reviewable patches, preserving contracts unless a versioned change is approved, and surfacing errors instead of hiding them behind fallbacks; this never authorizes hostile review language.",
+        "Apply SOLID pragmatically as a design diagnostic: cohesive responsibilities, demonstrated extension seams, substitutability, narrow interfaces, and dependency inversion only at stable boundaries that need isolation; do not add speculative interfaces, classes, layers, factories, or patterns.",
+        "Resolve tradeoffs in this order: correctness and explicit contracts, compatibility, simplicity, testability, then maintainability; completion requires the specification, tests, implementation, and affected knowledge sources to agree and all narrow and relevant checks to pass after the final edit.",
         "Do not add source-code comments, TODO or FIXME notes, commented-out code, or explanatory blocks.",
         "Preserve unrelated dirty work and use additive database migrations.",
         "English is the default language for every project and all project artifacts; use another language within a project only when the user explicitly requests it.",
@@ -366,6 +373,57 @@
       ],
       "dependsOn": ["current-data-model"],
       "related": ["target-data-model", "catalog-ownership-current"],
+      "supersedes": [],
+      "supersededBy": []
+    },
+    {
+      "id": "content-audit-stage-3",
+      "title": "Stage 3 content audit and licensed intake",
+      "group": "Data",
+      "wikiSlug": "RandoMeal--Data--Content-Audit-Stage-3",
+      "status": "current-with-review-gate",
+      "authority": "current-repository-snapshot-and-source-provenance",
+      "summary": "Non-destructive seed export, quality audit, consolidated source-aware dictionaries, separate ordered recipe steps, per-recipe disposition, and source snapshots for legacy seed, Wikibooks, Adam Bouhmad, ForkRecipe, and the MyPlate index with source and license metadata.",
+      "tags": ["content audit", "recipes", "ingredients", "allergens", "units", "licenses", "контент-аудит", "лицензии"],
+      "sources": ["docs/content-audit-stage-3.md", "scripts/content-audit.mjs", "scripts/collect-wikibooks-recipes.mjs", "scripts/collect-open-recipe-sources.mjs", "scripts/collect-usda-recipe-sources.mjs", "scripts/consolidate-content-audit.mjs", "data/content-audit/**"],
+      "rules": [
+        "The seed export is a repository snapshot unless a live DATABASE_URL export is explicitly run.",
+        "Export and collection are non-destructive; no recipe is automatically published or deleted.",
+        "Unknown provenance, license, allergen, quantity, unit, nutrition, timing, and servings remain unknown.",
+        "External candidates retain source URL or repository record URL, revision or commit, license, attribution, and share-alike metadata; media requires separate license review.",
+        "Existing dishType labels remain usual, vegetarian, and vegan; source categories are preserved separately.",
+        "Every recipe receives migrate, fix, verify_human, or exclude disposition before normalized publication.",
+        "Adam Bouhmad historical records require historical safety, jurisdiction, source, and unit review; ForkRecipe ratio measurements require conversion before serving-based import.",
+        "Compressed candidate snapshots may be stored as JSON Lines gzip artifacts when the full corpus would be too large for a practical plain JSON file.",
+        "The consolidated audit must keep a separate ordered steps artifact for every recipe record; records unavailable under source licensing are marked not_collected rather than inferred.",
+        "The un-suffixed dictionaries describe the legacy seed export; the -all dictionaries consolidate legacy and collected external recipe observations without publishing them."
+      ],
+      "dependsOn": ["seed-content", "current-data-model", "target-data-model"],
+      "related": ["catalog-ownership-current"],
+      "supersedes": [],
+      "supersededBy": []
+    },
+    {
+      "id": "recipe-source-research",
+      "title": "Recipe source research and coverage matrix",
+      "group": "Data",
+      "wikiSlug": "RandoMeal--Data--Recipe-Source-Research",
+      "status": "current-with-review-gate",
+      "authority": "current-source-research-and-provenance-policy",
+      "summary": "Layered recipe-source strategy for broad cuisine and meal-form coverage, with record-level licensing, provenance, safety, media, and existing-label rules.",
+      "tags": ["recipe sources", "coverage", "provenance", "licenses", "content intake", "источники рецептов", "покрытие"],
+      "sources": ["docs/recipe-source-research.md", "data/content-audit/source-research.json", "data/content-audit/source-registry.json"],
+      "rules": [
+        "No single source is assumed to cover all cuisines, meal forms, dietary claims, historical periods, or drinks; use layered source intake.",
+        "Repository-level licenses do not automatically license every recipe record, adapted text, image, video, logo, or third-party link.",
+        "Every imported record retains a source URL or stable ID, retrieval/revision or content hash, record-level license evidence, attribution data, and share-alike status where applicable.",
+        "Map only explicit or human-verified diet claims to existing usual, vegetarian, and vegan labels; keep cuisine, culture, meal form, beverage, and source categories separate.",
+        "Use USDA FoodData Central only as CC0 nutrition and ingredient enrichment, not as a recipe-text corpus.",
+        "Treat TheMealDB and Recipe API as contract/runtime candidates, not as permission for bulk standalone caching under a free or restricted tier.",
+        "All new source candidates remain subject to migrate, fix, verify_human, or exclude disposition before publication."
+      ],
+      "dependsOn": ["content-audit-stage-3", "seed-content", "target-data-model"],
+      "related": ["product-strategy", "qa-strategy"],
       "supersedes": [],
       "supersededBy": []
     },
@@ -844,6 +902,28 @@
       "supersededBy": []
     },
     {
+      "id": "engineering-baseline-stage-3",
+      "title": "Stage 3 engineering baseline",
+      "group": "Delivery and Operations",
+      "wikiSlug": "RandoMeal--Delivery--Engineering-Baseline-Stage-3",
+      "status": "current",
+      "authority": "current-code-and-measured-snapshot",
+      "summary": "Versioned before-state evidence for runtime policy, clean checkout, CI, build and test health, coverage, synthetic API latency, mobile state, deployment topology and database recovery gaps before product redesign.",
+      "tags": ["stage 3", "engineering baseline", "runtime", "coverage", "latency", "recovery", "baseline", "инженерный baseline"],
+      "sources": ["docs/engineering-baseline-stage-3.md", "package.json", ".nvmrc", ".npmrc", "scripts/check-node-version.mjs", "scripts/check-node-version.spec.mjs", ".github/workflows/ci.yml", "apps/api/package.json", "apps/mobile/package.json", "apps/api/test/**", "apps/mobile/App.test.tsx"],
+      "rules": [
+        "Treat the dated measurements as a before-state snapshot and rerun them after toolchain or infrastructure changes.",
+        "The repository policy is Node 20.19.4 or newer with npm 10.8.2; preflight must reject both Node and package-manager mismatches.",
+        "A clean checkout must generate Prisma Client and build the shared contracts package before API build or tests.",
+        "Skipped database, live contract, device, latency and recovery checks are not release evidence.",
+        "Baseline work is additive and must preserve current user flow, API behavior, schema and stored data."
+      ],
+      "dependsOn": ["workspace-tooling", "ci-quality", "local-infrastructure", "production-infrastructure"],
+      "related": ["current-vs-target", "api-legacy-surface", "mobile-shell-current", "qa-strategy"],
+      "supersedes": [],
+      "supersededBy": []
+    },
+    {
       "id": "legacy-documentation-map",
       "title": "Legacy and contradictory documentation map",
       "group": "Legacy Reference",
@@ -888,6 +968,13 @@
       "required": ["agent-governance", "qa-strategy"]
     },
     {
+      "id": "content-audit-change",
+      "terms": ["content audit", "recipes", "ingredients", "allergens", "units", "licenses", "контент", "рецепты", "лицензии"],
+      "paths": ["data/content-audit/**", "scripts/content-audit.mjs", "scripts/collect-wikibooks-recipes.mjs", "scripts/collect-open-recipe-sources.mjs", "docs/content-audit-stage-3.md", "docs/recipe-source-research.md"],
+      "nodes": ["content-audit-stage-3", "recipe-source-research", "seed-content", "target-data-model"],
+      "required": ["agent-governance", "qa-strategy"]
+    },
+    {
       "id": "mobile-change",
       "terms": ["mobile", "expo", "react native", "screen", "component", "мобилка", "экран", "компонент"],
       "paths": ["apps/mobile/**"],
@@ -919,7 +1006,7 @@
       "id": "delivery-change",
       "terms": ["ci", "deploy", "release", "docker", "workflow", "деплой", "релиз", "пайплайн"],
       "paths": [".github/**", "docker-compose*.yml", "scripts/**", "docs/deployment-oracle.md"],
-      "nodes": ["ci-quality", "production-infrastructure", "workspace-tooling", "delivery-roadmap"],
+      "nodes": ["ci-quality", "engineering-baseline-stage-3", "production-infrastructure", "workspace-tooling", "delivery-roadmap"],
       "required": ["agent-governance", "qa-strategy"]
     },
     {

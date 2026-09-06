@@ -1,0 +1,137 @@
+{
+  "generated_at": "2026-08-28T01:36:22.265Z",
+  "source_snapshot_hash": "69e22d1517d35e62f4e423484f93f4f9c9fae1ee54001310601f819d51ecaea0",
+  "recipe_count": 58904,
+  "full_recipe_count": 57832,
+  "not_collected_recipe_count": 1072,
+  "missing_step_recipe_count": 0,
+  "ingredient_occurrence_count": 412518,
+  "step_count": 325752,
+  "duplicate_recipe_id_count": 0,
+  "source_recipe_counts": {
+    "legacy-seed": 34,
+    "wikibooks-cookbook": 2040,
+    "forkrecipe-recipes": 915,
+    "open-recipe-archive-adambouhmad": 54843,
+    "myplate-food-archive": 1072
+  },
+  "source_disposition_counts": {
+    "legacy-seed": {
+      "verify_human": 34
+    },
+    "wikibooks-cookbook": {
+      "verify_human": 2040
+    },
+    "forkrecipe-recipes": {
+      "verify_human": 915
+    },
+    "open-recipe-archive-adambouhmad": {
+      "verify_human": 54843
+    },
+    "myplate-food-archive": {
+      "verify_human": 1072
+    }
+  },
+  "source_step_counts": {
+    "legacy-seed": 404,
+    "wikibooks-cookbook": 12884,
+    "forkrecipe-recipes": 3605,
+    "open-recipe-archive-adambouhmad": 308859,
+    "myplate-food-archive": 0
+  },
+  "source_step_status_counts": {
+    "legacy-seed": {
+      "full": 34
+    },
+    "wikibooks-cookbook": {
+      "full": 2040
+    },
+    "forkrecipe-recipes": {
+      "full": 915
+    },
+    "open-recipe-archive-adambouhmad": {
+      "full": 54843
+    },
+    "myplate-food-archive": {
+      "not_collected": 1072
+    }
+  },
+  "source_category_counts": {
+    "legacy-seed": {
+      "bowl": 1,
+      "wrap": 4,
+      "side": 5,
+      "main": 15,
+      "soup": 2,
+      "pasta": 3,
+      "casserole": 2,
+      "dumpling": 2
+    },
+    "wikibooks-cookbook": {
+      "main": 1031,
+      "dessert": 395,
+      "beverage": 108,
+      "salad": 70,
+      "sauce": 202,
+      "pasta": 95,
+      "soup": 225,
+      "dumpling": 23,
+      "bread": 225,
+      "breakfast": 56
+    },
+    "forkrecipe-recipes": {
+      "breakfast": 37,
+      "main": 278,
+      "sauce": 133,
+      "dessert": 122,
+      "beverage": 48,
+      "side": 114,
+      "pasta": 34,
+      "bread": 51,
+      "soup": 78,
+      "salad": 17,
+      "dumpling": 3
+    },
+    "open-recipe-archive-adambouhmad": {
+      "dessert": 12188,
+      "sauce": 5375,
+      "bread": 5183,
+      "side": 2061,
+      "soup": 7324,
+      "beverage": 10386,
+      "main": 8171,
+      "breakfast": 2799,
+      "salad": 1156,
+      "dumpling": 76,
+      "pasta": 124
+    },
+    "myplate-food-archive": {
+      "main": 518,
+      "salad": 136,
+      "dessert": 44,
+      "soup": 86,
+      "beverage": 16,
+      "breakfast": 32,
+      "sauce": 97,
+      "side": 176,
+      "bread": 29,
+      "pasta": 40
+    }
+  },
+  "disposition_counts": {
+    "verify_human": 58904
+  },
+  "step_artifact": "all-recipe-steps.jsonl.gz",
+  "dictionary_artifacts": {
+    "ingredients": "ingredient-dictionary-all.json",
+    "allergens": "allergen-dictionary-all.json",
+    "units": "unit-dictionary-all.json",
+    "categories": "category-dictionary-all.json"
+  },
+  "limitations": [
+    "MyPlate.food records are represented as index-only because full-record bulk mirroring requires a license; their steps have step_status not_collected.",
+    "Allergen matches and diet labels remain review candidates, not publication approval.",
+    "Categories are normalized product facets; source category labels remain attached to audit records."
+  ],
+  "audit_artifact": "all-recipe-audit.json"
+}

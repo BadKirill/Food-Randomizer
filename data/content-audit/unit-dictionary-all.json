@@ -1,0 +1,255 @@
+[
+  {
+    "key": "cup",
+    "label": "cup",
+    "dimension": "volume",
+    "allowed_for_import": true,
+    "observed_recipe_count": 7729,
+    "observed_occurrence_count": 14822,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "fl_oz",
+    "label": "fluid ounce",
+    "dimension": "volume",
+    "allowed_for_import": true,
+    "observed_recipe_count": 7,
+    "observed_occurrence_count": 9,
+    "source_keys": [
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "g",
+    "label": "gram",
+    "dimension": "mass",
+    "allowed_for_import": true,
+    "observed_recipe_count": 3168,
+    "observed_occurrence_count": 8348,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "gallon",
+    "label": "gallon",
+    "dimension": "historical_volume",
+    "allowed_for_import": false,
+    "observed_recipe_count": 242,
+    "observed_occurrence_count": 269,
+    "source_keys": [
+      "open-recipe-archive-adambouhmad"
+    ]
+  },
+  {
+    "key": "glass",
+    "label": "glass",
+    "dimension": "qualitative_volume",
+    "allowed_for_import": false,
+    "observed_recipe_count": 1260,
+    "observed_occurrence_count": 1432,
+    "source_keys": [
+      "open-recipe-archive-adambouhmad"
+    ]
+  },
+  {
+    "key": "kg",
+    "label": "kilogram",
+    "dimension": "mass",
+    "allowed_for_import": true,
+    "observed_recipe_count": 1647,
+    "observed_occurrence_count": 1994,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "l",
+    "label": "litre",
+    "dimension": "volume",
+    "allowed_for_import": true,
+    "observed_recipe_count": 3083,
+    "observed_occurrence_count": 3786,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "lb",
+    "label": "pound",
+    "dimension": "mass",
+    "allowed_for_import": true,
+    "observed_recipe_count": 7482,
+    "observed_occurrence_count": 12005,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "ml",
+    "label": "millilitre",
+    "dimension": "volume",
+    "allowed_for_import": true,
+    "observed_recipe_count": 448,
+    "observed_occurrence_count": 855,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "oz",
+    "label": "ounce",
+    "dimension": "mass",
+    "allowed_for_import": true,
+    "observed_recipe_count": 3929,
+    "observed_occurrence_count": 6110,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "parts",
+    "label": "parts",
+    "dimension": "ratio",
+    "allowed_for_import": false,
+    "observed_recipe_count": 796,
+    "observed_occurrence_count": 3771,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad"
+    ]
+  },
+  {
+    "key": "percent",
+    "label": "percent",
+    "dimension": "ratio",
+    "allowed_for_import": false,
+    "observed_recipe_count": 62,
+    "observed_occurrence_count": 435,
+    "source_keys": [
+      "forkrecipe-recipes"
+    ]
+  },
+  {
+    "key": "piece",
+    "label": "piece",
+    "dimension": "count",
+    "allowed_for_import": true,
+    "observed_recipe_count": 8515,
+    "observed_occurrence_count": 10743,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "pinch",
+    "label": "pinch",
+    "dimension": "count",
+    "allowed_for_import": true,
+    "observed_recipe_count": 1199,
+    "observed_occurrence_count": 1281,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "pint",
+    "label": "pint",
+    "dimension": "historical_volume",
+    "allowed_for_import": false,
+    "observed_recipe_count": 3463,
+    "observed_occurrence_count": 4089,
+    "source_keys": [
+      "open-recipe-archive-adambouhmad"
+    ]
+  },
+  {
+    "key": "quart",
+    "label": "quart",
+    "dimension": "historical_volume",
+    "allowed_for_import": false,
+    "observed_recipe_count": 2855,
+    "observed_occurrence_count": 3293,
+    "source_keys": [
+      "open-recipe-archive-adambouhmad"
+    ]
+  },
+  {
+    "key": "serving",
+    "label": "serving",
+    "dimension": "count",
+    "allowed_for_import": true,
+    "observed_recipe_count": 0,
+    "observed_occurrence_count": 0,
+    "source_keys": []
+  },
+  {
+    "key": "tbsp",
+    "label": "tablespoon",
+    "dimension": "volume",
+    "allowed_for_import": true,
+    "observed_recipe_count": 8850,
+    "observed_occurrence_count": 15194,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "to_taste",
+    "label": "to taste",
+    "dimension": "qualitative",
+    "allowed_for_import": true,
+    "observed_recipe_count": 0,
+    "observed_occurrence_count": 0,
+    "source_keys": []
+  },
+  {
+    "key": "tsp",
+    "label": "teaspoon",
+    "dimension": "volume",
+    "allowed_for_import": true,
+    "observed_recipe_count": 5734,
+    "observed_occurrence_count": 9511,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "unparsed",
+    "label": "Unparsed or missing",
+    "dimension": "unknown",
+    "allowed_for_import": false,
+    "observed_recipe_count": 56028,
+    "observed_occurrence_count": 314571,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  }
+]

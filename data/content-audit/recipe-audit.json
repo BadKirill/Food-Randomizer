@@ -1,0 +1,1497 @@
+[
+  {
+    "id": "seed-0001",
+    "name": "Rice Bowl with Tofu, Vegetables, and Teriyaki Sauce",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "bowl"
+    ],
+    "ingredient_count": 6,
+    "step_count": 15,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "sesame"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "sesame"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0002",
+    "name": "Vegan Shawarma with Falafel/Tofu and Vegetables",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "wrap"
+    ],
+    "ingredient_count": 6,
+    "step_count": 11,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "cereals_with_gluten",
+          "soya"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "cereals_with_gluten",
+      "soya"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0003",
+    "name": "Fried Rice with Vegetables and Tofu",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "side"
+    ],
+    "ingredient_count": 5,
+    "step_count": 13,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "peanuts"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "peanuts"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0004",
+    "name": "Baked Potatoes with Mushrooms, Tofu, and Garlic Sauce",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "side"
+    ],
+    "ingredient_count": 5,
+    "step_count": 14,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "milk"
+        ]
+      },
+      {
+        "code": "dietary_claim_needs_ingredient_verification",
+        "severity": "high"
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0005",
+    "name": "Toasts/Sandwiches with Hummus, Vegetables, and Tofu",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 5,
+    "step_count": 8,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "cereals_with_gluten",
+          "soya"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "cereals_with_gluten",
+      "soya"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0006",
+    "name": "Noodles with Tofu in Tomato Sauce",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 4,
+    "step_count": 14,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "cereals_with_gluten",
+          "soya"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "cereals_with_gluten",
+      "soya"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0007",
+    "name": "Tofu Syrniki with Fruits",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 4,
+    "step_count": 9,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "cereals_with_gluten",
+          "peanuts",
+          "milk"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "cereals_with_gluten",
+      "peanuts",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0008",
+    "name": "Solyanka",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "soup"
+    ],
+    "ingredient_count": 5,
+    "step_count": 14,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "milk"
+        ]
+      },
+      {
+        "code": "dietary_claim_needs_ingredient_verification",
+        "severity": "high"
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0009",
+    "name": "Asian-Style Noodles with Tofu",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 4,
+    "step_count": 13,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "cereals_with_gluten",
+          "soya",
+          "sesame",
+          "peanuts"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "cereals_with_gluten",
+      "soya",
+      "sesame",
+      "peanuts"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0010",
+    "name": "Lentils with Vegetables",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "side"
+    ],
+    "ingredient_count": 4,
+    "step_count": 14,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0011",
+    "name": "Lentil Patties in Burger Buns with Vegetable Salad and Mayo",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "wrap"
+    ],
+    "ingredient_count": 5,
+    "step_count": 13,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "milk",
+          "mustard"
+        ]
+      },
+      {
+        "code": "dietary_claim_needs_ingredient_verification",
+        "severity": "high"
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "milk",
+      "mustard"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0012",
+    "name": "Falafel with Vegetables",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 4,
+    "step_count": 10,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "sesame",
+          "cereals_with_gluten"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "sesame",
+      "cereals_with_gluten"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0013",
+    "name": "Stuffed Bell Peppers",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 4,
+    "step_count": 12,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0014",
+    "name": "Vegan Pizzas",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 4,
+    "step_count": 8,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "milk",
+          "soya"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "milk",
+      "soya"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0015",
+    "name": "Tacos/Burritos with Soy Mince",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 4,
+    "step_count": 11,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0016",
+    "name": "Lasagna with Soy Mince",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "pasta"
+    ],
+    "ingredient_count": 4,
+    "step_count": 14,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "cereals_with_gluten",
+          "soya",
+          "milk"
+        ]
+      },
+      {
+        "code": "dietary_claim_needs_ingredient_verification",
+        "severity": "high"
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "cereals_with_gluten",
+      "soya",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0017",
+    "name": "Vegan Navy-Style Pasta",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "pasta"
+    ],
+    "ingredient_count": 3,
+    "step_count": 13,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "cereals_with_gluten",
+          "soya",
+          "milk"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "cereals_with_gluten",
+      "soya",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0018",
+    "name": "Nachos with Soy Mince and Vegetables",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 4,
+    "step_count": 9,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "milk"
+        ]
+      },
+      {
+        "code": "dietary_claim_needs_ingredient_verification",
+        "severity": "high"
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0019",
+    "name": "Vegan Burgers with Soy Mince Patties",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 4,
+    "step_count": 11,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "milk"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0020",
+    "name": "Cabbage Rolls with Rice and Soy Mince",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "side"
+    ],
+    "ingredient_count": 4,
+    "step_count": 12,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "milk"
+        ]
+      },
+      {
+        "code": "dietary_claim_needs_ingredient_verification",
+        "severity": "high"
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0021",
+    "name": "Stuffed Eggplants or Zucchini",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 3,
+    "step_count": 11,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "milk"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0022",
+    "name": "Chili sin Carne with Beans",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "soup"
+    ],
+    "ingredient_count": 4,
+    "step_count": 10,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0023",
+    "name": "Potato and Soy Mince Casserole",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "casserole"
+    ],
+    "ingredient_count": 4,
+    "step_count": 12,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "milk"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0024",
+    "name": "Wok-Style Rice with Soy Mince and Vegetables",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "side"
+    ],
+    "ingredient_count": 4,
+    "step_count": 11,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "sesame"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "sesame"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0025",
+    "name": "Pita/Lavash with Soy Mince and Vegetables",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "wrap"
+    ],
+    "ingredient_count": 4,
+    "step_count": 12,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "cereals_with_gluten",
+          "soya"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "cereals_with_gluten",
+      "soya"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0026",
+    "name": "Vegan Meatballs in Tomato Sauce",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 3,
+    "step_count": 10,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "cereals_with_gluten",
+          "milk"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "cereals_with_gluten",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0027",
+    "name": "Puff Pastries or Samsa with Soy Mince",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "dumpling"
+    ],
+    "ingredient_count": 3,
+    "step_count": 12,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "cereals_with_gluten",
+          "soya",
+          "sesame"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "cereals_with_gluten",
+      "soya",
+      "sesame"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0028",
+    "name": "Fried Dumplings/Gyoza with Soy Mince and Cabbage",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "dumpling"
+    ],
+    "ingredient_count": 4,
+    "step_count": 13,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "cereals_with_gluten",
+          "soya",
+          "sesame"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "cereals_with_gluten",
+      "soya",
+      "sesame"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0029",
+    "name": "Shakshuka-Style Tomato Skillet with Soy Mince and Tofu",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 4,
+    "step_count": 11,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "cereals_with_gluten"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "cereals_with_gluten"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0030",
+    "name": "Vegan Sloppy Joe",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 4,
+    "step_count": 10,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "milk"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0031",
+    "name": "Stuffed Mushrooms",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "main"
+    ],
+    "ingredient_count": 3,
+    "step_count": 11,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "milk",
+          "cereals_with_gluten"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "milk",
+      "cereals_with_gluten"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0032",
+    "name": "Quesadilla with Soy Mince and Vegan Cheese",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "wrap"
+    ],
+    "ingredient_count": 4,
+    "step_count": 12,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "cereals_with_gluten",
+          "soya",
+          "milk"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "cereals_with_gluten",
+      "soya",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0033",
+    "name": "Shepherd's Pie with Mashed Potato Topping",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "casserole"
+    ],
+    "ingredient_count": 3,
+    "step_count": 16,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "soya",
+          "milk"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "soya",
+      "milk"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  },
+  {
+    "id": "seed-0034",
+    "name": "Ramen/Udon with Fried Soy Mince and Mushrooms",
+    "existing_labels": [
+      "vegan"
+    ],
+    "categories": [
+      "pasta"
+    ],
+    "ingredient_count": 4,
+    "step_count": 15,
+    "flags": [
+      {
+        "code": "ingredient_amount_or_unit_missing",
+        "severity": "high"
+      },
+      {
+        "code": "ambiguous_ingredient_expression",
+        "severity": "high"
+      },
+      {
+        "code": "potential_allergens_unverified",
+        "severity": "high",
+        "details": [
+          "cereals_with_gluten",
+          "soya",
+          "eggs",
+          "sesame"
+        ]
+      },
+      {
+        "code": "source_or_license_not_recorded",
+        "severity": "high"
+      },
+      {
+        "code": "servings_time_nutrition_not_recorded",
+        "severity": "medium"
+      }
+    ],
+    "potential_allergen_keys": [
+      "cereals_with_gluten",
+      "soya",
+      "eggs",
+      "sesame"
+    ],
+    "disposition": "verify_human",
+    "confidence": "high_for_structural_findings_low_for_safety"
+  }
+]

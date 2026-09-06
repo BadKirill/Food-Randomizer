@@ -1,0 +1,171 @@
+{
+  "research_date": "2026-08-27",
+  "purpose": "Identify recipe and supporting data sources that maximize cuisine, meal-form, dietary, historical, and drinks coverage while preserving record-level provenance and licensing gates.",
+  "coverage_policy": {
+    "existing_label_enum": ["usual", "vegetarian", "vegan"],
+    "label_mapping": "Map only explicit source labels or human-verified dietary facts. Use usual when no vegetarian or vegan claim is explicitly verified. Never infer vegan or vegetarian status from a short ingredient-name scan.",
+    "source_categories": "Keep source categories, cuisine, culture, meal form, and dietary claims separate from the existing product label enum.",
+    "publication_gate": "A record needs a stable source URL or source identifier, record-level license evidence, attribution data where required, parseable ingredients and steps, unit normalization, allergen review, and human disposition before publication.",
+    "media_gate": "Recipe text rights do not transfer image, video, logo, or other media rights. Media is excluded unless separately licensed.",
+    "safety_gate": "Potential allergens, unsafe historical instructions, raw animal products, alcohol, and ambiguous ingredient substitutions remain verify_human until reviewed."
+  },
+  "priority_bands": {
+    "collected_now": ["wikibooks-cookbook", "open-recipe-archive-adambouhmad", "forkrecipe-recipes"],
+    "use_next": ["myplate-food-archive", "usda-myplate-kitchen", "usda-snap-ed", "project-gutenberg-cookbooks"],
+    "supporting_data": ["usda-fooddata-central"],
+    "paid_or_contract_only": ["themealdb", "recipe-api-com"],
+    "specialized_or_qa": ["open-recipe-archive-hochipants", "cocktail-recipe-database", "ara-research-corpus"],
+    "hold": ["recipe-dataset-epicurious"]
+  },
+  "sources": [
+    {
+      "key": "wikibooks-cookbook",
+      "coverage": "Broad community cookbook: mains, breakfast, desserts, soups, salads, breads, sauces, beverages, pasta, dumplings, and international dishes.",
+      "observed_scale": "3,825 recipe pages indexed; 2,040 structured candidates collected in the current snapshot.",
+      "format": "MediaWiki category index, page revision, wikitext, source categories.",
+      "license_finding": "Default text policy is CC BY-SA 4.0 or compatible, with page-level history and media exceptions.",
+      "label_fit": "Explicit vegan/vegetarian categories map to existing labels; all other candidates map to usual pending review.",
+      "quality_risk": "Community edits, incomplete units, missing steps, and unverified allergens.",
+      "decision": "collected_verify_human"
+    },
+    {
+      "key": "open-recipe-archive-adambouhmad",
+      "coverage": "Historical and regional breadth across 31 collections and more than 30 countries; useful for culture, cuisine, and legacy meal-form expansion.",
+      "observed_scale": "Repository advertises and the snapshot contains 54,843 recipes.",
+      "format": "Markdown and JSONL with source author, title, year, URL, culture, and license fields.",
+      "license_finding": "Repository describes a historical public-domain corpus plus labeled permissive supplements. License must be accepted per record; the repository Unlicense is not a blanket recipe-text license.",
+      "label_fit": "Preserve culture and cuisine tags; derive usual/vegetarian/vegan only from explicit record data or human review.",
+      "quality_risk": "Historical measurements, obsolete safety practices, and incomplete metadata require review.",
+      "decision": "collected_verify_human"
+    },
+    {
+      "key": "forkrecipe-recipes",
+      "coverage": "Structured modern recipe experiments with cuisine, category, flavor profile, and fork-lineage fields.",
+      "observed_scale": "916 recipe modules advertised; 915 recipe modules collected after excluding the loader/index file.",
+      "format": "JavaScript modules with structured ingredients, steps, and tags.",
+      "license_finding": "Recipe collection is published under CC BY-SA 4.0; attribution and share-alike obligations must travel with imported text and adaptations.",
+      "label_fit": "Use explicit tags and lineage; do not expand the product label enum.",
+      "quality_risk": "Smaller corpus and potential recipe-experiment bias; still needs allergen and unit checks.",
+      "decision": "collected_verify_human"
+    },
+    {
+      "key": "myplate-food-archive",
+      "coverage": "Complete indexed preservation of the MyPlate Kitchen recipe library with food-group, serving, nutrition, and multilingual archive metadata advertised by the independent archive.",
+      "observed_scale": "1,072 recipe records indexed in the archive ItemList; full records not copied because the API terms require a bulk license for mirroring.",
+      "format": "Static ItemList JSON-LD index plus a documented GET API for individual records.",
+      "license_finding": "The archive claims the underlying USDA recipes are public domain, while its cleaned data, translations, images, and bulk delivery have separate credit and licensing terms. Treat the archive as independent and not affiliated with USDA.",
+      "label_fit": "Index has no verified product diet labels; map all records to usual pending human review and preserve MyPlate food groups separately.",
+      "quality_risk": "Full ingredient, direction, serving, nutrition, and original-source fields require a licensed bulk export or approved USDA manifest; do not infer missing rights from the archive claim alone.",
+      "decision": "indexed_only_bulk_license_required"
+    },
+    {
+      "key": "usda-myplate-kitchen",
+      "coverage": "Healthy, budget-oriented US home cooking across food groups, family meals, sides, snacks, and desserts; useful for serving and nutrition metadata.",
+      "observed_scale": "USDA FNS describes MyPlate Kitchen as offering over a thousand recipes.",
+      "format": "HTML recipe pages and cookbooks/PDFs with servings, ingredients, directions, food-group mapping, and often nutrition.",
+      "license_finding": "USDA materials state MyPlate website content is public domain, but individual pages can identify external adapting sources; verify record ownership and rights, and exclude marks/images unless cleared.",
+      "label_fit": "Use only explicit diet claims or human review; MyPlate food groups are a separate taxonomy.",
+      "quality_risk": "Some pages are adaptations and current site content can change; preserve URL and retrieval hash.",
+      "decision": "use_next_after_record_level_rights_check"
+    },
+    {
+      "key": "usda-snap-ed",
+      "coverage": "Affordable, seasonal, family, and nutrition-education recipes, including partner and state collections.",
+      "observed_scale": "USDA portal describes hundreds of recipes and links partner sites.",
+      "format": "Portal links, HTML pages, and downloadable resources.",
+      "license_finding": "USDA-owned content can be public information, but partner content and linked sites have their own restrictions.",
+      "label_fit": "Keep partner program tags and nutrition education context separate from product labels.",
+      "quality_risk": "Mixed ownership and inconsistent review depth.",
+      "decision": "use_next_as_curated_partner_intake"
+    },
+    {
+      "key": "usda-fooddata-central",
+      "coverage": "Ingredient nutrient composition and food metadata across multiple USDA data types.",
+      "observed_scale": "Large government food-composition reference with regular updates.",
+      "format": "Search, downloads, and API-oriented food records.",
+      "license_finding": "USDA states FoodData Central data are public domain and published under CC0 1.0.",
+      "label_fit": "No recipe labels; enrich canonical ingredients and nutrition only.",
+      "quality_risk": "Matching recipe display ingredients to food records is an estimation task and must preserve uncertainty.",
+      "decision": "supporting_data"
+    },
+    {
+      "key": "project-gutenberg-cookbooks",
+      "coverage": "Historical cookbooks and regional/period recipes not represented in modern collections.",
+      "observed_scale": "Collection scale varies by search and ebook availability; no fixed recipe count used for planning.",
+      "format": "Ebooks and plain text requiring recipe extraction.",
+      "license_finding": "Each ebook may be public domain in the US or permissioned; Project Gutenberg policy does not make every item universally reusable.",
+      "label_fit": "Historical cuisine and period tags are separate; diet labels need human review.",
+      "quality_risk": "Obsolete ingredients, units, preservation, and cooking temperatures; high human-review load.",
+      "decision": "use_next_as_selective_historical_intake"
+    },
+    {
+      "key": "themealdb",
+      "coverage": "International meal categories and geographic areas through a recipe API.",
+      "observed_scale": "Not used as a bulk-count commitment until commercial access is selected.",
+      "format": "Official API with meal, category, area, ingredient, and image fields.",
+      "license_finding": "Terms distinguish development access from public app use, paid support, third-party content permission, and artwork attribution.",
+      "label_fit": "API categories and areas are source metadata; diet labels require explicit source facts or review.",
+      "quality_risk": "Contract, caching, third-party provenance, and media-rights dependencies.",
+      "decision": "paid_runtime_or_contract_only"
+    },
+    {
+      "key": "recipe-api-com",
+      "coverage": "Structured recipe and nutrition API for runtime lookup.",
+      "observed_scale": "Not treated as an import corpus.",
+      "format": "Commercial API with recipe, ingredient, instruction, and nutrition fields.",
+      "license_finding": "Terms prohibit bulk extraction into a standalone competing database without written agreement and restrict model training.",
+      "label_fit": "Runtime metadata only unless a written data license says otherwise.",
+      "quality_risk": "Vendor dependency, plan limits, and no portable ownership of a cached corpus.",
+      "decision": "runtime_api_only"
+    },
+    {
+      "key": "open-recipe-archive-hochipants",
+      "coverage": "Portable open JSON recipe catalog for a broad supplemental set.",
+      "observed_scale": "Repository presents a catalog but no scale commitment is used yet.",
+      "format": "JSON catalog with stable IDs and source links.",
+      "license_finding": "Repository claims CC0 for original data; linked or copied recipe text and images require record-level checks.",
+      "label_fit": "Map explicit labels only and preserve original source metadata.",
+      "quality_risk": "Low independent verification and possible mixed provenance.",
+      "decision": "low_priority_after_provenance_audit"
+    },
+    {
+      "key": "cocktail-recipe-database",
+      "coverage": "Cocktails and mixed drinks, filling a specialized beverage gap.",
+      "observed_scale": "25+ recipes advertised by the repository.",
+      "format": "JSON repository data.",
+      "license_finding": "MIT repository licensing is not sufficient evidence for every recipe or image; check records.",
+      "label_fit": "Beverage/cocktail category; alcohol flag is safety and age-policy metadata, not a diet label.",
+      "quality_risk": "Small corpus and unclear record-level provenance.",
+      "decision": "low_priority_specialized_supplement"
+    },
+    {
+      "key": "ara-research-corpus",
+      "coverage": "Small set of annotated recipes and cooking actions for parser, instruction, and QA evaluation.",
+      "observed_scale": "110 recipes in the research corpus.",
+      "format": "Research dataset plus Apache-2.0 code.",
+      "license_finding": "Data is CC BY 4.0; cite it and keep its research context.",
+      "label_fit": "Test fixture metadata only; no production label expansion.",
+      "quality_risk": "Too small and research-shaped for catalog breadth.",
+      "decision": "qa_only"
+    },
+    {
+      "key": "recipe-dataset-epicurious",
+      "coverage": "Potentially useful 5,000-recipe secondary mirror if rights are proven.",
+      "observed_scale": "5,000 recipes claimed by the repository.",
+      "format": "Dataset mirror.",
+      "license_finding": "The CC BY-SA claim is secondary and unverified against Epicurious or record provenance.",
+      "label_fit": "No labels until provenance and source taxonomy are verified.",
+      "quality_risk": "High legal and provenance risk; do not download or publish pending verification.",
+      "decision": "hold"
+    }
+  ],
+  "recommended_intake_order": [
+    "Finish human review and normalized import policy for the existing Wikibooks snapshot.",
+    "Review and approve AdamBouhmad records by license, source URL, culture, historical safety, and unit quality.",
+    "Review ForkRecipe records and preserve its CC BY-SA attribution and lineage handling.",
+    "Use the complete MyPlate.food index as a source manifest, then curate USDA MyPlate and SNAP-Ed records with record-level source/rights checks and nutrition enrichment from FoodData Central.",
+    "Add selective Project Gutenberg historical recipes only after jurisdiction and safety review.",
+    "Use TheMealDB or Recipe API only after a production contract decision; never build a standalone cache from a free or restricted tier.",
+    "Keep ambiguous mirrors and unverified datasets in hold status."
+  ]
+}

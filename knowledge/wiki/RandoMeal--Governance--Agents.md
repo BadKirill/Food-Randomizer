@@ -1,6 +1,6 @@
 # Agent governance
 
-Shared-baseline precedence, mandatory project instructions, design workflow, repository safety, selective knowledge retrieval, and the source-code comment prohibition.
+Shared-baseline precedence, mandatory project instructions, SDD and TDD code workflow, pragmatic Linus Torvalds and SOLID engineering doctrine, design workflow, repository safety, selective knowledge retrieval, and the source-code comment prohibition.
 
 Status: **current**
 Authority: **canonical**
@@ -14,6 +14,13 @@ Authority: **canonical**
 - Use the RandoMeal knowledge skill before code changes, reviews, architecture, data, API, QA, or design work.
 - Use the design anti-slop skill before creating, reviewing, or changing user-facing design or UI.
 - Use only the canonical Figma file key declared in design/figma-project.json and run the deny-by-default guard before every Figma MCP operation.
+- Every agent and subagent that writes or modifies code must use Specification-Driven Development and Test-Driven Development; SDD in this repository always means Specification-Driven Development.
+- Before production code, identify the governing source and establish scope, inputs, outputs, invariants, failure cases, compatibility constraints, and testable acceptance criteria; update the canonical specification first for new, ambiguous, or changed behavior, while avoiding ceremonial standalone documents for small changes already specified by accepted sources.
+- Map acceptance criteria to focused tests and follow Red-Green-Refactor: confirm the smallest relevant test fails for the expected reason, make the minimum production change that passes it, and refactor only while tests remain green.
+- Every automatable bug fix requires a regression test; when meaningful automation is impossible, record why and run the closest reproducible executable check instead of silently skipping verification.
+- Apply the technical Linus Torvalds engineering approach by choosing data structures that eliminate special cases, keeping control flow direct and nesting shallow, preferring small reviewable patches, preserving contracts unless a versioned change is approved, and surfacing errors instead of hiding them behind fallbacks; this never authorizes hostile review language.
+- Apply SOLID pragmatically as a design diagnostic: cohesive responsibilities, demonstrated extension seams, substitutability, narrow interfaces, and dependency inversion only at stable boundaries that need isolation; do not add speculative interfaces, classes, layers, factories, or patterns.
+- Resolve tradeoffs in this order: correctness and explicit contracts, compatibility, simplicity, testability, then maintainability; completion requires the specification, tests, implementation, and affected knowledge sources to agree and all narrow and relevant checks to pass after the final edit.
 - Do not add source-code comments, TODO or FIXME notes, commented-out code, or explanatory blocks.
 - Preserve unrelated dirty work and use additive database migrations.
 - English is the default language for every project and all project artifacts; use another language within a project only when the user explicitly requests it.
@@ -28,7 +35,7 @@ Authority: **canonical**
 - `.agents/skills/randomeal-knowledge/references/notion-sync-protocol.md` — 8 indexed sections: Explicit Notion Wiki MCP synchronization protocol, Fixed target, Explicit General Wiki pull, Local preparation, Explicit General Wiki push, …. Sections: .agents/skills/randomeal-knowledge/references/notion-sync-protocol.md (L1–101); Explicit Notion Wiki MCP synchronization protocol (L1–101); Fixed target (L12–26); Explicit General Wiki pull (L27–40); Local preparation (L41–55); Explicit General Wiki push (L56–69); Explicit project Wiki upsert (L70–80); Read-back and state (L81–88)
 - `.agents/skills/randomeal-knowledge/SKILL.md` — 6 indexed sections: RandoMeal Knowledge, Retrieval workflow, Retrieval agent, Change lifecycle, External Notion Wiki synchronization, …. Sections: .agents/skills/randomeal-knowledge/SKILL.md (L1–132); RandoMeal Knowledge (L6–132); Retrieval workflow (L13–58); Retrieval agent (L59–79); Change lifecycle (L80–99); External Notion Wiki synchronization (L100–119); Handoff (L120–132)
 - `.codex/agents/knowledge-retriever.toml` — toml file knowledge-retriever.toml. Sections: .codex/agents/knowledge-retriever.toml (L1–17)
-- `AGENTS.md` — 5 indexed sections: RandoMeal agent instructions, Mandatory knowledge workflow, Mandatory design workflow, Repository safety, Source code comments. Sections: AGENTS.md (L1–78); RandoMeal agent instructions (L1–78); Mandatory knowledge workflow (L3–39); Mandatory design workflow (L40–64); Repository safety (L65–70); Source code comments (L71–78)
+- `AGENTS.md` — 6 indexed sections: RandoMeal agent instructions, Mandatory knowledge workflow, Mandatory design workflow, Mandatory code development doctrine, Repository safety, …. Sections: AGENTS.md (L1–109); RandoMeal agent instructions (L1–109); Mandatory knowledge workflow (L3–39); Mandatory design workflow (L40–64); Mandatory code development doctrine (L65–95); Repository safety (L96–101); Source code comments (L102–109)
 - `AI_CONTEXT.md` — 14 indexed sections: AI Context, Project, Product Rules, Architecture, Stack, …. Sections: AI_CONTEXT.md (L1–242); AI Context (L1–242); Project (L3–18); Product Rules (L19–29); Architecture (L30–49); Stack (L50–80); Production Database (L81–100); Deployment (L101–121)
 
 ## Graph relations
@@ -40,4 +47,4 @@ Authority: **canonical**
 
 ## Retrieval tags
 
-`agents` · `skill` · `rules` · `comments` · `design anti slop` · `агент` · `правила` · `комментарии`
+`agents` · `skill` · `rules` · `comments` · `design anti slop` · `sdd` · `tdd` · `solid` · `specification-driven development` · `test-driven development` · `linus torvalds engineering` · `агент` · `правила` · `комментарии`

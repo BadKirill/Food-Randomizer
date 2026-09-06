@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "owner": "randomeal-knowledge",
   "repository": "BadKirill/Food-Randomizer",
-  "contentFingerprint": "99c12f01f1e995d79727579419c0e8d6950d541e833eed9ec97fec9d12480e47",
+  "contentFingerprint": "4636d71e27889c0fb3aeed0a615ffde8857da3e54338bcb804098fb997aeee33",
   "externalSync": {
     "provider": "notion",
     "mode": "explicit-only-with-read-back",
@@ -35,7 +35,7 @@
       "slug": "Home",
       "title": "RandoMeal Knowledge Graph",
       "group": "System",
-      "sha256": "388dfe88e797558d51b45c1f4fe4a386a9b511d943eb7305a470f5dc7ae276d3",
+      "sha256": "ee0aed42b4d522804a6ab2ea4e042c4a790638cb21759fa51690b3eba629492a",
       "nodeId": null
     },
     {
@@ -43,7 +43,7 @@
       "slug": "_Sidebar",
       "title": "Knowledge Navigation",
       "group": "System",
-      "sha256": "00ad8596a1df0849bb7710fda71a9fd865d36a0d7338474423ce96b2cb75515c",
+      "sha256": "f93c6e9a9ed3f0e1fa60f8b60f3ea2cf4f93e005bfb903c4365b4746453e976a",
       "nodeId": null
     },
     {
@@ -59,7 +59,7 @@
       "slug": "File-Index",
       "title": "Complete File Index",
       "group": "System",
-      "sha256": "5465ab5ab12ea33d1ae772293efc932f30ce50b674f434ea039cd0e8e9c5b763",
+      "sha256": "36e98ab32fcdcb1164f095305b1b0f1156fc9dbefdc4a0c59250f57991224988",
       "nodeId": null
     },
     {
@@ -67,7 +67,7 @@
       "slug": "RandoMeal--Governance--Knowledge-System",
       "title": "Knowledge system",
       "group": "Governance",
-      "sha256": "8f6eb7c5b2bb780145b26a1c864784095f3d9bca8cc569dc138ac27f4fa60234",
+      "sha256": "6f1022a18866cbec8747a4fba544b27d5a8d15e89ba1b6b9d53d32df56c52891",
       "nodeId": "knowledge-system"
     },
     {
@@ -75,7 +75,7 @@
       "slug": "RandoMeal--Governance--Agents",
       "title": "Agent governance",
       "group": "Governance",
-      "sha256": "07651bede1c0eeb6cb16352f11623b780333dd55a30c67c2a7e7dec0e1d76590",
+      "sha256": "4d161f59a36281952c9e2b52bcc612d4eb2d5ff2d06ae3b2d640d6a341d21690",
       "nodeId": "agent-governance"
     },
     {
@@ -83,7 +83,7 @@
       "slug": "RandoMeal--Governance--Canonical-Figma",
       "title": "Canonical Figma file governance",
       "group": "Governance",
-      "sha256": "a082b3d6f9970a435ecb32f6a4fda103be221dab817f1a2867d4b01e143ae15d",
+      "sha256": "f94d6a5bc0a6c8d4d5f44b5bf2777310b1ac78237b079638dd9d9a7765759032",
       "nodeId": "figma-canonical-file"
     },
     {
@@ -91,7 +91,7 @@
       "slug": "RandoMeal--Governance--Repository-Inventory",
       "title": "Complete repository inventory",
       "group": "Governance",
-      "sha256": "0c7427eeb089a25ec88ef61ff16be3a5448ce3d53668602021501ad9fb8d68f0",
+      "sha256": "f6d65311c8e43708a4db3a47e65a2e546e91cc484390834429374718adb95692",
       "nodeId": "repository-inventory"
     },
     {
@@ -131,7 +131,7 @@
       "slug": "RandoMeal--Architecture--Current-vs-Target",
       "title": "Current versus target migration map",
       "group": "Architecture",
-      "sha256": "84df89ba57cfcfdc044877fdb860ce50343782fee44f0059ee96e25356df4c02",
+      "sha256": "42b864697dcaad6bfb7cece1b0015e4286697a8b8c22c0b1bcc716a300d365d0",
       "nodeId": "current-vs-target"
     },
     {
@@ -165,6 +165,22 @@
       "group": "Data",
       "sha256": "3198f0967a8626e98c3ce237f08eefec9b34b3d68f0535a70ee91d9dd84113c3",
       "nodeId": "seed-content"
+    },
+    {
+      "file": "knowledge/wiki/RandoMeal--Data--Content-Audit-Stage-3.md",
+      "slug": "RandoMeal--Data--Content-Audit-Stage-3",
+      "title": "Stage 3 content audit and licensed intake",
+      "group": "Data",
+      "sha256": "44e701fdaef9e371d596a3f2372c24714d89b4f26ad82d7df8d16c9003c0707d",
+      "nodeId": "content-audit-stage-3"
+    },
+    {
+      "file": "knowledge/wiki/RandoMeal--Data--Recipe-Source-Research.md",
+      "slug": "RandoMeal--Data--Recipe-Source-Research",
+      "title": "Recipe source research and coverage matrix",
+      "group": "Data",
+      "sha256": "2dadf4d1a5fca27c360e7ccd102a9b8b43898166aab3cca57b80d1a07f1be261",
+      "nodeId": "recipe-source-research"
     },
     {
       "file": "knowledge/wiki/RandoMeal--API--Current-Legacy-Surface.md",
@@ -307,7 +323,7 @@
       "slug": "RandoMeal--Tooling--Workspace",
       "title": "Workspace runtime and tooling",
       "group": "Delivery and Operations",
-      "sha256": "2d00a41fc0b7c183fdd364c7edcb991e1cd7f9fd3f332f695736706c1259768d",
+      "sha256": "293883d6d30db174837bb390e10eac1729a6e635660aa6e86c7a35dea10a6f4b",
       "nodeId": "workspace-tooling"
     },
     {
@@ -315,7 +331,7 @@
       "slug": "RandoMeal--Delivery--CI",
       "title": "Continuous integration and test runners",
       "group": "Delivery and Operations",
-      "sha256": "7033a479de49e214a70c49ff48c9b29606fde9f954d5ca10746bd412689a66e6",
+      "sha256": "da66f95cc9ff40373ee09e65f8e0c1ab1659351612d3bffb0fcc5eeeba2fa422",
       "nodeId": "ci-quality"
     },
     {
@@ -335,11 +351,19 @@
       "nodeId": "production-infrastructure"
     },
     {
+      "file": "knowledge/wiki/RandoMeal--Delivery--Engineering-Baseline-Stage-3.md",
+      "slug": "RandoMeal--Delivery--Engineering-Baseline-Stage-3",
+      "title": "Stage 3 engineering baseline",
+      "group": "Delivery and Operations",
+      "sha256": "b02eab86aaec5a5a64691c6321c579b536ebf99e2f3acd4c79897b5506587b61",
+      "nodeId": "engineering-baseline-stage-3"
+    },
+    {
       "file": "knowledge/wiki/RandoMeal--Legacy--Documentation-Map.md",
       "slug": "RandoMeal--Legacy--Documentation-Map",
       "title": "Legacy and contradictory documentation map",
       "group": "Legacy Reference",
-      "sha256": "25beb3d72d530c9dac0a2dd8e7abe810c6263e206699777527534a2c89cd60cf",
+      "sha256": "d54b7e0e7b3d0b8d576ceeb650accf9e5c79ee3df1bb05030e996a0ddcb52011",
       "nodeId": "legacy-documentation-map"
     }
   ]

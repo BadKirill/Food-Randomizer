@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-08-27T17:37:13.837Z",
+  "export_mode": "seed",
+  "source_file": "apps/api/prisma/seed.js",
+  "source_sha256": "363799fdcdaa0252f7b7631a89aafcccb444f3f890512ea70a6e9d2b2925f3a0",
+  "recipe_count": 34,
+  "disposition_counts": {
+    "migrate": 0,
+    "fix": 0,
+    "verify_human": 34,
+    "exclude": 0
+  },
+  "existing_label_counts": {
+    "vegan": 34
+  },
+  "potential_allergen_recipe_counts": {
+    "celery": 0,
+    "cereals_with_gluten": 16,
+    "crustaceans": 0,
+    "eggs": 1,
+    "fish": 0,
+    "lupin": 0,
+    "milk": 17,
+    "molluscs": 0,
+    "mustard": 1,
+    "peanuts": 3,
+    "sesame": 7,
+    "soya": 30,
+    "sulphites": 0,
+    "tree_nuts": 0
+  },
+  "flag_counts": {
+    "ingredient_amount_or_unit_missing": 34,
+    "ambiguous_ingredient_expression": 26,
+    "potential_allergens_unverified": 33,
+    "source_or_license_not_recorded": 34,
+    "servings_time_nutrition_not_recorded": 34,
+    "dietary_claim_needs_ingredient_verification": 6
+  },
+  "duplicate_group_count": 0,
+  "limitations": [
+    "Seed export is a repository snapshot when export_mode is seed; it is not evidence of live database row counts.",
+    "Allergen matches are pattern-based candidates and require human verification against the actual ingredient label and formulation.",
+    "Unknown source, license, amount, unit, nutrition, time, and servings are preserved as unknown rather than inferred."
+  ]
+}

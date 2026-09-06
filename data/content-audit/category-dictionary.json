@@ -1,0 +1,104 @@
+[
+  {
+    "key": "breakfast",
+    "label": "Breakfast",
+    "kind": "meal",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "lunch",
+    "label": "Lunch",
+    "kind": "meal",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "dinner",
+    "label": "Dinner",
+    "kind": "meal",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "snack",
+    "label": "Snack",
+    "kind": "meal",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "dessert",
+    "label": "Dessert",
+    "kind": "meal",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "beverage",
+    "label": "Beverage",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "soup",
+    "label": "Soup",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "salad",
+    "label": "Salad",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "side",
+    "label": "Side dish",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "main",
+    "label": "Main dish",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "bowl",
+    "label": "Bowl",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "wrap",
+    "label": "Wrap or sandwich",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "pasta",
+    "label": "Pasta or noodles",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "casserole",
+    "label": "Casserole or pie",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "dumpling",
+    "label": "Dumpling",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "sauce",
+    "label": "Sauce or spread",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  },
+  {
+    "key": "bread",
+    "label": "Bread or pastry",
+    "kind": "form",
+    "source": "target-taxonomy-proposal"
+  }
+]

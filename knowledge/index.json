@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "catalogSchemaVersion": 1,
-  "contentFingerprint": "99c12f01f1e995d79727579419c0e8d6950d541e833eed9ec97fec9d12480e47",
+  "contentFingerprint": "4636d71e27889c0fb3aeed0a615ffde8857da3e54338bcb804098fb997aeee33",
   "coverage": {
-    "repositoryFiles": 200,
-    "indexedFiles": 200,
-    "binaryFiles": 4,
-    "filesWithSections": 154,
+    "repositoryFiles": 245,
+    "indexedFiles": 245,
+    "binaryFiles": 6,
+    "filesWithSections": 194,
     "generatedManaged": [
       "knowledge/index.json",
       "knowledge/wiki-manifest.json",
@@ -28,10 +28,13 @@
       "knowledge/wiki/RandoMeal--Backend--Randomizer-History.md",
       "knowledge/wiki/RandoMeal--Contracts--Legacy.md",
       "knowledge/wiki/RandoMeal--Contracts--Product-v2.md",
+      "knowledge/wiki/RandoMeal--Data--Content-Audit-Stage-3.md",
       "knowledge/wiki/RandoMeal--Data--Current-Prisma.md",
+      "knowledge/wiki/RandoMeal--Data--Recipe-Source-Research.md",
       "knowledge/wiki/RandoMeal--Data--Seed-Content.md",
       "knowledge/wiki/RandoMeal--Data--Target-Model.md",
       "knowledge/wiki/RandoMeal--Delivery--CI.md",
+      "knowledge/wiki/RandoMeal--Delivery--Engineering-Baseline-Stage-3.md",
       "knowledge/wiki/RandoMeal--Design--System-and-Quality.md",
       "knowledge/wiki/RandoMeal--Governance--Agents.md",
       "knowledge/wiki/RandoMeal--Governance--Canonical-Figma.md",
@@ -55,30 +58,30 @@
   "stats": {
     "filesByKind": {
       "agent-rule": 3,
-      "asset": 4,
-      "configuration": 28,
-      "documentation": 29,
-      "generated": 42,
+      "asset": 6,
+      "configuration": 58,
+      "documentation": 32,
+      "generated": 45,
       "lockfile": 3,
       "migration": 7,
       "other": 1,
       "skill": 6,
       "source": 42,
-      "test": 16,
-      "tooling": 19
+      "test": 18,
+      "tooling": 24
     },
     "filesByLanguage": {
       "configuration": 5,
       "dockerfile": 1,
       "environment": 3,
-      "generated": 42,
-      "javascript": 19,
-      "json": 20,
-      "markdown": 35,
+      "generated": 45,
+      "javascript": 26,
+      "json": 50,
+      "markdown": 38,
       "prisma": 1,
       "shell": 6,
       "sql": 6,
-      "text": 5,
+      "text": 7,
       "toml": 2,
       "typescript": 43,
       "typescript-react": 6,
@@ -88,7 +91,7 @@
       "knowledge-system": 18,
       "agent-governance": 9,
       "figma-canonical-file": 8,
-      "repository-inventory": 200,
+      "repository-inventory": 245,
       "product-strategy": 2,
       "choice-cardinality-gate": 6,
       "delivery-roadmap": 5,
@@ -98,6 +101,8 @@
       "current-data-model": 8,
       "target-data-model": 1,
       "seed-content": 3,
+      "content-audit-stage-3": 38,
+      "recipe-source-research": 3,
       "api-legacy-surface": 7,
       "api-v2-contract": 2,
       "legacy-contracts": 2,
@@ -119,12 +124,13 @@
       "ci-quality": 5,
       "local-infrastructure": 8,
       "production-infrastructure": 8,
+      "engineering-baseline-stage-3": 15,
       "legacy-documentation-map": 7
     },
-    "sections": 1334,
-    "symbols": 378,
+    "sections": 1616,
+    "symbols": 475,
     "routes": 13,
-    "localRelations": 96
+    "localRelations": 97
   },
   "files": [
     {
@@ -998,14 +1004,15 @@
       "kind": "configuration",
       "binary": false,
       "generated": false,
-      "bytes": 4284,
-      "lines": 161,
-      "sha256": "e11197bc8dafb325c529285cca44fb0918a595a985df980b41d38e995d477780",
-      "summary": "112 indexed sections: name, on, pull_request, branches, push, …",
+      "bytes": 4540,
+      "lines": 173,
+      "sha256": "3622a6953e50d68e26527933b4267b7e4fe0448faaaba9d28d518aa0bbb106a0",
+      "summary": "120 indexed sections: name, on, pull_request, branches, push, …",
       "nodeIds": [
         "figma-canonical-file",
         "repository-inventory",
-        "ci-quality"
+        "ci-quality",
+        "engineering-baseline-stage-3"
       ],
       "imports": [],
       "localDependencies": [],
@@ -1017,7 +1024,7 @@
           "title": ".github/workflows/ci.yml",
           "line": 1,
           "depth": 0,
-          "endLine": 161
+          "endLine": 173
         },
         {
           "id": "section:.github/workflows/ci.yml#2",
@@ -1073,7 +1080,7 @@
           "title": "jobs",
           "line": 9,
           "depth": 1,
-          "endLine": 161
+          "endLine": 173
         },
         {
           "id": "section:.github/workflows/ci.yml#9",
@@ -1081,7 +1088,7 @@
           "title": "api",
           "line": 10,
           "depth": 2,
-          "endLine": 76
+          "endLine": 82
         },
         {
           "id": "section:.github/workflows/ci.yml#10",
@@ -1286,7 +1293,7 @@
         {
           "id": "section:.github/workflows/ci.yml#35",
           "kind": "step",
-          "title": "Install dependencies",
+          "title": "Runtime preflight",
           "line": 44,
           "depth": 3,
           "endLine": 46
@@ -1302,7 +1309,7 @@
         {
           "id": "section:.github/workflows/ci.yml#37",
           "kind": "step",
-          "title": "Canonical Figma file policy",
+          "title": "Runtime checks",
           "line": 47,
           "depth": 3,
           "endLine": 49
@@ -1318,7 +1325,7 @@
         {
           "id": "section:.github/workflows/ci.yml#39",
           "kind": "step",
-          "title": "Canonical Figma file policy tests",
+          "title": "Install dependencies",
           "line": 50,
           "depth": 3,
           "endLine": 52
@@ -1334,7 +1341,7 @@
         {
           "id": "section:.github/workflows/ci.yml#41",
           "kind": "step",
-          "title": "Knowledge graph freshness",
+          "title": "Canonical Figma file policy",
           "line": 53,
           "depth": 3,
           "endLine": 55
@@ -1350,7 +1357,7 @@
         {
           "id": "section:.github/workflows/ci.yml#43",
           "kind": "step",
-          "title": "Knowledge sync contract tests",
+          "title": "Canonical Figma file policy tests",
           "line": 56,
           "depth": 3,
           "endLine": 58
@@ -1366,7 +1373,7 @@
         {
           "id": "section:.github/workflows/ci.yml#45",
           "kind": "step",
-          "title": "Generate Prisma Client",
+          "title": "Knowledge graph freshness",
           "line": 59,
           "depth": 3,
           "endLine": 61
@@ -1382,7 +1389,7 @@
         {
           "id": "section:.github/workflows/ci.yml#47",
           "kind": "step",
-          "title": "Apply Prisma migrations",
+          "title": "Knowledge sync contract tests",
           "line": 62,
           "depth": 3,
           "endLine": 64
@@ -1398,7 +1405,7 @@
         {
           "id": "section:.github/workflows/ci.yml#49",
           "kind": "step",
-          "title": "Build API",
+          "title": "Generate Prisma Client",
           "line": 65,
           "depth": 3,
           "endLine": 67
@@ -1414,7 +1421,7 @@
         {
           "id": "section:.github/workflows/ci.yml#51",
           "kind": "step",
-          "title": "API unit tests + coverage gate",
+          "title": "Apply Prisma migrations",
           "line": 68,
           "depth": 3,
           "endLine": 70
@@ -1430,7 +1437,7 @@
         {
           "id": "section:.github/workflows/ci.yml#53",
           "kind": "step",
-          "title": "API mocked e2e tests",
+          "title": "Build API",
           "line": 71,
           "depth": 3,
           "endLine": 73
@@ -1446,7 +1453,7 @@
         {
           "id": "section:.github/workflows/ci.yml#55",
           "kind": "step",
-          "title": "API real e2e tests (API <-> DB)",
+          "title": "API unit tests + coverage gate",
           "line": 74,
           "depth": 3,
           "endLine": 76
@@ -1461,128 +1468,128 @@
         },
         {
           "id": "section:.github/workflows/ci.yml#57",
-          "kind": "section",
-          "title": "mobile",
+          "kind": "step",
+          "title": "API mocked e2e tests",
           "line": 77,
-          "depth": 2,
-          "endLine": 98
-        },
-        {
-          "id": "section:.github/workflows/ci.yml#58",
-          "kind": "section",
-          "title": "name",
-          "line": 78,
-          "depth": 3,
-          "endLine": 78
-        },
-        {
-          "id": "section:.github/workflows/ci.yml#59",
-          "kind": "section",
-          "title": "runs-on",
-          "line": 79,
           "depth": 3,
           "endLine": 79
         },
         {
-          "id": "section:.github/workflows/ci.yml#60",
+          "id": "section:.github/workflows/ci.yml#58",
           "kind": "section",
-          "title": "steps",
+          "title": "run",
+          "line": 78,
+          "depth": 5,
+          "endLine": 79
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#59",
+          "kind": "step",
+          "title": "API real e2e tests (API <-> DB)",
           "line": 80,
           "depth": 3,
-          "endLine": 80
+          "endLine": 82
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#60",
+          "kind": "section",
+          "title": "run",
+          "line": 81,
+          "depth": 5,
+          "endLine": 82
         },
         {
           "id": "section:.github/workflows/ci.yml#61",
-          "kind": "step",
-          "title": "Checkout",
-          "line": 81,
-          "depth": 3,
-          "endLine": 83
+          "kind": "section",
+          "title": "mobile",
+          "line": 83,
+          "depth": 2,
+          "endLine": 107
         },
         {
           "id": "section:.github/workflows/ci.yml#62",
           "kind": "section",
-          "title": "uses",
-          "line": 82,
-          "depth": 5,
-          "endLine": 83
+          "title": "name",
+          "line": 84,
+          "depth": 3,
+          "endLine": 84
         },
         {
           "id": "section:.github/workflows/ci.yml#63",
-          "kind": "step",
-          "title": "Setup Node",
-          "line": 84,
+          "kind": "section",
+          "title": "runs-on",
+          "line": 85,
           "depth": 3,
-          "endLine": 89
+          "endLine": 85
         },
         {
           "id": "section:.github/workflows/ci.yml#64",
           "kind": "section",
-          "title": "uses",
-          "line": 85,
-          "depth": 5,
-          "endLine": 85
+          "title": "steps",
+          "line": 86,
+          "depth": 3,
+          "endLine": 86
         },
         {
           "id": "section:.github/workflows/ci.yml#65",
-          "kind": "section",
-          "title": "with",
-          "line": 86,
-          "depth": 5,
+          "kind": "step",
+          "title": "Checkout",
+          "line": 87,
+          "depth": 3,
           "endLine": 89
         },
         {
           "id": "section:.github/workflows/ci.yml#66",
           "kind": "section",
-          "title": "node-version",
-          "line": 87,
-          "depth": 6,
-          "endLine": 87
-        },
-        {
-          "id": "section:.github/workflows/ci.yml#67",
-          "kind": "section",
-          "title": "cache",
+          "title": "uses",
           "line": 88,
-          "depth": 6,
+          "depth": 5,
           "endLine": 89
         },
         {
-          "id": "section:.github/workflows/ci.yml#68",
+          "id": "section:.github/workflows/ci.yml#67",
           "kind": "step",
-          "title": "Install dependencies",
+          "title": "Setup Node",
           "line": 90,
-          "depth": 3,
-          "endLine": 92
-        },
-        {
-          "id": "section:.github/workflows/ci.yml#69",
-          "kind": "section",
-          "title": "run",
-          "line": 91,
-          "depth": 5,
-          "endLine": 92
-        },
-        {
-          "id": "section:.github/workflows/ci.yml#70",
-          "kind": "step",
-          "title": "Mobile tests",
-          "line": 93,
           "depth": 3,
           "endLine": 95
         },
         {
+          "id": "section:.github/workflows/ci.yml#68",
+          "kind": "section",
+          "title": "uses",
+          "line": 91,
+          "depth": 5,
+          "endLine": 91
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#69",
+          "kind": "section",
+          "title": "with",
+          "line": 92,
+          "depth": 5,
+          "endLine": 95
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#70",
+          "kind": "section",
+          "title": "node-version",
+          "line": 93,
+          "depth": 6,
+          "endLine": 93
+        },
+        {
           "id": "section:.github/workflows/ci.yml#71",
           "kind": "section",
-          "title": "run",
+          "title": "cache",
           "line": 94,
-          "depth": 5,
+          "depth": 6,
           "endLine": 95
         },
         {
           "id": "section:.github/workflows/ci.yml#72",
           "kind": "step",
-          "title": "Mobile typecheck",
+          "title": "Runtime preflight",
           "line": 96,
           "depth": 3,
           "endLine": 98
@@ -1597,256 +1604,256 @@
         },
         {
           "id": "section:.github/workflows/ci.yml#74",
-          "kind": "section",
-          "title": "app_api_contract",
+          "kind": "step",
+          "title": "Install dependencies",
           "line": 99,
-          "depth": 2,
-          "endLine": 161
-        },
-        {
-          "id": "section:.github/workflows/ci.yml#75",
-          "kind": "section",
-          "title": "name",
-          "line": 100,
-          "depth": 3,
-          "endLine": 100
-        },
-        {
-          "id": "section:.github/workflows/ci.yml#76",
-          "kind": "section",
-          "title": "runs-on",
-          "line": 101,
           "depth": 3,
           "endLine": 101
         },
         {
-          "id": "section:.github/workflows/ci.yml#77",
+          "id": "section:.github/workflows/ci.yml#75",
           "kind": "section",
-          "title": "services",
+          "title": "run",
+          "line": 100,
+          "depth": 5,
+          "endLine": 101
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#76",
+          "kind": "step",
+          "title": "Mobile tests",
           "line": 102,
           "depth": 3,
-          "endLine": 115
+          "endLine": 104
         },
         {
-          "id": "section:.github/workflows/ci.yml#78",
+          "id": "section:.github/workflows/ci.yml#77",
           "kind": "section",
-          "title": "postgres",
+          "title": "run",
           "line": 103,
-          "depth": 4,
-          "endLine": 115
-        },
-        {
-          "id": "section:.github/workflows/ci.yml#79",
-          "kind": "section",
-          "title": "image",
-          "line": 104,
           "depth": 5,
           "endLine": 104
         },
         {
+          "id": "section:.github/workflows/ci.yml#78",
+          "kind": "step",
+          "title": "Mobile typecheck",
+          "line": 105,
+          "depth": 3,
+          "endLine": 107
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#79",
+          "kind": "section",
+          "title": "run",
+          "line": 106,
+          "depth": 5,
+          "endLine": 107
+        },
+        {
           "id": "section:.github/workflows/ci.yml#80",
           "kind": "section",
-          "title": "env",
-          "line": 105,
-          "depth": 5,
-          "endLine": 108
+          "title": "app_api_contract",
+          "line": 108,
+          "depth": 2,
+          "endLine": 173
         },
         {
           "id": "section:.github/workflows/ci.yml#81",
           "kind": "section",
-          "title": "POSTGRES_USER",
-          "line": 106,
-          "depth": 6,
-          "endLine": 106
+          "title": "name",
+          "line": 109,
+          "depth": 3,
+          "endLine": 109
         },
         {
           "id": "section:.github/workflows/ci.yml#82",
           "kind": "section",
-          "title": "POSTGRES_PASSWORD",
-          "line": 107,
-          "depth": 6,
-          "endLine": 107
+          "title": "runs-on",
+          "line": 110,
+          "depth": 3,
+          "endLine": 110
         },
         {
           "id": "section:.github/workflows/ci.yml#83",
           "kind": "section",
-          "title": "POSTGRES_DB",
-          "line": 108,
-          "depth": 6,
-          "endLine": 108
+          "title": "services",
+          "line": 111,
+          "depth": 3,
+          "endLine": 124
         },
         {
           "id": "section:.github/workflows/ci.yml#84",
           "kind": "section",
-          "title": "ports",
-          "line": 109,
-          "depth": 5,
-          "endLine": 110
+          "title": "postgres",
+          "line": 112,
+          "depth": 4,
+          "endLine": 124
         },
         {
           "id": "section:.github/workflows/ci.yml#85",
           "kind": "section",
-          "title": "options",
-          "line": 111,
+          "title": "image",
+          "line": 113,
           "depth": 5,
-          "endLine": 115
+          "endLine": 113
         },
         {
           "id": "section:.github/workflows/ci.yml#86",
           "kind": "section",
           "title": "env",
-          "line": 116,
-          "depth": 3,
-          "endLine": 120
+          "line": 114,
+          "depth": 5,
+          "endLine": 117
         },
         {
           "id": "section:.github/workflows/ci.yml#87",
           "kind": "section",
-          "title": "DATABASE_URL",
-          "line": 117,
-          "depth": 4,
-          "endLine": 117
+          "title": "POSTGRES_USER",
+          "line": 115,
+          "depth": 6,
+          "endLine": 115
         },
         {
           "id": "section:.github/workflows/ci.yml#88",
           "kind": "section",
-          "title": "SESSION_SECRET",
-          "line": 118,
-          "depth": 4,
-          "endLine": 118
+          "title": "POSTGRES_PASSWORD",
+          "line": 116,
+          "depth": 6,
+          "endLine": 116
         },
         {
           "id": "section:.github/workflows/ci.yml#89",
           "kind": "section",
-          "title": "DISHES_WRITE_TOKEN",
-          "line": 119,
-          "depth": 4,
-          "endLine": 119
+          "title": "POSTGRES_DB",
+          "line": 117,
+          "depth": 6,
+          "endLine": 117
         },
         {
           "id": "section:.github/workflows/ci.yml#90",
           "kind": "section",
-          "title": "TEST_API_BASE_URL",
-          "line": 120,
-          "depth": 4,
-          "endLine": 120
+          "title": "ports",
+          "line": 118,
+          "depth": 5,
+          "endLine": 119
         },
         {
           "id": "section:.github/workflows/ci.yml#91",
           "kind": "section",
-          "title": "steps",
-          "line": 121,
-          "depth": 3,
-          "endLine": 121
+          "title": "options",
+          "line": 120,
+          "depth": 5,
+          "endLine": 124
         },
         {
           "id": "section:.github/workflows/ci.yml#92",
-          "kind": "step",
-          "title": "Checkout",
-          "line": 122,
+          "kind": "section",
+          "title": "env",
+          "line": 125,
           "depth": 3,
-          "endLine": 124
+          "endLine": 129
         },
         {
           "id": "section:.github/workflows/ci.yml#93",
           "kind": "section",
-          "title": "uses",
-          "line": 123,
-          "depth": 5,
-          "endLine": 124
+          "title": "DATABASE_URL",
+          "line": 126,
+          "depth": 4,
+          "endLine": 126
         },
         {
           "id": "section:.github/workflows/ci.yml#94",
-          "kind": "step",
-          "title": "Setup Node",
-          "line": 125,
-          "depth": 3,
-          "endLine": 130
+          "kind": "section",
+          "title": "SESSION_SECRET",
+          "line": 127,
+          "depth": 4,
+          "endLine": 127
         },
         {
           "id": "section:.github/workflows/ci.yml#95",
           "kind": "section",
-          "title": "uses",
-          "line": 126,
-          "depth": 5,
-          "endLine": 126
+          "title": "DISHES_WRITE_TOKEN",
+          "line": 128,
+          "depth": 4,
+          "endLine": 128
         },
         {
           "id": "section:.github/workflows/ci.yml#96",
           "kind": "section",
-          "title": "with",
-          "line": 127,
-          "depth": 5,
-          "endLine": 130
+          "title": "TEST_API_BASE_URL",
+          "line": 129,
+          "depth": 4,
+          "endLine": 129
         },
         {
           "id": "section:.github/workflows/ci.yml#97",
           "kind": "section",
-          "title": "node-version",
-          "line": 128,
-          "depth": 6,
-          "endLine": 128
-        },
-        {
-          "id": "section:.github/workflows/ci.yml#98",
-          "kind": "section",
-          "title": "cache",
-          "line": 129,
-          "depth": 6,
+          "title": "steps",
+          "line": 130,
+          "depth": 3,
           "endLine": 130
         },
         {
-          "id": "section:.github/workflows/ci.yml#99",
+          "id": "section:.github/workflows/ci.yml#98",
           "kind": "step",
-          "title": "Install dependencies",
+          "title": "Checkout",
           "line": 131,
           "depth": 3,
           "endLine": 133
         },
         {
-          "id": "section:.github/workflows/ci.yml#100",
+          "id": "section:.github/workflows/ci.yml#99",
           "kind": "section",
-          "title": "run",
+          "title": "uses",
           "line": 132,
           "depth": 5,
           "endLine": 133
         },
         {
-          "id": "section:.github/workflows/ci.yml#101",
+          "id": "section:.github/workflows/ci.yml#100",
           "kind": "step",
-          "title": "Generate Prisma Client",
+          "title": "Setup Node",
           "line": 134,
-          "depth": 3,
-          "endLine": 136
-        },
-        {
-          "id": "section:.github/workflows/ci.yml#102",
-          "kind": "section",
-          "title": "run",
-          "line": 135,
-          "depth": 5,
-          "endLine": 136
-        },
-        {
-          "id": "section:.github/workflows/ci.yml#103",
-          "kind": "step",
-          "title": "Apply Prisma migrations",
-          "line": 137,
           "depth": 3,
           "endLine": 139
         },
         {
+          "id": "section:.github/workflows/ci.yml#101",
+          "kind": "section",
+          "title": "uses",
+          "line": 135,
+          "depth": 5,
+          "endLine": 135
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#102",
+          "kind": "section",
+          "title": "with",
+          "line": 136,
+          "depth": 5,
+          "endLine": 139
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#103",
+          "kind": "section",
+          "title": "node-version",
+          "line": 137,
+          "depth": 6,
+          "endLine": 137
+        },
+        {
           "id": "section:.github/workflows/ci.yml#104",
           "kind": "section",
-          "title": "run",
+          "title": "cache",
           "line": 138,
-          "depth": 5,
+          "depth": 6,
           "endLine": 139
         },
         {
           "id": "section:.github/workflows/ci.yml#105",
           "kind": "step",
-          "title": "Build API",
+          "title": "Runtime preflight",
           "line": 140,
           "depth": 3,
           "endLine": 142
@@ -1862,10 +1869,10 @@
         {
           "id": "section:.github/workflows/ci.yml#107",
           "kind": "step",
-          "title": "Start API in background",
+          "title": "Install dependencies",
           "line": 143,
           "depth": 3,
-          "endLine": 154
+          "endLine": 145
         },
         {
           "id": "section:.github/workflows/ci.yml#108",
@@ -1873,47 +1880,111 @@
           "title": "run",
           "line": 144,
           "depth": 5,
-          "endLine": 154
+          "endLine": 145
         },
         {
           "id": "section:.github/workflows/ci.yml#109",
           "kind": "step",
-          "title": "Run app <-> API contract tests",
-          "line": 155,
+          "title": "Generate Prisma Client",
+          "line": 146,
           "depth": 3,
-          "endLine": 157
+          "endLine": 148
         },
         {
           "id": "section:.github/workflows/ci.yml#110",
           "kind": "section",
           "title": "run",
-          "line": 156,
+          "line": 147,
           "depth": 5,
-          "endLine": 157
+          "endLine": 148
         },
         {
           "id": "section:.github/workflows/ci.yml#111",
           "kind": "step",
-          "title": "API logs (on failure)",
-          "line": 158,
+          "title": "Apply Prisma migrations",
+          "line": 149,
           "depth": 3,
-          "endLine": 161
+          "endLine": 151
         },
         {
           "id": "section:.github/workflows/ci.yml#112",
           "kind": "section",
-          "title": "if",
-          "line": 159,
+          "title": "run",
+          "line": 150,
           "depth": 5,
-          "endLine": 159
+          "endLine": 151
         },
         {
           "id": "section:.github/workflows/ci.yml#113",
+          "kind": "step",
+          "title": "Build API",
+          "line": 152,
+          "depth": 3,
+          "endLine": 154
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#114",
           "kind": "section",
           "title": "run",
-          "line": 160,
+          "line": 153,
           "depth": 5,
-          "endLine": 161
+          "endLine": 154
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#115",
+          "kind": "step",
+          "title": "Start API in background",
+          "line": 155,
+          "depth": 3,
+          "endLine": 166
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#116",
+          "kind": "section",
+          "title": "run",
+          "line": 156,
+          "depth": 5,
+          "endLine": 166
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#117",
+          "kind": "step",
+          "title": "Run app <-> API contract tests",
+          "line": 167,
+          "depth": 3,
+          "endLine": 169
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#118",
+          "kind": "section",
+          "title": "run",
+          "line": 168,
+          "depth": 5,
+          "endLine": 169
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#119",
+          "kind": "step",
+          "title": "API logs (on failure)",
+          "line": 170,
+          "depth": 3,
+          "endLine": 173
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#120",
+          "kind": "section",
+          "title": "if",
+          "line": 171,
+          "depth": 5,
+          "endLine": 171
+        },
+        {
+          "id": "section:.github/workflows/ci.yml#121",
+          "kind": "section",
+          "title": "run",
+          "line": 172,
+          "depth": 5,
+          "endLine": 173
         }
       ],
       "symbols": []
@@ -2567,7 +2638,8 @@
       "summary": "configuration file .npmrc",
       "nodeIds": [
         "repository-inventory",
-        "workspace-tooling"
+        "workspace-tooling",
+        "engineering-baseline-stage-3"
       ],
       "imports": [],
       "localDependencies": [],
@@ -2597,7 +2669,8 @@
       "summary": "configuration file .nvmrc",
       "nodeIds": [
         "repository-inventory",
-        "workspace-tooling"
+        "workspace-tooling",
+        "engineering-baseline-stage-3"
       ],
       "imports": [],
       "localDependencies": [],
@@ -2621,10 +2694,10 @@
       "kind": "agent-rule",
       "binary": false,
       "generated": false,
-      "bytes": 5492,
-      "lines": 78,
-      "sha256": "a74220a69c214382c26b2565a4063d771d6fc361cc31ff8b1a92d3dc189ae532",
-      "summary": "5 indexed sections: RandoMeal agent instructions, Mandatory knowledge workflow, Mandatory design workflow, Repository safety, Source code comments",
+      "bytes": 7912,
+      "lines": 109,
+      "sha256": "bf4628d65383c484230522d5ff01139c5e0b0c27104ae4f0f30e4644a59742d6",
+      "summary": "6 indexed sections: RandoMeal agent instructions, Mandatory knowledge workflow, Mandatory design workflow, Mandatory code development doctrine, Repository safety, …",
       "nodeIds": [
         "agent-governance",
         "figma-canonical-file",
@@ -2640,7 +2713,7 @@
           "title": "AGENTS.md",
           "line": 1,
           "depth": 0,
-          "endLine": 78
+          "endLine": 109
         },
         {
           "id": "section:AGENTS.md#2",
@@ -2648,7 +2721,7 @@
           "title": "RandoMeal agent instructions",
           "line": 1,
           "depth": 1,
-          "endLine": 78
+          "endLine": 109
         },
         {
           "id": "section:AGENTS.md#3",
@@ -2669,18 +2742,26 @@
         {
           "id": "section:AGENTS.md#5",
           "kind": "heading",
-          "title": "Repository safety",
+          "title": "Mandatory code development doctrine",
           "line": 65,
           "depth": 2,
-          "endLine": 70
+          "endLine": 95
         },
         {
           "id": "section:AGENTS.md#6",
           "kind": "heading",
-          "title": "Source code comments",
-          "line": 71,
+          "title": "Repository safety",
+          "line": 96,
           "depth": 2,
-          "endLine": 78
+          "endLine": 101
+        },
+        {
+          "id": "section:AGENTS.md#7",
+          "kind": "heading",
+          "title": "Source code comments",
+          "line": 102,
+          "depth": 2,
+          "endLine": 109
         }
       ],
       "symbols": []
@@ -3369,13 +3450,14 @@
       "kind": "configuration",
       "binary": false,
       "generated": false,
-      "bytes": 3278,
-      "lines": 98,
-      "sha256": "b22360f9451bdfca66c28e15887f8382c5f754672bd4760692cdce16a8b03211",
+      "bytes": 3551,
+      "lines": 102,
+      "sha256": "d7c11a0f695938b849add30d87fcaf6386e883f98c6dc42414c3cf924568688d",
       "summary": "10 indexed sections: name, version, description, author, private, …",
       "nodeIds": [
         "repository-inventory",
-        "workspace-tooling"
+        "workspace-tooling",
+        "engineering-baseline-stage-3"
       ],
       "imports": [],
       "localDependencies": [],
@@ -3387,7 +3469,7 @@
           "title": "apps/api/package.json",
           "line": 1,
           "depth": 0,
-          "endLine": 98
+          "endLine": 102
         },
         {
           "id": "section:apps/api/package.json#2",
@@ -3443,31 +3525,31 @@
           "title": "scripts",
           "line": 8,
           "depth": 1,
-          "endLine": 33
+          "endLine": 37
         },
         {
           "id": "section:apps/api/package.json#9",
           "kind": "key",
           "title": "dependencies",
-          "line": 34,
+          "line": 38,
           "depth": 1,
-          "endLine": 46
+          "endLine": 50
         },
         {
           "id": "section:apps/api/package.json#10",
           "kind": "key",
           "title": "devDependencies",
-          "line": 47,
+          "line": 51,
           "depth": 1,
-          "endLine": 60
+          "endLine": 64
         },
         {
           "id": "section:apps/api/package.json#11",
           "kind": "key",
           "title": "jest",
-          "line": 61,
+          "line": 65,
           "depth": 1,
-          "endLine": 98
+          "endLine": 102
         }
       ],
       "symbols": []
@@ -6823,7 +6905,8 @@
       "summary": "16 indexed sections: API endpoints (e2e), GET / returns hello world, GET /dishes filters by dishType, GET /dishes supports archived filter, GET /dishes supports pagination and search, …",
       "nodeIds": [
         "repository-inventory",
-        "qa-strategy"
+        "qa-strategy",
+        "engineering-baseline-stage-3"
       ],
       "imports": [
         "../src/app.controller",
@@ -7124,7 +7207,8 @@
       "summary": "2 indexed sections: register -> create dish -> list -> random -> archive -> unarchive critical path, enforces ownership: another user cannot archive dish",
       "nodeIds": [
         "repository-inventory",
-        "qa-strategy"
+        "qa-strategy",
+        "engineering-baseline-stage-3"
       ],
       "imports": [
         "../src/app.module",
@@ -7195,7 +7279,8 @@
       "summary": "6 indexed sections: moduleFileExtensions, rootDir, testEnvironment, testRegex, moduleNameMapper, …",
       "nodeIds": [
         "repository-inventory",
-        "qa-strategy"
+        "qa-strategy",
+        "engineering-baseline-stage-3"
       ],
       "imports": [],
       "localDependencies": [],
@@ -7273,7 +7358,8 @@
       "summary": "5 indexed sections: moduleFileExtensions, rootDir, testRegex, transform, testEnvironment",
       "nodeIds": [
         "repository-inventory",
-        "qa-strategy"
+        "qa-strategy",
+        "engineering-baseline-stage-3"
       ],
       "imports": [],
       "localDependencies": [],
@@ -7344,7 +7430,8 @@
       "nodeIds": [
         "repository-inventory",
         "legacy-contracts",
-        "qa-strategy"
+        "qa-strategy",
+        "engineering-baseline-stage-3"
       ],
       "imports": [
         "zod"
@@ -7634,7 +7721,8 @@
         "mobile-shell-current",
         "mobile-random-current",
         "mobile-manage-current",
-        "qa-strategy"
+        "qa-strategy",
+        "engineering-baseline-stage-3"
       ],
       "imports": [
         "./App",
@@ -8559,7 +8647,8 @@
       "summary": "7 indexed sections: name, version, main, scripts, dependencies, …",
       "nodeIds": [
         "repository-inventory",
-        "workspace-tooling"
+        "workspace-tooling",
+        "engineering-baseline-stage-3"
       ],
       "imports": [],
       "localDependencies": [],
@@ -9894,6 +9983,1798 @@
       "symbols": []
     },
     {
+      "id": "file:data/content-audit/all-recipe-audit.json",
+      "path": "data/content-audit/all-recipe-audit.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 37548579,
+      "lines": 2,
+      "sha256": "db3261eaf672cb9c556a8a764a683e94cd4dfc4ad0bbd353707d4aa951e1405a",
+      "summary": "json file all-recipe-audit.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/all-recipe-audit.json#1",
+          "kind": "file",
+          "title": "data/content-audit/all-recipe-audit.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 2
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/all-recipe-steps-summary.json",
+      "path": "data/content-audit/all-recipe-steps-summary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 3448,
+      "lines": 141,
+      "sha256": "693c0929d296998a806a22b9594fac9d6936339fa7185ce684d96f70a1a2ec24",
+      "summary": "19 indexed sections: generated_at, source_snapshot_hash, recipe_count, full_recipe_count, not_collected_recipe_count, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/all-recipe-steps-summary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 141
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#2",
+          "kind": "key",
+          "title": "generated_at",
+          "line": 2,
+          "depth": 1,
+          "endLine": 2
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#3",
+          "kind": "key",
+          "title": "source_snapshot_hash",
+          "line": 3,
+          "depth": 1,
+          "endLine": 3
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#4",
+          "kind": "key",
+          "title": "recipe_count",
+          "line": 4,
+          "depth": 1,
+          "endLine": 4
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#5",
+          "kind": "key",
+          "title": "full_recipe_count",
+          "line": 5,
+          "depth": 1,
+          "endLine": 5
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#6",
+          "kind": "key",
+          "title": "not_collected_recipe_count",
+          "line": 6,
+          "depth": 1,
+          "endLine": 6
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#7",
+          "kind": "key",
+          "title": "missing_step_recipe_count",
+          "line": 7,
+          "depth": 1,
+          "endLine": 7
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#8",
+          "kind": "key",
+          "title": "ingredient_occurrence_count",
+          "line": 8,
+          "depth": 1,
+          "endLine": 8
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#9",
+          "kind": "key",
+          "title": "step_count",
+          "line": 9,
+          "depth": 1,
+          "endLine": 9
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#10",
+          "kind": "key",
+          "title": "duplicate_recipe_id_count",
+          "line": 10,
+          "depth": 1,
+          "endLine": 10
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#11",
+          "kind": "key",
+          "title": "source_recipe_counts",
+          "line": 11,
+          "depth": 1,
+          "endLine": 17
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#12",
+          "kind": "key",
+          "title": "source_disposition_counts",
+          "line": 18,
+          "depth": 1,
+          "endLine": 34
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#13",
+          "kind": "key",
+          "title": "source_step_counts",
+          "line": 35,
+          "depth": 1,
+          "endLine": 41
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#14",
+          "kind": "key",
+          "title": "source_step_status_counts",
+          "line": 42,
+          "depth": 1,
+          "endLine": 58
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#15",
+          "kind": "key",
+          "title": "source_category_counts",
+          "line": 59,
+          "depth": 1,
+          "endLine": 120
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#16",
+          "kind": "key",
+          "title": "disposition_counts",
+          "line": 121,
+          "depth": 1,
+          "endLine": 123
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#17",
+          "kind": "key",
+          "title": "step_artifact",
+          "line": 124,
+          "depth": 1,
+          "endLine": 124
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#18",
+          "kind": "key",
+          "title": "dictionary_artifacts",
+          "line": 125,
+          "depth": 1,
+          "endLine": 130
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#19",
+          "kind": "key",
+          "title": "limitations",
+          "line": 131,
+          "depth": 1,
+          "endLine": 135
+        },
+        {
+          "id": "section:data/content-audit/all-recipe-steps-summary.json#20",
+          "kind": "key",
+          "title": "step_status_counts",
+          "line": 136,
+          "depth": 1,
+          "endLine": 141
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/all-recipe-steps.jsonl.gz",
+      "path": "data/content-audit/all-recipe-steps.jsonl.gz",
+      "language": "text",
+      "kind": "asset",
+      "binary": true,
+      "generated": false,
+      "bytes": 10152080,
+      "lines": null,
+      "sha256": "abd89a5c996df7f6ace1dd694d52d9d4b01b33f9fda10ba66750edeb75155553",
+      "summary": "text binary asset",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/allergen-dictionary-all.json",
+      "path": "data/content-audit/allergen-dictionary-all.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 4508,
+      "lines": 187,
+      "sha256": "8a97de6bb0dea00dd325f7d884beba735dff86588711cf416d9c97200d83453c",
+      "summary": "json file allergen-dictionary-all.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/allergen-dictionary-all.json#1",
+          "kind": "file",
+          "title": "data/content-audit/allergen-dictionary-all.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 187
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/allergen-dictionary.json",
+      "path": "data/content-audit/allergen-dictionary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 1727,
+      "lines": 87,
+      "sha256": "10b08cf1661b0e940ae737cde0570ae22325915fc969e973e0450dbd8a7aca59",
+      "summary": "json file allergen-dictionary.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/allergen-dictionary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/allergen-dictionary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 87
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/audit-summary.json",
+      "path": "data/content-audit/audit-summary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 1413,
+      "lines": 47,
+      "sha256": "c5aab5f15bd0d3559081a5bd6e31d459296cb75ba4ba3e4a5777a390135fa20a",
+      "summary": "11 indexed sections: generated_at, export_mode, source_file, source_sha256, recipe_count, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/audit-summary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/audit-summary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 47
+        },
+        {
+          "id": "section:data/content-audit/audit-summary.json#2",
+          "kind": "key",
+          "title": "generated_at",
+          "line": 2,
+          "depth": 1,
+          "endLine": 2
+        },
+        {
+          "id": "section:data/content-audit/audit-summary.json#3",
+          "kind": "key",
+          "title": "export_mode",
+          "line": 3,
+          "depth": 1,
+          "endLine": 3
+        },
+        {
+          "id": "section:data/content-audit/audit-summary.json#4",
+          "kind": "key",
+          "title": "source_file",
+          "line": 4,
+          "depth": 1,
+          "endLine": 4
+        },
+        {
+          "id": "section:data/content-audit/audit-summary.json#5",
+          "kind": "key",
+          "title": "source_sha256",
+          "line": 5,
+          "depth": 1,
+          "endLine": 5
+        },
+        {
+          "id": "section:data/content-audit/audit-summary.json#6",
+          "kind": "key",
+          "title": "recipe_count",
+          "line": 6,
+          "depth": 1,
+          "endLine": 6
+        },
+        {
+          "id": "section:data/content-audit/audit-summary.json#7",
+          "kind": "key",
+          "title": "disposition_counts",
+          "line": 7,
+          "depth": 1,
+          "endLine": 12
+        },
+        {
+          "id": "section:data/content-audit/audit-summary.json#8",
+          "kind": "key",
+          "title": "existing_label_counts",
+          "line": 13,
+          "depth": 1,
+          "endLine": 15
+        },
+        {
+          "id": "section:data/content-audit/audit-summary.json#9",
+          "kind": "key",
+          "title": "potential_allergen_recipe_counts",
+          "line": 16,
+          "depth": 1,
+          "endLine": 31
+        },
+        {
+          "id": "section:data/content-audit/audit-summary.json#10",
+          "kind": "key",
+          "title": "flag_counts",
+          "line": 32,
+          "depth": 1,
+          "endLine": 39
+        },
+        {
+          "id": "section:data/content-audit/audit-summary.json#11",
+          "kind": "key",
+          "title": "duplicate_group_count",
+          "line": 40,
+          "depth": 1,
+          "endLine": 40
+        },
+        {
+          "id": "section:data/content-audit/audit-summary.json#12",
+          "kind": "key",
+          "title": "limitations",
+          "line": 41,
+          "depth": 1,
+          "endLine": 47
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/category-dictionary-all.json",
+      "path": "data/content-audit/category-dictionary-all.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 4523,
+      "lines": 203,
+      "sha256": "6d5565dcfd6fc345d03ddcdb3b4aba94d4a7b95ed6ef64f86e86d0525adbc98a",
+      "summary": "json file category-dictionary-all.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/category-dictionary-all.json#1",
+          "kind": "file",
+          "title": "data/content-audit/category-dictionary-all.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 203
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/category-dictionary.json",
+      "path": "data/content-audit/category-dictionary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 1991,
+      "lines": 105,
+      "sha256": "c453f567d88e9418e5950336c51b4bc721e6e9624cf802fd95998857652585ed",
+      "summary": "json file category-dictionary.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/category-dictionary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/category-dictionary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 105
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/data-quality-profile.json",
+      "path": "data/content-audit/data-quality-profile.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 1157,
+      "lines": 59,
+      "sha256": "b10cb561b8c602762d4db8c75aae8bf1fdfd8803e403e95de069094703d2949a",
+      "summary": "9 indexed sections: grain, recipe_count, ingredient_count, add_on_count, step_count, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/data-quality-profile.json#1",
+          "kind": "file",
+          "title": "data/content-audit/data-quality-profile.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 59
+        },
+        {
+          "id": "section:data/content-audit/data-quality-profile.json#2",
+          "kind": "key",
+          "title": "grain",
+          "line": 2,
+          "depth": 1,
+          "endLine": 2
+        },
+        {
+          "id": "section:data/content-audit/data-quality-profile.json#3",
+          "kind": "key",
+          "title": "recipe_count",
+          "line": 3,
+          "depth": 1,
+          "endLine": 3
+        },
+        {
+          "id": "section:data/content-audit/data-quality-profile.json#4",
+          "kind": "key",
+          "title": "ingredient_count",
+          "line": 4,
+          "depth": 1,
+          "endLine": 4
+        },
+        {
+          "id": "section:data/content-audit/data-quality-profile.json#5",
+          "kind": "key",
+          "title": "add_on_count",
+          "line": 5,
+          "depth": 1,
+          "endLine": 5
+        },
+        {
+          "id": "section:data/content-audit/data-quality-profile.json#6",
+          "kind": "key",
+          "title": "step_count",
+          "line": 6,
+          "depth": 1,
+          "endLine": 6
+        },
+        {
+          "id": "section:data/content-audit/data-quality-profile.json#7",
+          "kind": "key",
+          "title": "recipe_fields",
+          "line": 7,
+          "depth": 1,
+          "endLine": 32
+        },
+        {
+          "id": "section:data/content-audit/data-quality-profile.json#8",
+          "kind": "key",
+          "title": "ingredient_fields",
+          "line": 33,
+          "depth": 1,
+          "endLine": 46
+        },
+        {
+          "id": "section:data/content-audit/data-quality-profile.json#9",
+          "kind": "key",
+          "title": "quality_dimensions",
+          "line": 47,
+          "depth": 1,
+          "endLine": 54
+        },
+        {
+          "id": "section:data/content-audit/data-quality-profile.json#10",
+          "kind": "key",
+          "title": "limitations",
+          "line": 55,
+          "depth": 1,
+          "endLine": 59
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/duplicate-analysis.json",
+      "path": "data/content-audit/duplicate-analysis.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 333,
+      "lines": 10,
+      "sha256": "0d0f9aa1e581b1809ce8cfbe1b86d2c8b7449bd90be129a71f78d3f479bc1236",
+      "summary": "3 indexed sections: methods, duplicate_group_count, groups",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/duplicate-analysis.json#1",
+          "kind": "file",
+          "title": "data/content-audit/duplicate-analysis.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 10
+        },
+        {
+          "id": "section:data/content-audit/duplicate-analysis.json#2",
+          "kind": "key",
+          "title": "methods",
+          "line": 2,
+          "depth": 1,
+          "endLine": 6
+        },
+        {
+          "id": "section:data/content-audit/duplicate-analysis.json#3",
+          "kind": "key",
+          "title": "duplicate_group_count",
+          "line": 7,
+          "depth": 1,
+          "endLine": 7
+        },
+        {
+          "id": "section:data/content-audit/duplicate-analysis.json#4",
+          "kind": "key",
+          "title": "groups",
+          "line": 8,
+          "depth": 1,
+          "endLine": 10
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/existing-dishes.json",
+      "path": "data/content-audit/existing-dishes.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 133302,
+      "lines": 5173,
+      "sha256": "91bdd8fdffede3086bda62d21a7b5993512d6a2daf79b3b0f991fb2e0133c5a4",
+      "summary": "4 indexed sections: generated_at, export_mode, destructive_operations, dishes",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/existing-dishes.json#1",
+          "kind": "file",
+          "title": "data/content-audit/existing-dishes.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 5173
+        },
+        {
+          "id": "section:data/content-audit/existing-dishes.json#2",
+          "kind": "key",
+          "title": "generated_at",
+          "line": 2,
+          "depth": 1,
+          "endLine": 2
+        },
+        {
+          "id": "section:data/content-audit/existing-dishes.json#3",
+          "kind": "key",
+          "title": "export_mode",
+          "line": 3,
+          "depth": 1,
+          "endLine": 3
+        },
+        {
+          "id": "section:data/content-audit/existing-dishes.json#4",
+          "kind": "key",
+          "title": "destructive_operations",
+          "line": 4,
+          "depth": 1,
+          "endLine": 4
+        },
+        {
+          "id": "section:data/content-audit/existing-dishes.json#5",
+          "kind": "key",
+          "title": "dishes",
+          "line": 5,
+          "depth": 1,
+          "endLine": 5173
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-adam-recipe-candidates.jsonl.gz",
+      "path": "data/content-audit/external-adam-recipe-candidates.jsonl.gz",
+      "language": "text",
+      "kind": "asset",
+      "binary": true,
+      "generated": false,
+      "bytes": 20234338,
+      "lines": null,
+      "sha256": "8a2958e374818179503a3a3bc8501d77748922cf04bec5800988170b742873f1",
+      "summary": "text binary asset",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-adam-recipe-index.json",
+      "path": "data/content-audit/external-adam-recipe-index.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 51491816,
+      "lines": 2,
+      "sha256": "71a2636ce1faa727c5a8a4914cb81c50d61e98ff30e7f51c64b3d52bc753bc36",
+      "summary": "json file external-adam-recipe-index.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-adam-recipe-index.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-adam-recipe-index.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 2
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-adam-source-summary.json",
+      "path": "data/content-audit/external-adam-source-summary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 2289,
+      "lines": 2,
+      "sha256": "d0a4bb023ba760994492627b33dae18fd501cb3623f61aae342a903f80391425",
+      "summary": "json file external-adam-source-summary.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-adam-source-summary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-adam-source-summary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 2
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-fooddata-central-ingredient-index.json",
+      "path": "data/content-audit/external-fooddata-central-ingredient-index.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 215383,
+      "lines": 2,
+      "sha256": "be45d2e5caf9193c006bae64a8927104e78179d74852724b43542c26d4fd63be",
+      "summary": "json file external-fooddata-central-ingredient-index.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-fooddata-central-ingredient-index.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-fooddata-central-ingredient-index.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 2
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-fooddata-central-source-summary.json",
+      "path": "data/content-audit/external-fooddata-central-source-summary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 1338,
+      "lines": 36,
+      "sha256": "712aa7e38074e60f51c7680e7b035a2376d575ae9ec0b450723479618ef18383",
+      "summary": "10 indexed sections: generated_at, source, source_dataset_sha256, dataset_date, recipe_count, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-fooddata-central-source-summary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-fooddata-central-source-summary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 36
+        },
+        {
+          "id": "section:data/content-audit/external-fooddata-central-source-summary.json#2",
+          "kind": "key",
+          "title": "generated_at",
+          "line": 2,
+          "depth": 1,
+          "endLine": 2
+        },
+        {
+          "id": "section:data/content-audit/external-fooddata-central-source-summary.json#3",
+          "kind": "key",
+          "title": "source",
+          "line": 3,
+          "depth": 1,
+          "endLine": 12
+        },
+        {
+          "id": "section:data/content-audit/external-fooddata-central-source-summary.json#4",
+          "kind": "key",
+          "title": "source_dataset_sha256",
+          "line": 13,
+          "depth": 1,
+          "endLine": 13
+        },
+        {
+          "id": "section:data/content-audit/external-fooddata-central-source-summary.json#5",
+          "kind": "key",
+          "title": "dataset_date",
+          "line": 14,
+          "depth": 1,
+          "endLine": 14
+        },
+        {
+          "id": "section:data/content-audit/external-fooddata-central-source-summary.json#6",
+          "kind": "key",
+          "title": "recipe_count",
+          "line": 15,
+          "depth": 1,
+          "endLine": 15
+        },
+        {
+          "id": "section:data/content-audit/external-fooddata-central-source-summary.json#7",
+          "kind": "key",
+          "title": "ingredient_record_count",
+          "line": 16,
+          "depth": 1,
+          "endLine": 16
+        },
+        {
+          "id": "section:data/content-audit/external-fooddata-central-source-summary.json#8",
+          "kind": "key",
+          "title": "duplicate_canonical_name_groups",
+          "line": 17,
+          "depth": 1,
+          "endLine": 17
+        },
+        {
+          "id": "section:data/content-audit/external-fooddata-central-source-summary.json#9",
+          "kind": "key",
+          "title": "nutrient_fields_selected",
+          "line": 18,
+          "depth": 1,
+          "endLine": 28
+        },
+        {
+          "id": "section:data/content-audit/external-fooddata-central-source-summary.json#10",
+          "kind": "key",
+          "title": "artifact",
+          "line": 29,
+          "depth": 1,
+          "endLine": 29
+        },
+        {
+          "id": "section:data/content-audit/external-fooddata-central-source-summary.json#11",
+          "kind": "key",
+          "title": "limitations",
+          "line": 30,
+          "depth": 1,
+          "endLine": 36
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-forkrecipe-recipe-candidates.json",
+      "path": "data/content-audit/external-forkrecipe-recipe-candidates.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 6436804,
+      "lines": 2,
+      "sha256": "643399e5cc7e69d63de35d3aea8f768efdefe1aa70a8b7250b139cc440134f11",
+      "summary": "json file external-forkrecipe-recipe-candidates.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-forkrecipe-recipe-candidates.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-forkrecipe-recipe-candidates.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 2
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-forkrecipe-recipe-index.json",
+      "path": "data/content-audit/external-forkrecipe-recipe-index.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 795702,
+      "lines": 2,
+      "sha256": "c16d9cef4424b606473a277a1c323d3c48485c959c9d621deed6869b57cdbdbc",
+      "summary": "json file external-forkrecipe-recipe-index.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-forkrecipe-recipe-index.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-forkrecipe-recipe-index.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 2
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-forkrecipe-source-summary.json",
+      "path": "data/content-audit/external-forkrecipe-source-summary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 2663,
+      "lines": 2,
+      "sha256": "bb48e245746e50355db4b37ccddc012cfb992782696b59d510b19c06876d6836",
+      "summary": "json file external-forkrecipe-source-summary.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-forkrecipe-source-summary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-forkrecipe-source-summary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 2
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-myplate-food-recipe-index.json",
+      "path": "data/content-audit/external-myplate-food-recipe-index.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 988999,
+      "lines": 2,
+      "sha256": "1ca8073e84421643f8b64cc2efc859ae888fb7ab10ce8a559c653dcafcd713df",
+      "summary": "json file external-myplate-food-recipe-index.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-myplate-food-recipe-index.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-myplate-food-recipe-index.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 2
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-myplate-food-source-summary.json",
+      "path": "data/content-audit/external-myplate-food-source-summary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 1616,
+      "lines": 43,
+      "sha256": "7a6910f9adf3135325c883dfca3db8cd3308d1dbeadf2807e6a4ac1d4a72cad4",
+      "summary": "12 indexed sections: generated_at, source, source_snapshot_sha256, claimed_recipe_count, indexed_recipe_count, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-myplate-food-source-summary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 43
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#2",
+          "kind": "key",
+          "title": "generated_at",
+          "line": 2,
+          "depth": 1,
+          "endLine": 2
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#3",
+          "kind": "key",
+          "title": "source",
+          "line": 3,
+          "depth": 1,
+          "endLine": 11
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#4",
+          "kind": "key",
+          "title": "source_snapshot_sha256",
+          "line": 12,
+          "depth": 1,
+          "endLine": 12
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#5",
+          "kind": "key",
+          "title": "claimed_recipe_count",
+          "line": 13,
+          "depth": 1,
+          "endLine": 13
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#6",
+          "kind": "key",
+          "title": "indexed_recipe_count",
+          "line": 14,
+          "depth": 1,
+          "endLine": 14
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#7",
+          "kind": "key",
+          "title": "candidate_count",
+          "line": 15,
+          "depth": 1,
+          "endLine": 15
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#8",
+          "kind": "key",
+          "title": "existing_label_counts",
+          "line": 16,
+          "depth": 1,
+          "endLine": 18
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#9",
+          "kind": "key",
+          "title": "category_counts",
+          "line": 19,
+          "depth": 1,
+          "endLine": 30
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#10",
+          "kind": "key",
+          "title": "flag_counts",
+          "line": 31,
+          "depth": 1,
+          "endLine": 34
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#11",
+          "kind": "key",
+          "title": "candidate_disposition",
+          "line": 35,
+          "depth": 1,
+          "endLine": 35
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#12",
+          "kind": "key",
+          "title": "collection_mode",
+          "line": 36,
+          "depth": 1,
+          "endLine": 36
+        },
+        {
+          "id": "section:data/content-audit/external-myplate-food-source-summary.json#13",
+          "kind": "key",
+          "title": "limitations",
+          "line": 37,
+          "depth": 1,
+          "endLine": 43
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-source-summary.json",
+      "path": "data/content-audit/external-source-summary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 1345,
+      "lines": 25,
+      "sha256": "a42dbc5043c7dfab0bfabf4035621d6590a9e63ee70971d2cf19be6509990b5a",
+      "summary": "13 indexed sections: generated_at, source, source_url, license, license_url, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-source-summary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-source-summary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 25
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#2",
+          "kind": "key",
+          "title": "generated_at",
+          "line": 2,
+          "depth": 1,
+          "endLine": 2
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#3",
+          "kind": "key",
+          "title": "source",
+          "line": 3,
+          "depth": 1,
+          "endLine": 3
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#4",
+          "kind": "key",
+          "title": "source_url",
+          "line": 4,
+          "depth": 1,
+          "endLine": 4
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#5",
+          "kind": "key",
+          "title": "license",
+          "line": 5,
+          "depth": 1,
+          "endLine": 5
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#6",
+          "kind": "key",
+          "title": "license_url",
+          "line": 6,
+          "depth": 1,
+          "endLine": 6
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#7",
+          "kind": "key",
+          "title": "text_import_rule",
+          "line": 7,
+          "depth": 1,
+          "endLine": 7
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#8",
+          "kind": "key",
+          "title": "recipe_count",
+          "line": 8,
+          "depth": 1,
+          "endLine": 8
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#9",
+          "kind": "key",
+          "title": "structured_candidate_count",
+          "line": 9,
+          "depth": 1,
+          "endLine": 9
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#10",
+          "kind": "key",
+          "title": "parse_status_counts",
+          "line": 10,
+          "depth": 1,
+          "endLine": 15
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#11",
+          "kind": "key",
+          "title": "total_wikitext_characters_fetched",
+          "line": 16,
+          "depth": 1,
+          "endLine": 16
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#12",
+          "kind": "key",
+          "title": "candidate_disposition",
+          "line": 17,
+          "depth": 1,
+          "endLine": 17
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#13",
+          "kind": "key",
+          "title": "label_policy",
+          "line": 18,
+          "depth": 1,
+          "endLine": 18
+        },
+        {
+          "id": "section:data/content-audit/external-source-summary.json#14",
+          "kind": "key",
+          "title": "limitations",
+          "line": 19,
+          "depth": 1,
+          "endLine": 25
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-wikibooks-recipe-candidates.json",
+      "path": "data/content-audit/external-wikibooks-recipe-candidates.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 8109128,
+      "lines": 2,
+      "sha256": "7b226a652fe08d979f527b59f9ee4a5311405b48a3675335880acafd127d9e7d",
+      "summary": "json file external-wikibooks-recipe-candidates.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-wikibooks-recipe-candidates.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-wikibooks-recipe-candidates.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 2
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/external-wikibooks-recipe-index.json",
+      "path": "data/content-audit/external-wikibooks-recipe-index.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 5412550,
+      "lines": 2,
+      "sha256": "652371c1c1aa232b065c626b4a733e90029a07cf766fa59a50e689731ae49468",
+      "summary": "json file external-wikibooks-recipe-index.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/external-wikibooks-recipe-index.json#1",
+          "kind": "file",
+          "title": "data/content-audit/external-wikibooks-recipe-index.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 2
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/global-content-audit-summary.json",
+      "path": "data/content-audit/global-content-audit-summary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 3417,
+      "lines": 138,
+      "sha256": "895909993431720885f8eaee401f3a51cad6edf4e65bb5862001ae4dbdbad91c",
+      "summary": "19 indexed sections: generated_at, source_snapshot_hash, recipe_count, full_recipe_count, not_collected_recipe_count, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/global-content-audit-summary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 138
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#2",
+          "kind": "key",
+          "title": "generated_at",
+          "line": 2,
+          "depth": 1,
+          "endLine": 2
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#3",
+          "kind": "key",
+          "title": "source_snapshot_hash",
+          "line": 3,
+          "depth": 1,
+          "endLine": 3
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#4",
+          "kind": "key",
+          "title": "recipe_count",
+          "line": 4,
+          "depth": 1,
+          "endLine": 4
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#5",
+          "kind": "key",
+          "title": "full_recipe_count",
+          "line": 5,
+          "depth": 1,
+          "endLine": 5
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#6",
+          "kind": "key",
+          "title": "not_collected_recipe_count",
+          "line": 6,
+          "depth": 1,
+          "endLine": 6
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#7",
+          "kind": "key",
+          "title": "missing_step_recipe_count",
+          "line": 7,
+          "depth": 1,
+          "endLine": 7
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#8",
+          "kind": "key",
+          "title": "ingredient_occurrence_count",
+          "line": 8,
+          "depth": 1,
+          "endLine": 8
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#9",
+          "kind": "key",
+          "title": "step_count",
+          "line": 9,
+          "depth": 1,
+          "endLine": 9
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#10",
+          "kind": "key",
+          "title": "duplicate_recipe_id_count",
+          "line": 10,
+          "depth": 1,
+          "endLine": 10
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#11",
+          "kind": "key",
+          "title": "source_recipe_counts",
+          "line": 11,
+          "depth": 1,
+          "endLine": 17
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#12",
+          "kind": "key",
+          "title": "source_disposition_counts",
+          "line": 18,
+          "depth": 1,
+          "endLine": 34
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#13",
+          "kind": "key",
+          "title": "source_step_counts",
+          "line": 35,
+          "depth": 1,
+          "endLine": 41
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#14",
+          "kind": "key",
+          "title": "source_step_status_counts",
+          "line": 42,
+          "depth": 1,
+          "endLine": 58
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#15",
+          "kind": "key",
+          "title": "source_category_counts",
+          "line": 59,
+          "depth": 1,
+          "endLine": 120
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#16",
+          "kind": "key",
+          "title": "disposition_counts",
+          "line": 121,
+          "depth": 1,
+          "endLine": 123
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#17",
+          "kind": "key",
+          "title": "step_artifact",
+          "line": 124,
+          "depth": 1,
+          "endLine": 124
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#18",
+          "kind": "key",
+          "title": "dictionary_artifacts",
+          "line": 125,
+          "depth": 1,
+          "endLine": 130
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#19",
+          "kind": "key",
+          "title": "limitations",
+          "line": 131,
+          "depth": 1,
+          "endLine": 135
+        },
+        {
+          "id": "section:data/content-audit/global-content-audit-summary.json#20",
+          "kind": "key",
+          "title": "audit_artifact",
+          "line": 136,
+          "depth": 1,
+          "endLine": 138
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/ingredient-dictionary-all.json",
+      "path": "data/content-audit/ingredient-dictionary-all.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 74242698,
+      "lines": 2507397,
+      "sha256": "910009b411704ec5d0bd49233dbd407866eb2e6fbac6c30d305d803d49316259",
+      "summary": "json file ingredient-dictionary-all.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/ingredient-dictionary-all.json#1",
+          "kind": "file",
+          "title": "data/content-audit/ingredient-dictionary-all.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 2507397
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/ingredient-dictionary.json",
+      "path": "data/content-audit/ingredient-dictionary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 36171,
+      "lines": 1780,
+      "sha256": "24cbb0a4f9937724b860916a8197dd5b7820e7de1da19bab4be15aa7e85b7a36",
+      "summary": "json file ingredient-dictionary.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/ingredient-dictionary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/ingredient-dictionary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 1780
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/recipe-audit.json",
+      "path": "data/content-audit/recipe-audit.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 32926,
+      "lines": 1498,
+      "sha256": "76ef74f64a293ca701963a7c7e1156737e83cf7bcbb44bd740d2951c5e52dc5e",
+      "summary": "json file recipe-audit.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/recipe-audit.json#1",
+          "kind": "file",
+          "title": "data/content-audit/recipe-audit.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 1498
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/source-registry.json",
+      "path": "data/content-audit/source-registry.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 10502,
+      "lines": 195,
+      "sha256": "adae400704833e48ad6d4aa3ac6aa35da66910bc80b4037b1cf1469012806044",
+      "summary": "json file source-registry.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3",
+        "recipe-source-research"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/source-registry.json#1",
+          "kind": "file",
+          "title": "data/content-audit/source-registry.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 195
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/source-research.json",
+      "path": "data/content-audit/source-research.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 13416,
+      "lines": 172,
+      "sha256": "29cf2f178fdbe58e5b003f8cf48c98b3e4e6216bc93f64c91b7717d8b7d14283",
+      "summary": "6 indexed sections: research_date, purpose, coverage_policy, priority_bands, sources, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3",
+        "recipe-source-research"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/source-research.json#1",
+          "kind": "file",
+          "title": "data/content-audit/source-research.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 172
+        },
+        {
+          "id": "section:data/content-audit/source-research.json#2",
+          "kind": "key",
+          "title": "research_date",
+          "line": 2,
+          "depth": 1,
+          "endLine": 2
+        },
+        {
+          "id": "section:data/content-audit/source-research.json#3",
+          "kind": "key",
+          "title": "purpose",
+          "line": 3,
+          "depth": 1,
+          "endLine": 3
+        },
+        {
+          "id": "section:data/content-audit/source-research.json#4",
+          "kind": "key",
+          "title": "coverage_policy",
+          "line": 4,
+          "depth": 1,
+          "endLine": 11
+        },
+        {
+          "id": "section:data/content-audit/source-research.json#5",
+          "kind": "key",
+          "title": "priority_bands",
+          "line": 12,
+          "depth": 1,
+          "endLine": 19
+        },
+        {
+          "id": "section:data/content-audit/source-research.json#6",
+          "kind": "key",
+          "title": "sources",
+          "line": 20,
+          "depth": 1,
+          "endLine": 161
+        },
+        {
+          "id": "section:data/content-audit/source-research.json#7",
+          "kind": "key",
+          "title": "recommended_intake_order",
+          "line": 162,
+          "depth": 1,
+          "endLine": 172
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/unit-dictionary-all.json",
+      "path": "data/content-audit/unit-dictionary-all.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 5930,
+      "lines": 256,
+      "sha256": "8d1ce4bb80ad9835d7a27ed7f67a6c071eeba919e2d884b6b4aa65c052f9ecbc",
+      "summary": "json file unit-dictionary-all.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/unit-dictionary-all.json#1",
+          "kind": "file",
+          "title": "data/content-audit/unit-dictionary-all.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 256
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:data/content-audit/unit-dictionary.json",
+      "path": "data/content-audit/unit-dictionary.json",
+      "language": "json",
+      "kind": "configuration",
+      "binary": false,
+      "generated": false,
+      "bytes": 1527,
+      "lines": 87,
+      "sha256": "bd3b1de7512283995bef500a6bc1d3a89442bbd42e0055026fdfdb882f109915",
+      "summary": "json file unit-dictionary.json",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:data/content-audit/unit-dictionary.json#1",
+          "kind": "file",
+          "title": "data/content-audit/unit-dictionary.json",
+          "line": 1,
+          "depth": 0,
+          "endLine": 87
+        }
+      ],
+      "symbols": []
+    },
+    {
       "id": "file:DESIGN.md",
       "path": "DESIGN.md",
       "language": "markdown",
@@ -10972,6 +12853,100 @@
       "symbols": []
     },
     {
+      "id": "file:docs/content-audit-stage-3.md",
+      "path": "docs/content-audit-stage-3.md",
+      "language": "markdown",
+      "kind": "documentation",
+      "binary": false,
+      "generated": false,
+      "bytes": 9655,
+      "lines": 186,
+      "sha256": "2e2e151157236b8b86c1932e2670d12f47a83cad720629250262deac1eff49cb",
+      "summary": "8 indexed sections: Content audit and licensed recipe intake, Scope and safety boundary, Current catalog export, Existing seed findings, Reference dictionaries, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:docs/content-audit-stage-3.md#1",
+          "kind": "file",
+          "title": "docs/content-audit-stage-3.md",
+          "line": 1,
+          "depth": 0,
+          "endLine": 186
+        },
+        {
+          "id": "section:docs/content-audit-stage-3.md#2",
+          "kind": "heading",
+          "title": "Content audit and licensed recipe intake",
+          "line": 1,
+          "depth": 1,
+          "endLine": 186
+        },
+        {
+          "id": "section:docs/content-audit-stage-3.md#3",
+          "kind": "heading",
+          "title": "Scope and safety boundary",
+          "line": 7,
+          "depth": 2,
+          "endLine": 17
+        },
+        {
+          "id": "section:docs/content-audit-stage-3.md#4",
+          "kind": "heading",
+          "title": "Current catalog export",
+          "line": 18,
+          "depth": 2,
+          "endLine": 35
+        },
+        {
+          "id": "section:docs/content-audit-stage-3.md#5",
+          "kind": "heading",
+          "title": "Existing seed findings",
+          "line": 36,
+          "depth": 2,
+          "endLine": 60
+        },
+        {
+          "id": "section:docs/content-audit-stage-3.md#6",
+          "kind": "heading",
+          "title": "Reference dictionaries",
+          "line": 61,
+          "depth": 2,
+          "endLine": 87
+        },
+        {
+          "id": "section:docs/content-audit-stage-3.md#7",
+          "kind": "heading",
+          "title": "Licensed source intake",
+          "line": 88,
+          "depth": 2,
+          "endLine": 158
+        },
+        {
+          "id": "section:docs/content-audit-stage-3.md#8",
+          "kind": "heading",
+          "title": "Disposition contract",
+          "line": 159,
+          "depth": 2,
+          "endLine": 172
+        },
+        {
+          "id": "section:docs/content-audit-stage-3.md#9",
+          "kind": "heading",
+          "title": "Reproduction and artifacts",
+          "line": 173,
+          "depth": 2,
+          "endLine": 186
+        }
+      ],
+      "symbols": []
+    },
+    {
       "id": "file:docs/deployment-oracle.md",
       "path": "docs/deployment-oracle.md",
       "language": "markdown",
@@ -11107,6 +13082,116 @@
           "kind": "heading",
           "title": "Split-ready structure",
           "line": 135,
+          "depth": 2,
+          "endLine": 140
+        }
+      ],
+      "symbols": []
+    },
+    {
+      "id": "file:docs/engineering-baseline-stage-3.md",
+      "path": "docs/engineering-baseline-stage-3.md",
+      "language": "markdown",
+      "kind": "documentation",
+      "binary": false,
+      "generated": false,
+      "bytes": 8473,
+      "lines": 140,
+      "sha256": "c487530d0564aaee9ac7dabe5b1abb866730c280d1fd9d739b10e6f2e87c2f40",
+      "summary": "10 indexed sections: Stage 3 Engineering Baseline, Runtime policy, Verification matrix, Synthetic API latency, Current application behavior, …",
+      "nodeIds": [
+        "repository-inventory",
+        "engineering-baseline-stage-3"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:docs/engineering-baseline-stage-3.md#1",
+          "kind": "file",
+          "title": "docs/engineering-baseline-stage-3.md",
+          "line": 1,
+          "depth": 0,
+          "endLine": 140
+        },
+        {
+          "id": "section:docs/engineering-baseline-stage-3.md#2",
+          "kind": "heading",
+          "title": "Stage 3 Engineering Baseline",
+          "line": 1,
+          "depth": 1,
+          "endLine": 140
+        },
+        {
+          "id": "section:docs/engineering-baseline-stage-3.md#3",
+          "kind": "heading",
+          "title": "Runtime policy",
+          "line": 13,
+          "depth": 2,
+          "endLine": 26
+        },
+        {
+          "id": "section:docs/engineering-baseline-stage-3.md#4",
+          "kind": "heading",
+          "title": "Verification matrix",
+          "line": 27,
+          "depth": 2,
+          "endLine": 61
+        },
+        {
+          "id": "section:docs/engineering-baseline-stage-3.md#5",
+          "kind": "heading",
+          "title": "Synthetic API latency",
+          "line": 62,
+          "depth": 2,
+          "endLine": 74
+        },
+        {
+          "id": "section:docs/engineering-baseline-stage-3.md#6",
+          "kind": "heading",
+          "title": "Current application behavior",
+          "line": 75,
+          "depth": 2,
+          "endLine": 106
+        },
+        {
+          "id": "section:docs/engineering-baseline-stage-3.md#7",
+          "kind": "heading",
+          "title": "API",
+          "line": 77,
+          "depth": 3,
+          "endLine": 92
+        },
+        {
+          "id": "section:docs/engineering-baseline-stage-3.md#8",
+          "kind": "heading",
+          "title": "Mobile",
+          "line": 93,
+          "depth": 3,
+          "endLine": 106
+        },
+        {
+          "id": "section:docs/engineering-baseline-stage-3.md#9",
+          "kind": "heading",
+          "title": "Database, deployment and recovery",
+          "line": 107,
+          "depth": 2,
+          "endLine": 118
+        },
+        {
+          "id": "section:docs/engineering-baseline-stage-3.md#10",
+          "kind": "heading",
+          "title": "CI and clean-checkout changes in this package",
+          "line": 119,
+          "depth": 2,
+          "endLine": 128
+        },
+        {
+          "id": "section:docs/engineering-baseline-stage-3.md#11",
+          "kind": "heading",
+          "title": "Remaining actions before declaring P0-02 complete",
+          "line": 129,
           "depth": 2,
           "endLine": 140
         }
@@ -13723,6 +15808,132 @@
       "symbols": []
     },
     {
+      "id": "file:docs/recipe-source-research.md",
+      "path": "docs/recipe-source-research.md",
+      "language": "markdown",
+      "kind": "documentation",
+      "binary": false,
+      "generated": false,
+      "bytes": 7964,
+      "lines": 127,
+      "sha256": "e65da6c792cc2e75143a908f02819eb9c2388bf46bf128b48e364f0e079816ce",
+      "summary": "12 indexed sections: Recipe source research, Decision, Coverage map, License and provenance gates, Existing label policy, …",
+      "nodeIds": [
+        "repository-inventory",
+        "recipe-source-research"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:docs/recipe-source-research.md#1",
+          "kind": "file",
+          "title": "docs/recipe-source-research.md",
+          "line": 1,
+          "depth": 0,
+          "endLine": 127
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#2",
+          "kind": "heading",
+          "title": "Recipe source research",
+          "line": 1,
+          "depth": 1,
+          "endLine": 127
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#3",
+          "kind": "heading",
+          "title": "Decision",
+          "line": 7,
+          "depth": 2,
+          "endLine": 29
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#4",
+          "kind": "heading",
+          "title": "Coverage map",
+          "line": 30,
+          "depth": 2,
+          "endLine": 42
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#5",
+          "kind": "heading",
+          "title": "License and provenance gates",
+          "line": 43,
+          "depth": 2,
+          "endLine": 54
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#6",
+          "kind": "heading",
+          "title": "Existing label policy",
+          "line": 55,
+          "depth": 2,
+          "endLine": 65
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#7",
+          "kind": "heading",
+          "title": "Source decisions",
+          "line": 66,
+          "depth": 2,
+          "endLine": 97
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#8",
+          "kind": "heading",
+          "title": "Use now",
+          "line": 68,
+          "depth": 3,
+          "endLine": 77
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#9",
+          "kind": "heading",
+          "title": "Use next",
+          "line": 78,
+          "depth": 3,
+          "endLine": 84
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#10",
+          "kind": "heading",
+          "title": "Selective and supporting",
+          "line": 85,
+          "depth": 3,
+          "endLine": 90
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#11",
+          "kind": "heading",
+          "title": "Contract or hold",
+          "line": 91,
+          "depth": 3,
+          "endLine": 97
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#12",
+          "kind": "heading",
+          "title": "Reproduction",
+          "line": 98,
+          "depth": 2,
+          "endLine": 111
+        },
+        {
+          "id": "section:docs/recipe-source-research.md#13",
+          "kind": "heading",
+          "title": "Sources reviewed",
+          "line": 112,
+          "depth": 2,
+          "endLine": 127
+        }
+      ],
+      "symbols": []
+    },
+    {
       "id": "file:docs/releases/v0.2.0.md",
       "path": "docs/releases/v0.2.0.md",
       "language": "markdown",
@@ -13816,9 +16027,9 @@
       "kind": "configuration",
       "binary": false,
       "generated": false,
-      "bytes": 66050,
-      "lines": 934,
-      "sha256": "d8179994c1e5ecdb906f73654782e9cfd6cb96751bf311094a78840054607ea4",
+      "bytes": 75472,
+      "lines": 1021,
+      "sha256": "adfcc8fda113570ab0ad227f993d4b0ba8d803be22471a3b9372986f69879b56",
       "summary": "6 indexed sections: schemaVersion, project, readingPolicy, syncPolicy, nodes, …",
       "nodeIds": [
         "knowledge-system",
@@ -13834,7 +16045,7 @@
           "title": "knowledge/catalog.json",
           "line": 1,
           "depth": 0,
-          "endLine": 934
+          "endLine": 1021
         },
         {
           "id": "section:knowledge/catalog.json#2",
@@ -13874,15 +16085,15 @@
           "title": "nodes",
           "line": 63,
           "depth": 1,
-          "endLine": 867
+          "endLine": 947
         },
         {
           "id": "section:knowledge/catalog.json#7",
           "kind": "key",
           "title": "routes",
-          "line": 868,
+          "line": 948,
           "depth": 1,
-          "endLine": 934
+          "endLine": 1021
         }
       ],
       "symbols": []
@@ -14448,8 +16659,46 @@
       "sections": []
     },
     {
+      "id": "file:knowledge/wiki/RandoMeal--Data--Content-Audit-Stage-3.md",
+      "path": "knowledge/wiki/RandoMeal--Data--Content-Audit-Stage-3.md",
+      "language": "generated",
+      "kind": "generated",
+      "binary": false,
+      "generated": true,
+      "bytes": null,
+      "lines": null,
+      "sha256": null,
+      "summary": "Managed output validated by deterministic re-render",
+      "nodeIds": [
+        "repository-inventory"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": []
+    },
+    {
       "id": "file:knowledge/wiki/RandoMeal--Data--Current-Prisma.md",
       "path": "knowledge/wiki/RandoMeal--Data--Current-Prisma.md",
+      "language": "generated",
+      "kind": "generated",
+      "binary": false,
+      "generated": true,
+      "bytes": null,
+      "lines": null,
+      "sha256": null,
+      "summary": "Managed output validated by deterministic re-render",
+      "nodeIds": [
+        "repository-inventory"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": []
+    },
+    {
+      "id": "file:knowledge/wiki/RandoMeal--Data--Recipe-Source-Research.md",
+      "path": "knowledge/wiki/RandoMeal--Data--Recipe-Source-Research.md",
       "language": "generated",
       "kind": "generated",
       "binary": false,
@@ -14507,6 +16756,25 @@
     {
       "id": "file:knowledge/wiki/RandoMeal--Delivery--CI.md",
       "path": "knowledge/wiki/RandoMeal--Delivery--CI.md",
+      "language": "generated",
+      "kind": "generated",
+      "binary": false,
+      "generated": true,
+      "bytes": null,
+      "lines": null,
+      "sha256": null,
+      "summary": "Managed output validated by deterministic re-render",
+      "nodeIds": [
+        "repository-inventory"
+      ],
+      "imports": [],
+      "localDependencies": [],
+      "routes": [],
+      "sections": []
+    },
+    {
+      "id": "file:knowledge/wiki/RandoMeal--Delivery--Engineering-Baseline-Stage-3.md",
+      "path": "knowledge/wiki/RandoMeal--Delivery--Engineering-Baseline-Stage-3.md",
       "language": "generated",
       "kind": "generated",
       "binary": false,
@@ -14942,14 +17210,15 @@
       "kind": "configuration",
       "binary": false,
       "generated": false,
-      "bytes": 2761,
-      "lines": 58,
-      "sha256": "e35c6447635e24597c10dc646584befceb08f83954505e898fec6172e389fc8a",
+      "bytes": 3341,
+      "lines": 66,
+      "sha256": "ca2fb2a1dd8dc65e77c286ccc2314ea7a0b4f0eb7008bd204d0b837cab22d57c",
       "summary": "8 indexed sections: name, private, version, engines, packageManager, …",
       "nodeIds": [
         "figma-canonical-file",
         "repository-inventory",
-        "workspace-tooling"
+        "workspace-tooling",
+        "engineering-baseline-stage-3"
       ],
       "imports": [],
       "localDependencies": [],
@@ -14961,7 +17230,7 @@
           "title": "package.json",
           "line": 1,
           "depth": 0,
-          "endLine": 58
+          "endLine": 66
         },
         {
           "id": "section:package.json#2",
@@ -15017,15 +17286,15 @@
           "title": "scripts",
           "line": 13,
           "depth": 1,
-          "endLine": 51
+          "endLine": 59
         },
         {
           "id": "section:package.json#9",
           "kind": "key",
           "title": "dependencies",
-          "line": 52,
+          "line": 60,
           "depth": 1,
-          "endLine": 58
+          "endLine": 66
         }
       ],
       "symbols": []
@@ -16121,9 +18390,9 @@
       "kind": "documentation",
       "binary": false,
       "generated": false,
-      "bytes": 2534,
-      "lines": 120,
-      "sha256": "a0be8fab49266c83e69b316417bf367c08dc22148cebc7de3b21dc4644bee754",
+      "bytes": 2570,
+      "lines": 121,
+      "sha256": "581e86c3cca0a7d5465550d6753f48f012380044c1d0985ae8b8a9e7274813d2",
       "summary": "10 indexed sections: Food Randomizer Monorepo Blueprint, Stack, Repo Layout, Environment Strategy, Mobile, …",
       "nodeIds": [
         "repository-inventory",
@@ -16140,7 +18409,7 @@
           "title": "README.md",
           "line": 1,
           "depth": 0,
-          "endLine": 120
+          "endLine": 121
         },
         {
           "id": "section:README.md#2",
@@ -16148,7 +18417,7 @@
           "title": "Food Randomizer Monorepo Blueprint",
           "line": 1,
           "depth": 1,
-          "endLine": 120
+          "endLine": 121
         },
         {
           "id": "section:README.md#3",
@@ -16196,31 +18465,31 @@
           "title": "Local Development",
           "line": 46,
           "depth": 2,
-          "endLine": 64
+          "endLine": 65
         },
         {
           "id": "section:README.md#9",
           "kind": "heading",
           "title": "Production Deploy (Oracle-ready)",
-          "line": 65,
+          "line": 66,
           "depth": 2,
-          "endLine": 76
+          "endLine": 77
         },
         {
           "id": "section:README.md#10",
           "kind": "heading",
           "title": "Verification",
-          "line": 77,
+          "line": 78,
           "depth": 2,
-          "endLine": 83
+          "endLine": 84
         },
         {
           "id": "section:README.md#11",
           "kind": "heading",
           "title": "Test Matrix",
-          "line": 84,
+          "line": 85,
           "depth": 2,
-          "endLine": 120
+          "endLine": 121
         }
       ],
       "symbols": []
@@ -16424,15 +18693,19 @@
       "kind": "tooling",
       "binary": false,
       "generated": false,
-      "bytes": 674,
-      "lines": 21,
-      "sha256": "172b591b513a3299cf50b8f45e86fdf4666911ed65163a76de6fd2ef654d1bf0",
-      "summary": "javascript file check-node-version.mjs",
+      "bytes": 2646,
+      "lines": 83,
+      "sha256": "ae6d5f3ebab7f3c5898b28bf234fd70b0728b58ff1d775d19603673a29cafe78",
+      "summary": "1 indexed section: validateRuntime",
       "nodeIds": [
         "repository-inventory",
-        "workspace-tooling"
+        "workspace-tooling",
+        "engineering-baseline-stage-3"
       ],
-      "imports": [],
+      "imports": [
+        "node:fs",
+        "node:url"
+      ],
       "localDependencies": [],
       "routes": [],
       "sections": [
@@ -16442,10 +18715,1728 @@
           "title": "scripts/check-node-version.mjs",
           "line": 1,
           "depth": 0,
-          "endLine": 21
+          "endLine": 83
+        },
+        {
+          "id": "section:scripts/check-node-version.mjs#2",
+          "kind": "function",
+          "title": "validateRuntime",
+          "line": 32,
+          "depth": 1,
+          "endLine": 83
         }
       ],
-      "symbols": []
+      "symbols": [
+        {
+          "id": "symbol:scripts/check-node-version.mjs#function:validateRuntime:32",
+          "kind": "function",
+          "name": "validateRuntime",
+          "line": 32,
+          "endLine": 83
+        }
+      ]
+    },
+    {
+      "id": "file:scripts/check-node-version.spec.mjs",
+      "path": "scripts/check-node-version.spec.mjs",
+      "language": "javascript",
+      "kind": "test",
+      "binary": false,
+      "generated": false,
+      "bytes": 1393,
+      "lines": 44,
+      "sha256": "ddaa6281fefade47a916e5d451fd7335a6fbeb8f62d98e6b7a48295a67c9cd5b",
+      "summary": "4 indexed sections: accepts the pinned Node.js and npm versions, rejects an older Node.js version, rejects a package manager version outside the pin, rejects a missing package manager identity",
+      "nodeIds": [
+        "repository-inventory",
+        "engineering-baseline-stage-3"
+      ],
+      "imports": [
+        "./check-node-version.mjs",
+        "node:assert/strict",
+        "node:test"
+      ],
+      "localDependencies": [
+        "scripts/check-node-version.mjs"
+      ],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:scripts/check-node-version.spec.mjs#1",
+          "kind": "file",
+          "title": "scripts/check-node-version.spec.mjs",
+          "line": 1,
+          "depth": 0,
+          "endLine": 44
+        },
+        {
+          "id": "section:scripts/check-node-version.spec.mjs#2",
+          "kind": "test-case",
+          "title": "accepts the pinned Node.js and npm versions",
+          "line": 5,
+          "depth": 1,
+          "endLine": 14
+        },
+        {
+          "id": "section:scripts/check-node-version.spec.mjs#3",
+          "kind": "test-case",
+          "title": "rejects an older Node.js version",
+          "line": 15,
+          "depth": 1,
+          "endLine": 24
+        },
+        {
+          "id": "section:scripts/check-node-version.spec.mjs#4",
+          "kind": "test-case",
+          "title": "rejects a package manager version outside the pin",
+          "line": 25,
+          "depth": 1,
+          "endLine": 34
+        },
+        {
+          "id": "section:scripts/check-node-version.spec.mjs#5",
+          "kind": "test-case",
+          "title": "rejects a missing package manager identity",
+          "line": 35,
+          "depth": 1,
+          "endLine": 44
+        }
+      ],
+      "symbols": [
+        {
+          "id": "symbol:scripts/check-node-version.spec.mjs#test-case:accepts the pinned Node.js and npm versions:5",
+          "kind": "test-case",
+          "name": "accepts the pinned Node.js and npm versions",
+          "line": 5,
+          "endLine": 14
+        },
+        {
+          "id": "symbol:scripts/check-node-version.spec.mjs#test-case:rejects an older Node.js version:15",
+          "kind": "test-case",
+          "name": "rejects an older Node.js version",
+          "line": 15,
+          "endLine": 24
+        },
+        {
+          "id": "symbol:scripts/check-node-version.spec.mjs#test-case:rejects a package manager version outside the pin:25",
+          "kind": "test-case",
+          "name": "rejects a package manager version outside the pin",
+          "line": 25,
+          "endLine": 34
+        },
+        {
+          "id": "symbol:scripts/check-node-version.spec.mjs#test-case:rejects a missing package manager identity:35",
+          "kind": "test-case",
+          "name": "rejects a missing package manager identity",
+          "line": 35,
+          "endLine": 44
+        }
+      ]
+    },
+    {
+      "id": "file:scripts/collect-open-recipe-sources.mjs",
+      "path": "scripts/collect-open-recipe-sources.mjs",
+      "language": "javascript",
+      "kind": "tooling",
+      "binary": false,
+      "generated": false,
+      "bytes": 26985,
+      "lines": 508,
+      "sha256": "90120beccbf1ab1e49775d2a9da9ca019b23a71e5978c568cdee3c46885dad8a",
+      "summary": "20 indexed sections: parseArguments, normalizeText, slugify, sha256, inferCategories, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [
+        "node:crypto",
+        "node:fs/promises",
+        "node:path",
+        "node:process",
+        "node:vm",
+        "node:zlib"
+      ],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#1",
+          "kind": "file",
+          "title": "scripts/collect-open-recipe-sources.mjs",
+          "line": 1,
+          "depth": 0,
+          "endLine": 508
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#2",
+          "kind": "function",
+          "title": "parseArguments",
+          "line": 83,
+          "depth": 1,
+          "endLine": 91
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#3",
+          "kind": "function",
+          "title": "normalizeText",
+          "line": 92,
+          "depth": 1,
+          "endLine": 95
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#4",
+          "kind": "function",
+          "title": "slugify",
+          "line": 96,
+          "depth": 1,
+          "endLine": 99
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#5",
+          "kind": "function",
+          "title": "sha256",
+          "line": 100,
+          "depth": 1,
+          "endLine": 103
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#6",
+          "kind": "function",
+          "title": "inferCategories",
+          "line": 104,
+          "depth": 1,
+          "endLine": 114
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#7",
+          "kind": "function",
+          "title": "findAllergens",
+          "line": 115,
+          "depth": 1,
+          "endLine": 118
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#8",
+          "kind": "function",
+          "title": "parseHistoricalIngredient",
+          "line": 119,
+          "depth": 1,
+          "endLine": 156
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#9",
+          "kind": "function",
+          "title": "parseHistoricalBody",
+          "line": 157,
+          "depth": 1,
+          "endLine": 171
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#10",
+          "kind": "function",
+          "title": "buildExistingLabels",
+          "line": 172,
+          "depth": 1,
+          "endLine": 178
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#11",
+          "kind": "function",
+          "title": "buildFlags",
+          "line": 179,
+          "depth": 1,
+          "endLine": 198
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#12",
+          "kind": "function",
+          "title": "sourceRecordUrl",
+          "line": 199,
+          "depth": 1,
+          "endLine": 203
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#13",
+          "kind": "function",
+          "title": "readJsonlFiles",
+          "line": 204,
+          "depth": 1,
+          "endLine": 211
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#14",
+          "kind": "function",
+          "title": "collectAdam",
+          "line": 212,
+          "depth": 1,
+          "endLine": 316
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#15",
+          "kind": "function",
+          "title": "parseForkRecipeModule",
+          "line": 317,
+          "depth": 1,
+          "endLine": 323
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#16",
+          "kind": "function",
+          "title": "parseForkIngredient",
+          "line": 324,
+          "depth": 1,
+          "endLine": 348
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#17",
+          "kind": "function",
+          "title": "parseForkRecipe",
+          "line": 349,
+          "depth": 1,
+          "endLine": 403
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#18",
+          "kind": "function",
+          "title": "collectForkRecipe",
+          "line": 404,
+          "depth": 1,
+          "endLine": 463
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#19",
+          "kind": "function",
+          "title": "writeJson",
+          "line": 464,
+          "depth": 1,
+          "endLine": 467
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#20",
+          "kind": "function",
+          "title": "writeJsonLinesGzip",
+          "line": 468,
+          "depth": 1,
+          "endLine": 472
+        },
+        {
+          "id": "section:scripts/collect-open-recipe-sources.mjs#21",
+          "kind": "function",
+          "title": "main",
+          "line": 473,
+          "depth": 1,
+          "endLine": 508
+        }
+      ],
+      "symbols": [
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:parseArguments:83",
+          "kind": "function",
+          "name": "parseArguments",
+          "line": 83,
+          "endLine": 91
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:normalizeText:92",
+          "kind": "function",
+          "name": "normalizeText",
+          "line": 92,
+          "endLine": 95
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:slugify:96",
+          "kind": "function",
+          "name": "slugify",
+          "line": 96,
+          "endLine": 99
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:sha256:100",
+          "kind": "function",
+          "name": "sha256",
+          "line": 100,
+          "endLine": 103
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:inferCategories:104",
+          "kind": "function",
+          "name": "inferCategories",
+          "line": 104,
+          "endLine": 114
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:findAllergens:115",
+          "kind": "function",
+          "name": "findAllergens",
+          "line": 115,
+          "endLine": 118
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:parseHistoricalIngredient:119",
+          "kind": "function",
+          "name": "parseHistoricalIngredient",
+          "line": 119,
+          "endLine": 156
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:parseHistoricalBody:157",
+          "kind": "function",
+          "name": "parseHistoricalBody",
+          "line": 157,
+          "endLine": 171
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:buildExistingLabels:172",
+          "kind": "function",
+          "name": "buildExistingLabels",
+          "line": 172,
+          "endLine": 178
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:buildFlags:179",
+          "kind": "function",
+          "name": "buildFlags",
+          "line": 179,
+          "endLine": 198
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:sourceRecordUrl:199",
+          "kind": "function",
+          "name": "sourceRecordUrl",
+          "line": 199,
+          "endLine": 203
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:readJsonlFiles:204",
+          "kind": "function",
+          "name": "readJsonlFiles",
+          "line": 204,
+          "endLine": 211
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:collectAdam:212",
+          "kind": "function",
+          "name": "collectAdam",
+          "line": 212,
+          "endLine": 316
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:parseForkRecipeModule:317",
+          "kind": "function",
+          "name": "parseForkRecipeModule",
+          "line": 317,
+          "endLine": 323
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:parseForkIngredient:324",
+          "kind": "function",
+          "name": "parseForkIngredient",
+          "line": 324,
+          "endLine": 348
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:parseForkRecipe:349",
+          "kind": "function",
+          "name": "parseForkRecipe",
+          "line": 349,
+          "endLine": 403
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:collectForkRecipe:404",
+          "kind": "function",
+          "name": "collectForkRecipe",
+          "line": 404,
+          "endLine": 463
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:writeJson:464",
+          "kind": "function",
+          "name": "writeJson",
+          "line": 464,
+          "endLine": 467
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:writeJsonLinesGzip:468",
+          "kind": "function",
+          "name": "writeJsonLinesGzip",
+          "line": 468,
+          "endLine": 472
+        },
+        {
+          "id": "symbol:scripts/collect-open-recipe-sources.mjs#function:main:473",
+          "kind": "function",
+          "name": "main",
+          "line": 473,
+          "endLine": 508
+        }
+      ]
+    },
+    {
+      "id": "file:scripts/collect-usda-recipe-sources.mjs",
+      "path": "scripts/collect-usda-recipe-sources.mjs",
+      "language": "javascript",
+      "kind": "tooling",
+      "binary": false,
+      "generated": false,
+      "bytes": 10413,
+      "lines": 237,
+      "sha256": "7c01c6adb9bc194f4d3d29133713eb11c884371622f3543f9aa048f0427172ca",
+      "summary": "11 indexed sections: parseArguments, normalizeText, slugify, sha256, inferCategories, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [
+        "node:child_process",
+        "node:crypto",
+        "node:fs/promises",
+        "node:path",
+        "node:process"
+      ],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#1",
+          "kind": "file",
+          "title": "scripts/collect-usda-recipe-sources.mjs",
+          "line": 1,
+          "depth": 0,
+          "endLine": 237
+        },
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#2",
+          "kind": "function",
+          "title": "parseArguments",
+          "line": 40,
+          "depth": 1,
+          "endLine": 48
+        },
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#3",
+          "kind": "function",
+          "title": "normalizeText",
+          "line": 49,
+          "depth": 1,
+          "endLine": 52
+        },
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#4",
+          "kind": "function",
+          "title": "slugify",
+          "line": 53,
+          "depth": 1,
+          "endLine": 56
+        },
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#5",
+          "kind": "function",
+          "title": "sha256",
+          "line": 57,
+          "depth": 1,
+          "endLine": 60
+        },
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#6",
+          "kind": "function",
+          "title": "inferCategories",
+          "line": 61,
+          "depth": 1,
+          "endLine": 65
+        },
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#7",
+          "kind": "function",
+          "title": "parseJsonLd",
+          "line": 66,
+          "depth": 1,
+          "endLine": 80
+        },
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#8",
+          "kind": "function",
+          "title": "readZipJson",
+          "line": 81,
+          "depth": 1,
+          "endLine": 91
+        },
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#9",
+          "kind": "function",
+          "title": "selectedNutrients",
+          "line": 92,
+          "depth": 1,
+          "endLine": 105
+        },
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#10",
+          "kind": "function",
+          "title": "collectMyPlate",
+          "line": 106,
+          "depth": 1,
+          "endLine": 172
+        },
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#11",
+          "kind": "function",
+          "title": "collectFoodDataCentral",
+          "line": 173,
+          "depth": 1,
+          "endLine": 221
+        },
+        {
+          "id": "section:scripts/collect-usda-recipe-sources.mjs#12",
+          "kind": "function",
+          "title": "main",
+          "line": 222,
+          "depth": 1,
+          "endLine": 237
+        }
+      ],
+      "symbols": [
+        {
+          "id": "symbol:scripts/collect-usda-recipe-sources.mjs#function:parseArguments:40",
+          "kind": "function",
+          "name": "parseArguments",
+          "line": 40,
+          "endLine": 48
+        },
+        {
+          "id": "symbol:scripts/collect-usda-recipe-sources.mjs#function:normalizeText:49",
+          "kind": "function",
+          "name": "normalizeText",
+          "line": 49,
+          "endLine": 52
+        },
+        {
+          "id": "symbol:scripts/collect-usda-recipe-sources.mjs#function:slugify:53",
+          "kind": "function",
+          "name": "slugify",
+          "line": 53,
+          "endLine": 56
+        },
+        {
+          "id": "symbol:scripts/collect-usda-recipe-sources.mjs#function:sha256:57",
+          "kind": "function",
+          "name": "sha256",
+          "line": 57,
+          "endLine": 60
+        },
+        {
+          "id": "symbol:scripts/collect-usda-recipe-sources.mjs#function:inferCategories:61",
+          "kind": "function",
+          "name": "inferCategories",
+          "line": 61,
+          "endLine": 65
+        },
+        {
+          "id": "symbol:scripts/collect-usda-recipe-sources.mjs#function:parseJsonLd:66",
+          "kind": "function",
+          "name": "parseJsonLd",
+          "line": 66,
+          "endLine": 80
+        },
+        {
+          "id": "symbol:scripts/collect-usda-recipe-sources.mjs#function:readZipJson:81",
+          "kind": "function",
+          "name": "readZipJson",
+          "line": 81,
+          "endLine": 91
+        },
+        {
+          "id": "symbol:scripts/collect-usda-recipe-sources.mjs#function:selectedNutrients:92",
+          "kind": "function",
+          "name": "selectedNutrients",
+          "line": 92,
+          "endLine": 105
+        },
+        {
+          "id": "symbol:scripts/collect-usda-recipe-sources.mjs#function:collectMyPlate:106",
+          "kind": "function",
+          "name": "collectMyPlate",
+          "line": 106,
+          "endLine": 172
+        },
+        {
+          "id": "symbol:scripts/collect-usda-recipe-sources.mjs#function:collectFoodDataCentral:173",
+          "kind": "function",
+          "name": "collectFoodDataCentral",
+          "line": 173,
+          "endLine": 221
+        },
+        {
+          "id": "symbol:scripts/collect-usda-recipe-sources.mjs#function:main:222",
+          "kind": "function",
+          "name": "main",
+          "line": 222,
+          "endLine": 237
+        }
+      ]
+    },
+    {
+      "id": "file:scripts/collect-wikibooks-recipes.mjs",
+      "path": "scripts/collect-wikibooks-recipes.mjs",
+      "language": "javascript",
+      "kind": "tooling",
+      "binary": false,
+      "generated": false,
+      "bytes": 15627,
+      "lines": 315,
+      "sha256": "4c838971b4beafad2ff80896dedd785d1a1a525fead987ba304587f75ac0021a",
+      "summary": "15 indexed sections: parseArguments, normalizeText, sha256, pageUrl, cleanWikiText, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [
+        "node:crypto",
+        "node:fs/promises",
+        "node:path",
+        "node:process"
+      ],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#1",
+          "kind": "file",
+          "title": "scripts/collect-wikibooks-recipes.mjs",
+          "line": 1,
+          "depth": 0,
+          "endLine": 315
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#2",
+          "kind": "function",
+          "title": "parseArguments",
+          "line": 48,
+          "depth": 1,
+          "endLine": 56
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#3",
+          "kind": "function",
+          "title": "normalizeText",
+          "line": 57,
+          "depth": 1,
+          "endLine": 60
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#4",
+          "kind": "function",
+          "title": "sha256",
+          "line": 61,
+          "depth": 1,
+          "endLine": 64
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#5",
+          "kind": "function",
+          "title": "pageUrl",
+          "line": 65,
+          "depth": 1,
+          "endLine": 68
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#6",
+          "kind": "function",
+          "title": "cleanWikiText",
+          "line": 69,
+          "depth": 1,
+          "endLine": 83
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#7",
+          "kind": "function",
+          "title": "getSections",
+          "line": 84,
+          "depth": 1,
+          "endLine": 99
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#8",
+          "kind": "function",
+          "title": "parseAmount",
+          "line": 100,
+          "depth": 1,
+          "endLine": 104
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#9",
+          "kind": "function",
+          "title": "parseIngredient",
+          "line": 105,
+          "depth": 1,
+          "endLine": 131
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#10",
+          "kind": "function",
+          "title": "parsePage",
+          "line": 132,
+          "depth": 1,
+          "endLine": 145
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#11",
+          "kind": "test-case",
+          "title": "${page.title} ${categories.join(",
+          "line": 146,
+          "depth": 1,
+          "endLine": 187
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#12",
+          "kind": "function",
+          "title": "fetchJson",
+          "line": 188,
+          "depth": 1,
+          "endLine": 211
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#13",
+          "kind": "function",
+          "title": "collectTitles",
+          "line": 212,
+          "depth": 1,
+          "endLine": 223
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#14",
+          "kind": "function",
+          "title": "collectPages",
+          "line": 224,
+          "depth": 1,
+          "endLine": 243
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#15",
+          "kind": "function",
+          "title": "writeJson",
+          "line": 244,
+          "depth": 1,
+          "endLine": 247
+        },
+        {
+          "id": "section:scripts/collect-wikibooks-recipes.mjs#16",
+          "kind": "function",
+          "title": "main",
+          "line": 248,
+          "depth": 1,
+          "endLine": 315
+        }
+      ],
+      "symbols": [
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:parseArguments:48",
+          "kind": "function",
+          "name": "parseArguments",
+          "line": 48,
+          "endLine": 56
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:normalizeText:57",
+          "kind": "function",
+          "name": "normalizeText",
+          "line": 57,
+          "endLine": 60
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:sha256:61",
+          "kind": "function",
+          "name": "sha256",
+          "line": 61,
+          "endLine": 64
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:pageUrl:65",
+          "kind": "function",
+          "name": "pageUrl",
+          "line": 65,
+          "endLine": 68
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:cleanWikiText:69",
+          "kind": "function",
+          "name": "cleanWikiText",
+          "line": 69,
+          "endLine": 83
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:getSections:84",
+          "kind": "function",
+          "name": "getSections",
+          "line": 84,
+          "endLine": 99
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:parseAmount:100",
+          "kind": "function",
+          "name": "parseAmount",
+          "line": 100,
+          "endLine": 104
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:parseIngredient:105",
+          "kind": "function",
+          "name": "parseIngredient",
+          "line": 105,
+          "endLine": 131
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:parsePage:132",
+          "kind": "function",
+          "name": "parsePage",
+          "line": 132,
+          "endLine": 145
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#test-case:${page.title} ${categories.join(:146",
+          "kind": "test-case",
+          "name": "${page.title} ${categories.join(",
+          "line": 146,
+          "endLine": 187
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:fetchJson:188",
+          "kind": "function",
+          "name": "fetchJson",
+          "line": 188,
+          "endLine": 211
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:collectTitles:212",
+          "kind": "function",
+          "name": "collectTitles",
+          "line": 212,
+          "endLine": 223
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:collectPages:224",
+          "kind": "function",
+          "name": "collectPages",
+          "line": 224,
+          "endLine": 243
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:writeJson:244",
+          "kind": "function",
+          "name": "writeJson",
+          "line": 244,
+          "endLine": 247
+        },
+        {
+          "id": "symbol:scripts/collect-wikibooks-recipes.mjs#function:main:248",
+          "kind": "function",
+          "name": "main",
+          "line": 248,
+          "endLine": 315
+        }
+      ]
+    },
+    {
+      "id": "file:scripts/consolidate-content-audit.mjs",
+      "path": "scripts/consolidate-content-audit.mjs",
+      "language": "javascript",
+      "kind": "tooling",
+      "binary": false,
+      "generated": false,
+      "bytes": 17359,
+      "lines": 403,
+      "sha256": "960666b317987a9124fe2417a4282ffe7a9618484a6fecf9237d51419957bb60",
+      "summary": "18 indexed sections: normalizeText, canonicalKey, humanLabel, sha256, readJson, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [
+        "node:crypto",
+        "node:events",
+        "node:fs",
+        "node:fs/promises",
+        "node:path",
+        "node:process",
+        "node:zlib"
+      ],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#1",
+          "kind": "file",
+          "title": "scripts/consolidate-content-audit.mjs",
+          "line": 1,
+          "depth": 0,
+          "endLine": 403
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#2",
+          "kind": "function",
+          "title": "normalizeText",
+          "line": 12,
+          "depth": 1,
+          "endLine": 15
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#3",
+          "kind": "function",
+          "title": "canonicalKey",
+          "line": 16,
+          "depth": 1,
+          "endLine": 19
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#4",
+          "kind": "function",
+          "title": "humanLabel",
+          "line": 20,
+          "depth": 1,
+          "endLine": 23
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#5",
+          "kind": "function",
+          "title": "sha256",
+          "line": 24,
+          "depth": 1,
+          "endLine": 27
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#6",
+          "kind": "function",
+          "title": "readJson",
+          "line": 28,
+          "depth": 1,
+          "endLine": 48
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#7",
+          "kind": "function",
+          "title": "createJsonlGzipWriter",
+          "line": 49,
+          "depth": 1,
+          "endLine": 63
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#8",
+          "kind": "function",
+          "title": "stepStatus",
+          "line": 64,
+          "depth": 1,
+          "endLine": 68
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#9",
+          "kind": "function",
+          "title": "normalizeSteps",
+          "line": 69,
+          "depth": 1,
+          "endLine": 83
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#10",
+          "kind": "function",
+          "title": "flagsFromAudit",
+          "line": 84,
+          "depth": 1,
+          "endLine": 87
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#11",
+          "kind": "function",
+          "title": "adaptSeedDish",
+          "line": 88,
+          "depth": 1,
+          "endLine": 104
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#12",
+          "kind": "function",
+          "title": "adaptWikibooksRecipe",
+          "line": 105,
+          "depth": 1,
+          "endLine": 120
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#13",
+          "kind": "function",
+          "title": "adaptIndexedMyPlateRecipe",
+          "line": 121,
+          "depth": 1,
+          "endLine": 136
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#14",
+          "kind": "function",
+          "title": "addSourceValue",
+          "line": 137,
+          "depth": 1,
+          "endLine": 140
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#15",
+          "kind": "function",
+          "title": "ensureIngredient",
+          "line": 141,
+          "depth": 1,
+          "endLine": 172
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#16",
+          "kind": "function",
+          "title": "ensureObservedTaxonomy",
+          "line": 173,
+          "depth": 1,
+          "endLine": 186
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#17",
+          "kind": "function",
+          "title": "ensureUnit",
+          "line": 187,
+          "depth": 1,
+          "endLine": 218
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#18",
+          "kind": "function",
+          "title": "ensureAllergen",
+          "line": 219,
+          "depth": 1,
+          "endLine": 238
+        },
+        {
+          "id": "section:scripts/consolidate-content-audit.mjs#19",
+          "kind": "function",
+          "title": "main",
+          "line": 239,
+          "depth": 1,
+          "endLine": 403
+        }
+      ],
+      "symbols": [
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:normalizeText:12",
+          "kind": "function",
+          "name": "normalizeText",
+          "line": 12,
+          "endLine": 15
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:canonicalKey:16",
+          "kind": "function",
+          "name": "canonicalKey",
+          "line": 16,
+          "endLine": 19
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:humanLabel:20",
+          "kind": "function",
+          "name": "humanLabel",
+          "line": 20,
+          "endLine": 23
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:sha256:24",
+          "kind": "function",
+          "name": "sha256",
+          "line": 24,
+          "endLine": 27
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:readJson:28",
+          "kind": "function",
+          "name": "readJson",
+          "line": 28,
+          "endLine": 48
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:createJsonlGzipWriter:49",
+          "kind": "function",
+          "name": "createJsonlGzipWriter",
+          "line": 49,
+          "endLine": 63
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:stepStatus:64",
+          "kind": "function",
+          "name": "stepStatus",
+          "line": 64,
+          "endLine": 68
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:normalizeSteps:69",
+          "kind": "function",
+          "name": "normalizeSteps",
+          "line": 69,
+          "endLine": 83
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:flagsFromAudit:84",
+          "kind": "function",
+          "name": "flagsFromAudit",
+          "line": 84,
+          "endLine": 87
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:adaptSeedDish:88",
+          "kind": "function",
+          "name": "adaptSeedDish",
+          "line": 88,
+          "endLine": 104
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:adaptWikibooksRecipe:105",
+          "kind": "function",
+          "name": "adaptWikibooksRecipe",
+          "line": 105,
+          "endLine": 120
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:adaptIndexedMyPlateRecipe:121",
+          "kind": "function",
+          "name": "adaptIndexedMyPlateRecipe",
+          "line": 121,
+          "endLine": 136
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:addSourceValue:137",
+          "kind": "function",
+          "name": "addSourceValue",
+          "line": 137,
+          "endLine": 140
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:ensureIngredient:141",
+          "kind": "function",
+          "name": "ensureIngredient",
+          "line": 141,
+          "endLine": 172
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:ensureObservedTaxonomy:173",
+          "kind": "function",
+          "name": "ensureObservedTaxonomy",
+          "line": 173,
+          "endLine": 186
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:ensureUnit:187",
+          "kind": "function",
+          "name": "ensureUnit",
+          "line": 187,
+          "endLine": 218
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:ensureAllergen:219",
+          "kind": "function",
+          "name": "ensureAllergen",
+          "line": 219,
+          "endLine": 238
+        },
+        {
+          "id": "symbol:scripts/consolidate-content-audit.mjs#function:main:239",
+          "kind": "function",
+          "name": "main",
+          "line": 239,
+          "endLine": 403
+        }
+      ]
+    },
+    {
+      "id": "file:scripts/content-audit.mjs",
+      "path": "scripts/content-audit.mjs",
+      "language": "javascript",
+      "kind": "tooling",
+      "binary": false,
+      "generated": false,
+      "bytes": 31701,
+      "lines": 705,
+      "sha256": "afeccb0a4f1f1574f186ee2bab7fa892b91ed5bfc1db223c0609b7e091597a84",
+      "summary": "22 indexed sections: parseArguments, normalizeText, slugify, sha256, parseSeedDishes, …",
+      "nodeIds": [
+        "repository-inventory",
+        "content-audit-stage-3"
+      ],
+      "imports": [
+        "@prisma/client",
+        "node:crypto",
+        "node:fs/promises",
+        "node:path",
+        "node:process"
+      ],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:scripts/content-audit.mjs#1",
+          "kind": "file",
+          "title": "scripts/content-audit.mjs",
+          "line": 1,
+          "depth": 0,
+          "endLine": 705
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#2",
+          "kind": "function",
+          "title": "parseArguments",
+          "line": 88,
+          "depth": 1,
+          "endLine": 96
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#3",
+          "kind": "function",
+          "title": "normalizeText",
+          "line": 97,
+          "depth": 1,
+          "endLine": 105
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#4",
+          "kind": "function",
+          "title": "slugify",
+          "line": 106,
+          "depth": 1,
+          "endLine": 112
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#5",
+          "kind": "function",
+          "title": "sha256",
+          "line": 113,
+          "depth": 1,
+          "endLine": 116
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#6",
+          "kind": "function",
+          "title": "parseSeedDishes",
+          "line": 117,
+          "depth": 1,
+          "endLine": 117
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#7",
+          "kind": "function",
+          "title": "main",
+          "line": 118,
+          "depth": 1,
+          "endLine": 122
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#8",
+          "kind": "function",
+          "title": "parseDetailedSteps",
+          "line": 123,
+          "depth": 1,
+          "endLine": 139
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#9",
+          "kind": "function",
+          "title": "inferCategories",
+          "line": 140,
+          "depth": 1,
+          "endLine": 161
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#10",
+          "kind": "function",
+          "title": "findAllergens",
+          "line": 162,
+          "depth": 1,
+          "endLine": 167
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#11",
+          "kind": "function",
+          "title": "isAmbiguousIngredient",
+          "line": 168,
+          "depth": 1,
+          "endLine": 171
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#12",
+          "kind": "function",
+          "title": "auditIngredient",
+          "line": 172,
+          "depth": 1,
+          "endLine": 187
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#13",
+          "kind": "function",
+          "title": "normalizeDish",
+          "line": 188,
+          "depth": 1,
+          "endLine": 268
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#14",
+          "kind": "function",
+          "title": "normalizeLiveDish",
+          "line": 269,
+          "depth": 1,
+          "endLine": 335
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#15",
+          "kind": "function",
+          "title": "buildIngredientDictionary",
+          "line": 336,
+          "depth": 1,
+          "endLine": 362
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#16",
+          "kind": "function",
+          "title": "buildSourceRegistry",
+          "line": 363,
+          "depth": 1,
+          "endLine": 559
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#17",
+          "kind": "function",
+          "title": "buildDuplicateReport",
+          "line": 560,
+          "depth": 1,
+          "endLine": 586
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#18",
+          "kind": "function",
+          "title": "buildDataQualityProfile",
+          "line": 587,
+          "depth": 1,
+          "endLine": 620
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#19",
+          "kind": "function",
+          "title": "buildDictionaries",
+          "line": 621,
+          "depth": 1,
+          "endLine": 628
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#20",
+          "kind": "function",
+          "title": "summarize",
+          "line": 629,
+          "depth": 1,
+          "endLine": 655
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#21",
+          "kind": "function",
+          "title": "loadDishes",
+          "line": 656,
+          "depth": 1,
+          "endLine": 677
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#22",
+          "kind": "function",
+          "title": "writeJson",
+          "line": 678,
+          "depth": 1,
+          "endLine": 681
+        },
+        {
+          "id": "section:scripts/content-audit.mjs#23",
+          "kind": "function",
+          "title": "main",
+          "line": 682,
+          "depth": 1,
+          "endLine": 705
+        }
+      ],
+      "symbols": [
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:parseArguments:88",
+          "kind": "function",
+          "name": "parseArguments",
+          "line": 88,
+          "endLine": 96
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:normalizeText:97",
+          "kind": "function",
+          "name": "normalizeText",
+          "line": 97,
+          "endLine": 105
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:slugify:106",
+          "kind": "function",
+          "name": "slugify",
+          "line": 106,
+          "endLine": 112
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:sha256:113",
+          "kind": "function",
+          "name": "sha256",
+          "line": 113,
+          "endLine": 116
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:parseSeedDishes:117",
+          "kind": "function",
+          "name": "parseSeedDishes",
+          "line": 117,
+          "endLine": 117
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:main:118",
+          "kind": "function",
+          "name": "main",
+          "line": 118,
+          "endLine": 122
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:parseDetailedSteps:123",
+          "kind": "function",
+          "name": "parseDetailedSteps",
+          "line": 123,
+          "endLine": 139
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:inferCategories:140",
+          "kind": "function",
+          "name": "inferCategories",
+          "line": 140,
+          "endLine": 161
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:findAllergens:162",
+          "kind": "function",
+          "name": "findAllergens",
+          "line": 162,
+          "endLine": 167
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:isAmbiguousIngredient:168",
+          "kind": "function",
+          "name": "isAmbiguousIngredient",
+          "line": 168,
+          "endLine": 171
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:auditIngredient:172",
+          "kind": "function",
+          "name": "auditIngredient",
+          "line": 172,
+          "endLine": 187
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:normalizeDish:188",
+          "kind": "function",
+          "name": "normalizeDish",
+          "line": 188,
+          "endLine": 268
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:normalizeLiveDish:269",
+          "kind": "function",
+          "name": "normalizeLiveDish",
+          "line": 269,
+          "endLine": 335
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:buildIngredientDictionary:336",
+          "kind": "function",
+          "name": "buildIngredientDictionary",
+          "line": 336,
+          "endLine": 362
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:buildSourceRegistry:363",
+          "kind": "function",
+          "name": "buildSourceRegistry",
+          "line": 363,
+          "endLine": 559
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:buildDuplicateReport:560",
+          "kind": "function",
+          "name": "buildDuplicateReport",
+          "line": 560,
+          "endLine": 586
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:buildDataQualityProfile:587",
+          "kind": "function",
+          "name": "buildDataQualityProfile",
+          "line": 587,
+          "endLine": 620
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:buildDictionaries:621",
+          "kind": "function",
+          "name": "buildDictionaries",
+          "line": 621,
+          "endLine": 628
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:summarize:629",
+          "kind": "function",
+          "name": "summarize",
+          "line": 629,
+          "endLine": 655
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:loadDishes:656",
+          "kind": "function",
+          "name": "loadDishes",
+          "line": 656,
+          "endLine": 677
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:writeJson:678",
+          "kind": "function",
+          "name": "writeJson",
+          "line": 678,
+          "endLine": 681
+        },
+        {
+          "id": "symbol:scripts/content-audit.mjs#function:main:682",
+          "kind": "function",
+          "name": "main",
+          "line": 682,
+          "endLine": 705
+        }
+      ]
+    },
+    {
+      "id": "file:scripts/content-audit.spec.mjs",
+      "path": "scripts/content-audit.spec.mjs",
+      "language": "javascript",
+      "kind": "test",
+      "binary": false,
+      "generated": false,
+      "bytes": 7352,
+      "lines": 112,
+      "sha256": "7cabde9161955c4f15989906e9ed4f2aa6d59491c08494667ab48e5960d6a333",
+      "summary": "6 indexed sections: seed audit export is non-destructive and dispositioned, external candidate snapshot preserves source and review gates, source research keeps coverage priorities and labels explicit, open source snapshots preserve counts, labels, and compressed artifact metadata, USDA intake preserves the complete MyPlate index and separate FDC enrichment scope, …",
+      "nodeIds": [
+        "repository-inventory"
+      ],
+      "imports": [
+        "node:assert/strict",
+        "node:child_process",
+        "node:fs/promises",
+        "node:os",
+        "node:path",
+        "node:test",
+        "node:util"
+      ],
+      "localDependencies": [],
+      "routes": [],
+      "sections": [
+        {
+          "id": "section:scripts/content-audit.spec.mjs#1",
+          "kind": "file",
+          "title": "scripts/content-audit.spec.mjs",
+          "line": 1,
+          "depth": 0,
+          "endLine": 112
+        },
+        {
+          "id": "section:scripts/content-audit.spec.mjs#2",
+          "kind": "test-case",
+          "title": "seed audit export is non-destructive and dispositioned",
+          "line": 12,
+          "depth": 1,
+          "endLine": 28
+        },
+        {
+          "id": "section:scripts/content-audit.spec.mjs#3",
+          "kind": "test-case",
+          "title": "external candidate snapshot preserves source and review gates",
+          "line": 29,
+          "depth": 1,
+          "endLine": 37
+        },
+        {
+          "id": "section:scripts/content-audit.spec.mjs#4",
+          "kind": "test-case",
+          "title": "source research keeps coverage priorities and labels explicit",
+          "line": 38,
+          "depth": 1,
+          "endLine": 48
+        },
+        {
+          "id": "section:scripts/content-audit.spec.mjs#5",
+          "kind": "test-case",
+          "title": "open source snapshots preserve counts, labels, and compressed artifact metadata",
+          "line": 49,
+          "depth": 1,
+          "endLine": 62
+        },
+        {
+          "id": "section:scripts/content-audit.spec.mjs#6",
+          "kind": "test-case",
+          "title": "USDA intake preserves the complete MyPlate index and separate FDC enrichment scope",
+          "line": 63,
+          "depth": 1,
+          "endLine": 81
+        },
+        {
+          "id": "section:scripts/content-audit.spec.mjs#7",
+          "kind": "test-case",
+          "title": "consolidated audit covers every source and writes steps separately",
+          "line": 82,
+          "depth": 1,
+          "endLine": 112
+        }
+      ],
+      "symbols": [
+        {
+          "id": "symbol:scripts/content-audit.spec.mjs#test-case:seed audit export is non-destructive and dispositioned:12",
+          "kind": "test-case",
+          "name": "seed audit export is non-destructive and dispositioned",
+          "line": 12,
+          "endLine": 28
+        },
+        {
+          "id": "symbol:scripts/content-audit.spec.mjs#test-case:external candidate snapshot preserves source and review gates:29",
+          "kind": "test-case",
+          "name": "external candidate snapshot preserves source and review gates",
+          "line": 29,
+          "endLine": 37
+        },
+        {
+          "id": "symbol:scripts/content-audit.spec.mjs#test-case:source research keeps coverage priorities and labels explicit:38",
+          "kind": "test-case",
+          "name": "source research keeps coverage priorities and labels explicit",
+          "line": 38,
+          "endLine": 48
+        },
+        {
+          "id": "symbol:scripts/content-audit.spec.mjs#test-case:open source snapshots preserve counts, labels, and compressed artifact metadata:49",
+          "kind": "test-case",
+          "name": "open source snapshots preserve counts, labels, and compressed artifact metadata",
+          "line": 49,
+          "endLine": 62
+        },
+        {
+          "id": "symbol:scripts/content-audit.spec.mjs#test-case:USDA intake preserves the complete MyPlate index and separate FDC enrichment scope:63",
+          "kind": "test-case",
+          "name": "USDA intake preserves the complete MyPlate index and separate FDC enrichment scope",
+          "line": 63,
+          "endLine": 81
+        },
+        {
+          "id": "symbol:scripts/content-audit.spec.mjs#test-case:consolidated audit covers every source and writes steps separately:82",
+          "kind": "test-case",
+          "name": "consolidated audit covers every source and writes steps separately",
+          "line": 82,
+          "endLine": 112
+        }
+      ]
     },
     {
       "id": "file:scripts/deploy-api.sh",

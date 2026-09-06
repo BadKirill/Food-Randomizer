@@ -1,0 +1,86 @@
+[
+  {
+    "key": "g",
+    "label": "gram",
+    "dimension": "mass",
+    "allowed_for_import": true
+  },
+  {
+    "key": "kg",
+    "label": "kilogram",
+    "dimension": "mass",
+    "allowed_for_import": true
+  },
+  {
+    "key": "ml",
+    "label": "millilitre",
+    "dimension": "volume",
+    "allowed_for_import": true
+  },
+  {
+    "key": "l",
+    "label": "litre",
+    "dimension": "volume",
+    "allowed_for_import": true
+  },
+  {
+    "key": "fl_oz",
+    "label": "fluid ounce",
+    "dimension": "volume",
+    "allowed_for_import": true
+  },
+  {
+    "key": "oz",
+    "label": "ounce",
+    "dimension": "mass",
+    "allowed_for_import": true
+  },
+  {
+    "key": "lb",
+    "label": "pound",
+    "dimension": "mass",
+    "allowed_for_import": true
+  },
+  {
+    "key": "tsp",
+    "label": "teaspoon",
+    "dimension": "volume",
+    "allowed_for_import": true
+  },
+  {
+    "key": "tbsp",
+    "label": "tablespoon",
+    "dimension": "volume",
+    "allowed_for_import": true
+  },
+  {
+    "key": "cup",
+    "label": "cup",
+    "dimension": "volume",
+    "allowed_for_import": true
+  },
+  {
+    "key": "piece",
+    "label": "piece",
+    "dimension": "count",
+    "allowed_for_import": true
+  },
+  {
+    "key": "serving",
+    "label": "serving",
+    "dimension": "count",
+    "allowed_for_import": true
+  },
+  {
+    "key": "pinch",
+    "label": "pinch",
+    "dimension": "count",
+    "allowed_for_import": true
+  },
+  {
+    "key": "to_taste",
+    "label": "to taste",
+    "dimension": "qualitative",
+    "allowed_for_import": true
+  }
+]

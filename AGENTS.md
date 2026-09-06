@@ -62,6 +62,37 @@
 - Keep Figma and code aligned through semantic tokens, shared component contracts, complete states,
   and verification screenshots/tests.
 
+## Mandatory code development doctrine
+
+- Every agent and subagent that writes or modifies code in this repository must use
+  Specification-Driven Development (SDD) and Test-Driven Development (TDD). In this project, SDD
+  always means Specification-Driven Development.
+- Before changing production code, identify the governing source and establish an explicit
+  behavioral specification covering scope, inputs, outputs, invariants, failure cases,
+  compatibility constraints, and testable acceptance criteria. Reuse an existing accepted
+  specification when it is complete; update the canonical specification first when behavior is
+  new, ambiguous, or changed. A small, fully specified change does not require a ceremonial new
+  document.
+- Map acceptance criteria to focused tests and work in Red-Green-Refactor order: add or change the
+  smallest relevant test, run it and confirm that it fails for the expected reason, implement the
+  minimum production change that makes it pass, then refactor only while the tests remain green.
+- Every bug fix requires a regression test that demonstrates the defect before the fix whenever
+  the behavior can be automated. If a meaningful automated test is impossible, record the reason
+  and run the closest reproducible executable check; never skip the gap silently.
+- Apply the technical parts of the Linus Torvalds engineering approach: choose data structures that
+  remove special cases, keep control flow direct and nesting shallow, prefer small reviewable
+  patches, preserve existing contracts unless a versioned change is approved, and surface errors
+  instead of hiding them behind fallbacks. This does not authorize hostile or disrespectful review
+  language.
+- Apply SOLID as a diagnostic, not as a reason for abstraction ceremony: keep responsibilities
+  cohesive, add extension seams only for demonstrated variation, preserve substitutability, keep
+  interfaces narrow, and invert dependencies at stable boundaries that genuinely need isolation.
+  Do not add speculative interfaces, classes, layers, factories, or patterns.
+- When these principles compete, prioritize correctness and explicit contracts, then compatibility,
+  simplicity, testability, and maintainability. A change is complete only when the specification,
+  tests, implementation, and affected knowledge sources agree and the narrow tests plus the full
+  relevant checks pass after the final edit.
+
 ## Repository safety
 
 - Preserve unrelated work in a dirty worktree.
