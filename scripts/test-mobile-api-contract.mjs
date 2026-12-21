@@ -1,13 +1,8 @@
 #!/usr/bin/env node
 
-const configuredBaseUrl = process.env.TEST_API_BASE_URL;
+import { testOrigin } from '../apps/api/prisma/fixture-safety.cjs';
 
-if (!configuredBaseUrl) {
-  console.log('[mobile->api] Skipped: set TEST_API_BASE_URL to run contract checks');
-  process.exit(0);
-}
-
-const baseUrl = configuredBaseUrl.replace(/\/$/, '');
+const baseUrl = testOrigin();
 
 const assert = (condition, message) => {
   if (!condition) {
@@ -18,7 +13,7 @@ const assert = (condition, message) => {
 const log = (message) => console.log(`[mobile->api] ${message}`);
 
 const getJson = async (path, init) => {
-  const response = await fetch(`${baseUrl}${path}`, init);
+  const response = await fetch(`${baseUrl}${path}`, { ...init, redirect: 'error' });
   const text = await response.text();
   let json;
   try {

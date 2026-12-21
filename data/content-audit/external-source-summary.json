@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-08-27T00:39:03.485Z",
+  "source": "Wikibooks Cookbook",
+  "source_url": "https://en.wikibooks.org/wiki/Cookbook:Recipes",
+  "license": "CC-BY-SA-4.0-or-compatible-page-license",
+  "license_url": "https://en.wikibooks.org/wiki/Wikibooks:Copyrights",
+  "text_import_rule": "Keep page URL, page title, source categories, license, attribution, and share-alike metadata with every imported recipe. Do not import images without page-level media license verification.",
+  "recipe_count": 3825,
+  "structured_candidate_count": 2040,
+  "parse_status_counts": {
+    "missing_steps": 1273,
+    "structured_candidate": 2040,
+    "missing_ingredients": 191,
+    "unstructured": 321
+  },
+  "total_wikitext_characters_fetched": 8473950,
+  "candidate_disposition": "verify_human",
+  "label_policy": "Map explicit Wikibooks vegan/vegetarian categories to existing dishType labels; map all other pages to existing dishType=usual. Preserve source categories separately.",
+  "limitations": [
+    "The API snapshot is a discovery/import candidate set, not published product content.",
+    "Ingredient parsing is conservative and does not infer safety, diet, nutrition, servings, or timing.",
+    "The source default text license is recorded, but page-level exceptions and all media licenses require a human check before publication."
+  ]
+}

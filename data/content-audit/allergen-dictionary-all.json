@@ -1,0 +1,186 @@
+[
+  {
+    "key": "celery",
+    "label": "Celery",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 1941,
+    "observed_ingredient_count": 2012,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "cereals_with_gluten",
+    "label": "Cereals containing gluten",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 23743,
+    "observed_ingredient_count": 26987,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "crustaceans",
+    "label": "Crustaceans",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 707,
+    "observed_ingredient_count": 820,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "eggs",
+    "label": "Eggs",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 22223,
+    "observed_ingredient_count": 26983,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "fish",
+    "label": "Fish",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 3154,
+    "observed_ingredient_count": 3560,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "lupin",
+    "label": "Lupin",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 0,
+    "observed_ingredient_count": 0,
+    "source_keys": []
+  },
+  {
+    "key": "milk",
+    "label": "Milk",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 32241,
+    "observed_ingredient_count": 48091,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "molluscs",
+    "label": "Molluscs",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 898,
+    "observed_ingredient_count": 1067,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "mustard",
+    "label": "Mustard",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 1556,
+    "observed_ingredient_count": 1657,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "peanuts",
+    "label": "Peanuts",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 233,
+    "observed_ingredient_count": 244,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "sesame",
+    "label": "Sesame",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 371,
+    "observed_ingredient_count": 409,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "soya",
+    "label": "Soya",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 388,
+    "observed_ingredient_count": 436,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "legacy-seed",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  },
+  {
+    "key": "sulphites",
+    "label": "Sulphites",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 6483,
+    "observed_ingredient_count": 6913,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad"
+    ]
+  },
+  {
+    "key": "tree_nuts",
+    "label": "Tree nuts",
+    "verification_required": true,
+    "unknown_is_not_safe": true,
+    "observed_recipe_count": 4842,
+    "observed_ingredient_count": 5920,
+    "source_keys": [
+      "forkrecipe-recipes",
+      "open-recipe-archive-adambouhmad",
+      "wikibooks-cookbook"
+    ]
+  }
+]

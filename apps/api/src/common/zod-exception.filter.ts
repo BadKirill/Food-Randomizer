@@ -42,14 +42,17 @@ export class ZodExceptionFilter implements ExceptionFilter {
     if (exception instanceof HttpException) {
       const statusCode = exception.getStatus();
       const payload = exception.getResponse();
-      const message =
+      const raw: unknown =
         typeof payload === 'string'
           ? payload
-          : Array.isArray((payload as { message?: unknown }).message)
-            ? (payload as { message: string[] }).message.join(', ')
-            : String(
-                (payload as { message?: unknown }).message ?? exception.message,
-              );
+          : (payload as { message?: unknown }).message;
+      const message =
+        typeof raw === 'string'
+          ? raw
+          : Array.isArray(raw) &&
+              raw.every((item: unknown) => typeof item === 'string')
+            ? raw.join(', ')
+            : exception.message;
 
       response.status(statusCode).json({
         statusCode,

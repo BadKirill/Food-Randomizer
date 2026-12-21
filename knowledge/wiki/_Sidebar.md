@@ -18,6 +18,8 @@
   - [Current Prisma data model](RandoMeal--Data--Current-Prisma)
   - [Target product data model](RandoMeal--Data--Target-Model)
   - [Seed and legacy content](RandoMeal--Data--Seed-Content)
+  - [Stage 3 content audit and licensed intake](RandoMeal--Data--Content-Audit-Stage-3)
+  - [Recipe source research and coverage matrix](RandoMeal--Data--Recipe-Source-Research)
 - **API and Contracts**
   - [Current legacy API surface](RandoMeal--API--Current-Legacy-Surface)
   - [Target API v2 contract](RandoMeal--API--Target-v2)
@@ -44,5 +46,6 @@
   - [Continuous integration and test runners](RandoMeal--Delivery--CI)
   - [Local runtime and environment](RandoMeal--Infrastructure--Local)
   - [Production deployment and operations](RandoMeal--Infrastructure--Production)
+  - [Stage 3 engineering baseline](RandoMeal--Delivery--Engineering-Baseline-Stage-3)
 - **Legacy Reference**
   - [Legacy and contradictory documentation map](RandoMeal--Legacy--Documentation-Map)

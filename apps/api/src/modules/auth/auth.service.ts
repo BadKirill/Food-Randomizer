@@ -1,6 +1,15 @@
-import { ConflictException, Injectable, UnauthorizedException } from '@nestjs/common';
+import {
+  ConflictException,
+  Injectable,
+  UnauthorizedException,
+} from '@nestjs/common';
 import { Prisma } from '@prisma/client';
-import { createHash, randomBytes, scryptSync, timingSafeEqual } from 'node:crypto';
+import {
+  createHash,
+  randomBytes,
+  scryptSync,
+  timingSafeEqual,
+} from 'node:crypto';
 import { PrismaService } from '../../prisma/prisma.service';
 
 type LoginInput = {
@@ -31,8 +40,13 @@ export class AuthService {
         },
       });
     } catch (error) {
-      if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === 'P2002') {
-        throw new ConflictException('User with this email already exists. Please login.');
+      if (
+        error instanceof Prisma.PrismaClientKnownRequestError &&
+        error.code === 'P2002'
+      ) {
+        throw new ConflictException(
+          'User with this email already exists. Please login.',
+        );
       }
       throw error;
     }
@@ -71,7 +85,9 @@ export class AuthService {
   private async createSessionForUser(userId: string, email: string | null) {
     const token = randomBytes(32).toString('hex');
     const tokenHash = this.hashToken(token);
-    const expiresAt = new Date(Date.now() + SESSION_TTL_DAYS * 24 * 60 * 60 * 1000);
+    const expiresAt = new Date(
+      Date.now() + SESSION_TTL_DAYS * 24 * 60 * 60 * 1000,
+    );
 
     await this.prisma.userSession.create({
       data: {
@@ -105,7 +121,11 @@ export class AuthService {
       include: { user: true },
     });
 
-    if (!session || session.revokedAt || session.expiresAt.getTime() <= Date.now()) {
+    if (
+      !session ||
+      session.revokedAt ||
+      session.expiresAt.getTime() <= Date.now()
+    ) {
       throw new UnauthorizedException('Invalid or expired session');
     }
 
@@ -113,8 +133,11 @@ export class AuthService {
   }
 
   private hashToken(token: string): string {
-    const sessionSecret = process.env.SESSION_SECRET ?? 'dev-session-secret-change-me';
-    return createHash('sha256').update(`${sessionSecret}:${token}`).digest('hex');
+    const sessionSecret =
+      process.env.SESSION_SECRET ?? 'dev-session-secret-change-me';
+    return createHash('sha256')
+      .update(`${sessionSecret}:${token}`)
+      .digest('hex');
   }
 
   private hashPassword(password: string): string {

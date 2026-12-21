@@ -214,3 +214,58 @@ abandonment, regeneration, explicit rejection, hard-constraint incidents and D7.
 card taps and session duration are diagnostics, never winning metrics. Define minimum sample and
 analysis horizon after the Stage 0 baseline is known; do not invent statistical power from 12
 qualitative interviews.
+
+## Stage 3 preparation for the legacy MVP (2026-12-21)
+
+Instrument version 1 of the existing flow without changing navigation. Collection is off by
+default. A host may supply an explicit session-scoped adapter with pseudonymous identity,
+version, environment, clock, UUID generator and delivery function. No credentials, text input,
+dish names, dish IDs, diet choices, full URLs, raw errors or authentication data cross this
+boundary. Event names and properties are allowlisted. Preserve IDs on retry and correlate a
+pick with one request ID. Ignore delivery failures for the product flow and count them for QA.
+
+Record initial app and Random views once, mode transitions, filter opening and selection,
+accepted pick attempts, first actual modal show per attempt, dismissal, empty or failed picks,
+Manage entry, signup start and success, dish creation and archive success. Count the next
+pick after dismissal in the same session as a repeat. Use one pick event with a distinct
+legacy repeat name. Do not count renders, a closed modal or a network response as a decision.
+The recipe opens automatically. Record technical display latency from pick to modal show
+and distinguish automatic display from explicit intent. Never synthesize a cooking start.
+QA must cover disabled collection, retries, duplicate callbacks, missing events, error
+isolation, privacy and conversion based on distinct requests. Vendor delivery and real
+retention and crash-free cohorts remain Stage 3.4 work.
+
+### Using the mobile adapter
+
+The default Expo entry supplies no adapter. An opted-in host creates one
+`createMvpAnalytics(collection, report)` per session and passes it as the `analytics` prop
+to `App`. The two arguments are independently optional. A reporter receives only the enum
+`http` or `network`. The collection accepts UUIDs for session and anonymous identity, a
+version, an environment, a clock in milliseconds, a UUID factory and a delivery callback.
+Use separate destinations per environment. No SDK, persistence, account linking or replay
+is enabled. The host discards the adapter at the end of the session.
+
+Each envelope contains a canonical name and `properties.legacy_event`. A downstream
+compatibility writer can project the legacy namespace with the same event ID. Never count
+both names as distinct actions. In schema 1 the following observations are mobile-only.
+
+| Trigger | Event | Interpretation |
+| --- | --- | --- |
+| First tap or next tap following a displayed recipe dismissal | `pick_clicked` or `another_option_clicked` | One attempt with a new request UUID. A repeat consumes the dismissal once. |
+| First visible native modal with dish data | `recommendation_shown` and `recipe_opened` | Same request, distinct event IDs. The latter always carries `open_mode=automatic`. |
+| Dismissal of visible recipe | `recommendation_closed` | No rejection or cooking inference. |
+| Known empty response or failed call | `mvp_empty_observed` or `mvp_failure_observed` | A 404 must match the documented empty-pool error. Other errors carry only a coarse reason. |
+| Signup, creation or archive success seen by the client | `mvp_signup_observed`, `mvp_creation_observed`, `mvp_archive_observed` | Client observations remain separate from authoritative server writes. |
+
+On reconnect call `retry()` to resend up to 100 failed envelopes held in memory, preserving
+IDs and timestamps. Use `stats()` for delivered, pending, sending, dropped and failure
+counts. Terminating the process discards outstanding events. There is no background sender.
+
+For a chosen time window, call `summarizePicks(events, environment, appVersion)` on the
+window's mobile events. It deduplicates schema 1 by event ID and joins distinct request IDs
+to the first display, empty or failure observation. The denominator includes unsuccessful
+attempts. Conversion is displayed requests divided by attempts. The median uses only valid
+display latencies. Orphan outcomes and missing outcomes are reported separately. Empty
+cohorts have null conversion and latency. Use `npm run test --workspace apps/mobile -- --runInBand` to reproduce the synthetic QA sample of three attempts, one display, one
+repeat, one empty result, one failure and one duplicate. These counts describe test fixtures.
+Intent, retention and crash-free users remain unmeasured.

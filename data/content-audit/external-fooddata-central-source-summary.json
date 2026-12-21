@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-08-27T17:37:04.617Z",
+  "source": {
+    "key": "usda-fooddata-central",
+    "name": "USDA FoodData Central Foundation Foods",
+    "source_url": "https://fdc.nal.usda.gov/",
+    "download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_json_2026-04-30.zip",
+    "license": "CC0-1.0",
+    "license_url": "https://fdc.nal.usda.gov/",
+    "license_status": "public_domain_cc0",
+    "import_policy": "nutrition_enrichment_only_not_recipe_text_source"
+  },
+  "source_dataset_sha256": "27d1fe3fd89edfbe528ed915da5619320e1d004d4594603a1b19bdb1511590cc",
+  "dataset_date": "2026-04-30",
+  "recipe_count": 0,
+  "ingredient_record_count": 363,
+  "duplicate_canonical_name_groups": 0,
+  "nutrient_fields_selected": [
+    "energy_kcal",
+    "protein_g",
+    "fat_g",
+    "carbohydrate_g",
+    "fiber_g",
+    "sugars_g",
+    "sodium_mg",
+    "saturated_fat_g",
+    "cholesterol_mg"
+  ],
+  "artifact": "external-fooddata-central-ingredient-index.json",
+  "limitations": [
+    "Foundation Foods is a food-composition reference, not a recipe corpus.",
+    "Recipe-to-food matching remains an estimate and must preserve the matched FDC id and uncertainty.",
+    "Only compact ingredient and selected nutrient fields are stored; the USDA download URL and dataset hash preserve reproducibility."
+  ]
+}

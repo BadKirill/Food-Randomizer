@@ -1,0 +1,58 @@
+{
+  "grain": "one row per recipe in recipe_audit and one row per ingredient in ingredient_dictionary",
+  "recipe_count": 34,
+  "ingredient_count": 139,
+  "add_on_count": 136,
+  "step_count": 404,
+  "recipe_fields": {
+    "name_present": {
+      "count": 34,
+      "rate": 1
+    },
+    "ingredients_present": {
+      "count": 34,
+      "rate": 1
+    },
+    "steps_present": {
+      "count": 34,
+      "rate": 1
+    },
+    "source_url_present": {
+      "count": 0,
+      "rate": 0
+    },
+    "license_known": {
+      "count": 0,
+      "rate": 0
+    },
+    "categories_present": {
+      "count": 34,
+      "rate": 1
+    }
+  },
+  "ingredient_fields": {
+    "amount_present": {
+      "count": 0,
+      "rate": 0
+    },
+    "unit_present": {
+      "count": 0,
+      "rate": 0
+    },
+    "allergen_candidate_present": {
+      "count": 54,
+      "rate": 0.38848920863309355
+    }
+  },
+  "quality_dimensions": [
+    "completeness",
+    "uniqueness",
+    "validity",
+    "consistency",
+    "integrity",
+    "timeliness"
+  ],
+  "limitations": [
+    "Validity is parser-based for seed text; safety, license, and semantic duplicate findings require human review."
+  ]
+}

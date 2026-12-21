@@ -1,0 +1,5172 @@
+{
+  "generated_at": "2026-12-21T02:05:31.037Z",
+  "export_mode": "seed",
+  "destructive_operations": [],
+  "dishes": [
+    {
+      "id": "seed-0001",
+      "name": "Rice Bowl with Tofu, Vegetables, and Teriyaki Sauce",
+      "description": "Cook rice, fry tofu until crispy, chop vegetables, assemble in a bowl and pour sauce.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "bowl"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "rice",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "rice",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "tofu",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tofu",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "cucumber",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "cucumber",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "name": "carrot",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "carrot",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 5,
+          "name": "edamame/corn",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "edamame-corn",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 6,
+          "name": "teriyaki sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "teriyaki-sauce",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Rinse rice 2–3 times.",
+        "Put rice in a pot.",
+        "Add water: about 1.5–2 parts water to 1 part rice.",
+        "Bring to a boil.",
+        "Reduce heat to low.",
+        "Cover and cook for 12–15 min.",
+        "Turn off heat and let it sit covered for 5 min.",
+        "Cut tofu into cubes.",
+        "Heat oil in a pan.",
+        "Fry tofu 5–8 min until golden.",
+        "Slice cucumber, carrot, avocado or other vegetables.",
+        "Put rice in a bowl.",
+        "Add tofu and vegetables.",
+        "Pour teriyaki sauce on top.",
+        "Add sesame/nori if you want."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "avocado",
+          "canonical_key": "avocado",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "sesame seeds",
+          "canonical_key": "sesame-seeds",
+          "allergen_keys": [
+            "sesame"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "nori",
+          "canonical_key": "nori",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "pickled ginger",
+          "canonical_key": "pickled-ginger",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "0c0feff9b4cb6723c5c70eb6c7dbf5e1dbd1b05da6b6bc92c484e840ddbd7f50",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "sesame"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "sesame"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0002",
+      "name": "Vegan Shawarma with Falafel/Tofu and Vegetables",
+      "description": "Fry filling, wrap in lavash, toast on a dry pan.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "wrap"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "lavash/tortilla",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "lavash-tortilla",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "falafel or tofu",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "falafel-or-tofu",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "cabbage",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "cabbage",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "name": "tomato",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomato",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 5,
+          "name": "cucumber",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "cucumber",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 6,
+          "name": "sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Heat a pan with a little oil.",
+        "Fry falafel or tofu until warm and crispy.",
+        "Slice cabbage, tomato, cucumber and onion.",
+        "Warm lavash/tortilla on a dry pan for 20–30 sec.",
+        "Spread garlic sauce, hummus or vegan mayo.",
+        "Add vegetables.",
+        "Add falafel/tofu.",
+        "Add pickles or fries if you want.",
+        "Fold the sides.",
+        "Roll tightly.",
+        "Toast on a dry pan 1–2 min per side."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "fries",
+          "canonical_key": "fries",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "jalapenos",
+          "canonical_key": "jalapenos",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "pickled onions",
+          "canonical_key": "pickled-onions",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "garlic sauce",
+          "canonical_key": "garlic-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "content_hash": "413242e53f1cab44cdf32eceecc6d9dd2b5c50056367b6ac929347685163688e",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "cereals_with_gluten",
+              "soya"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "cereals_with_gluten",
+          "soya"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0003",
+      "name": "Fried Rice with Vegetables and Tofu",
+      "description": "Fry vegetables and tofu, add cooked rice and sauce, stir-fry together.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "side"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "rice",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "rice",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "tofu",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tofu",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "carrot",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "carrot",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "name": "onion",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "onion",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 5,
+          "name": "soy sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-sauce",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Cook rice first or use leftover rice.",
+        "Cut tofu into cubes.",
+        "Heat oil in a pan.",
+        "Fry tofu until golden.",
+        "Remove tofu or push it to the side.",
+        "Add chopped onion, carrot, corn/peas.",
+        "Fry 3–5 min.",
+        "Add cooked rice.",
+        "Add soy sauce.",
+        "Stir-fry 3–5 min.",
+        "Add tofu back.",
+        "Mix everything.",
+        "Add green onion/sesame if you want."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "green onion",
+          "canonical_key": "green-onion",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "corn",
+          "canonical_key": "corn",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "kimchi",
+          "canonical_key": "kimchi",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "peanuts",
+          "canonical_key": "peanuts",
+          "allergen_keys": [
+            "peanuts"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        }
+      ],
+      "content_hash": "944e0936759223d745b3b65d7abf4078720fa12b20ae3d9d1565a63246475b04",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "peanuts"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "peanuts"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0004",
+      "name": "Baked Potatoes with Mushrooms, Tofu, and Garlic Sauce",
+      "description": "Bake potatoes and mushrooms, fry tofu separately, mix sauce.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "side"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "potatoes",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "potatoes",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "mushrooms",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "name": "tofu",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tofu",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "garlic",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "garlic",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 5,
+          "name": "plant-based yogurt/mayo",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "plant-based-yogurt-mayo",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Preheat oven to 200°C.",
+        "Wash potatoes.",
+        "Cut potatoes into wedges/cubes.",
+        "Cut mushrooms.",
+        "Put potatoes and mushrooms on a baking tray.",
+        "Add oil, salt, pepper, paprika.",
+        "Mix.",
+        "Bake 30–40 min.",
+        "Cut tofu into cubes.",
+        "Fry tofu in a pan until golden.",
+        "Mix vegan yogurt/mayo with garlic, salt and lemon juice.",
+        "Put potatoes and mushrooms on a plate.",
+        "Add tofu.",
+        "Pour garlic sauce on top."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "herbs",
+          "canonical_key": "herbs",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 2,
+          "value": "caramelized onions",
+          "canonical_key": "caramelized-onions",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "paprika",
+          "canonical_key": "paprika",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "cheesy sauce",
+          "canonical_key": "cheesy-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "content_hash": "d90c782885eeea551c013ee666e6eacb4c69ebb514a36cb671cd611fa798568e",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "milk"
+            ]
+          },
+          {
+            "code": "dietary_claim_needs_ingredient_verification",
+            "severity": "high"
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0005",
+      "name": "Toasts/Sandwiches with Hummus, Vegetables, and Tofu",
+      "description": "Toast bread, spread hummus, assemble filling.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "bread",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "bread",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "hummus",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "hummus",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "name": "tofu",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tofu",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "tomato",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomato",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 5,
+          "name": "lettuce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "lettuce",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Cut tofu into slices.",
+        "Fry tofu 2–3 min per side.",
+        "Toast bread.",
+        "Spread hummus on bread.",
+        "Add tofu.",
+        "Add tomato, cucumber, lettuce.",
+        "Add salt, pepper, sauce.",
+        "Close sandwich or serve as open toast."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "avocado",
+          "canonical_key": "avocado",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "olives",
+          "canonical_key": "olives",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "sun-dried tomatoes",
+          "canonical_key": "sun-dried-tomatoes",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "arugula",
+          "canonical_key": "arugula",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "61dfd05ff0283e5a1f5295413daed62a658b078d661cfc5f086e49238938b8c6",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "cereals_with_gluten",
+              "soya"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "cereals_with_gluten",
+          "soya"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0006",
+      "name": "Noodles with Tofu in Tomato Sauce",
+      "description": "Cook noodles, fry tofu, mix with sauce.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "noodles/pasta",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "noodles-pasta",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "tofu",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tofu",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "tomato sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomato-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "garlic",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "garlic",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Boil water in a pot.",
+        "Add salt.",
+        "Put noodles/pasta into boiling water.",
+        "Cook according to package instructions.",
+        "Cut tofu into cubes.",
+        "Heat oil in a pan.",
+        "Fry tofu until golden.",
+        "Add garlic.",
+        "Add tomato sauce.",
+        "Simmer 5–7 min.",
+        "Drain noodles.",
+        "Add noodles to sauce.",
+        "Mix.",
+        "Add basil/vegan parmesan if you want."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "basil",
+          "canonical_key": "basil",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "olives",
+          "canonical_key": "olives",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "vegan parmesan",
+          "canonical_key": "vegan-parmesan",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "9b51d51808d188ed3d1aafc3c9ad35d5168c4cb88ab4192f9782974bb5ab7a77",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "cereals_with_gluten",
+              "soya"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "cereals_with_gluten",
+          "soya"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0007",
+      "name": "Tofu Syrniki with Fruits",
+      "description": "Mix batter, shape syrniki, fry them.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "tofu",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tofu",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "flour",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "flour",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "sugar/syrup",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "sugar-syrup",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "banana",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "banana",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Crumble tofu into a bowl.",
+        "Add banana or sugar/syrup.",
+        "Add flour.",
+        "Add vanilla/cinnamon if you want.",
+        "Mash everything into a thick dough.",
+        "Form small patties.",
+        "Heat oil in a pan.",
+        "Fry 3–4 min per side.",
+        "Serve with berries, jam or peanut butter."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "berries",
+          "canonical_key": "berries",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "peanut butter",
+          "canonical_key": "peanut-butter",
+          "allergen_keys": [
+            "peanuts",
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "cinnamon",
+          "canonical_key": "cinnamon",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "jam",
+          "canonical_key": "jam",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "91870930c8b017e6c7897582906b35c3a3a6cec147d09fc20952b6ebb810d4f3",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "cereals_with_gluten",
+              "peanuts",
+              "milk"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "cereals_with_gluten",
+          "peanuts",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0008",
+      "name": "Solyanka",
+      "description": "Cook soup base, fry vegetables separately, add to soup.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "soup"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "potatoes",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "potatoes",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "pickles",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "pickles",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "name": "tomato paste",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomato-paste",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "name": "olives",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "olives",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 5,
+          "name": "mushrooms/soy meat",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "mushrooms-soy-meat",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Boil water in a pot.",
+        "Peel and cut potatoes.",
+        "Add potatoes to boiling water.",
+        "Cook 10–15 min.",
+        "Chop onion, pickles, mushrooms/soy meat.",
+        "Fry onion in a pan.",
+        "Add mushrooms/soy meat.",
+        "Add pickles.",
+        "Add tomato paste.",
+        "Fry 3–5 min.",
+        "Add everything to the pot.",
+        "Add olives.",
+        "Cook 10 min.",
+        "Serve with lemon and vegan sour cream."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "lemon",
+          "canonical_key": "lemon",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "vegan sour cream",
+          "canonical_key": "vegan-sour-cream",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "smoked paprika",
+          "canonical_key": "smoked-paprika",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "herbs",
+          "canonical_key": "herbs",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "content_hash": "eea5216bb5fd4462c6d4e2fcca7b8159c13a967f002dc7db6a1fc8485a68c8fe",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "milk"
+            ]
+          },
+          {
+            "code": "dietary_claim_needs_ingredient_verification",
+            "severity": "high"
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0009",
+      "name": "Asian-Style Noodles with Tofu",
+      "description": "Quickly stir-fry everything in wok/pan.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "noodles",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "noodles",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "tofu",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tofu",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "soy sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-sauce",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "vegetables",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Boil water.",
+        "Add noodles.",
+        "Cook according to package.",
+        "Drain noodles.",
+        "Cut tofu.",
+        "Heat oil in a pan.",
+        "Fry tofu until golden.",
+        "Add vegetables.",
+        "Fry 3–5 min.",
+        "Add noodles.",
+        "Add soy sauce, garlic, ginger.",
+        "Stir-fry 2–3 min.",
+        "Add sesame/chili if you want."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "sesame oil",
+          "canonical_key": "sesame-oil",
+          "allergen_keys": [
+            "sesame"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "value": "peanuts",
+          "canonical_key": "peanuts",
+          "allergen_keys": [
+            "peanuts"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "chili",
+          "canonical_key": "chili",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "bean sprouts",
+          "canonical_key": "bean-sprouts",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "c01a47ae26e0db4296afa14b722eebe8e32ec1e9dc717a0d343af25213041504",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "cereals_with_gluten",
+              "soya",
+              "sesame",
+              "peanuts"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "cereals_with_gluten",
+          "soya",
+          "sesame",
+          "peanuts"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0010",
+      "name": "Lentils with Vegetables",
+      "description": "Cook lentils, fry vegetables separately, mix together.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "side"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "lentils",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "lentils",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "carrot",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "carrot",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "name": "onion",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "onion",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "name": "tomatoes",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomatoes",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Rinse lentils.",
+        "Put lentils in a pot.",
+        "Add water.",
+        "Bring to a boil.",
+        "Reduce heat.",
+        "Cook 15–25 min depending on lentil type.",
+        "Chop onion, carrot, tomatoes.",
+        "Fry onion and carrot in a pan.",
+        "Add tomatoes.",
+        "Cook 5 min.",
+        "Add cooked lentils.",
+        "Mix.",
+        "Add salt, garlic, spices.",
+        "Simmer 5 min."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "spinach",
+          "canonical_key": "spinach",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "garlic",
+          "canonical_key": "garlic",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "curry paste",
+          "canonical_key": "curry-paste",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "3576973fea666e037c7a8890ca0e7a830dacbf831de83c0c03986590e90c1c4c",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0011",
+      "name": "Lentil Patties in Burger Buns with Vegetable Salad and Mayo",
+      "description": "Make lentil patties, fry them, assemble burger.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "wrap"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "lentils",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "lentils",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "buns",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "buns",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "name": "salad",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "salad",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "mayo",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "mayo",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 5,
+          "name": "onion",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "onion",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Cook lentils until soft.",
+        "Drain water.",
+        "Mash lentils.",
+        "Add chopped onion, flour/breadcrumbs, salt, spices.",
+        "Form patties.",
+        "Heat oil in a pan.",
+        "Fry patties 3–5 min per side.",
+        "Slice buns.",
+        "Toast buns.",
+        "Mix cabbage/cucumber/tomato with vegan mayo.",
+        "Put patty into bun.",
+        "Add salad.",
+        "Add sauce and pickles."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "pickles",
+          "canonical_key": "pickles",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "vegan cheese",
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "caramelized onions",
+          "canonical_key": "caramelized-onions",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "mustard",
+          "canonical_key": "mustard",
+          "allergen_keys": [
+            "mustard"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        }
+      ],
+      "content_hash": "d49744f8b4ecb8411fd286a1425282eabee5e09151a45901a872d78e0930b3f7",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "milk",
+              "mustard"
+            ]
+          },
+          {
+            "code": "dietary_claim_needs_ingredient_verification",
+            "severity": "high"
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "milk",
+          "mustard"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0012",
+      "name": "Falafel with Vegetables",
+      "description": "Blend chickpeas with spices and fry balls.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "chickpeas",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "chickpeas",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "garlic",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "garlic",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "name": "herbs",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "herbs",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "vegetables",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Use canned chickpeas or soaked chickpeas.",
+        "Drain chickpeas.",
+        "Put chickpeas, garlic, onion, herbs and spices in blender.",
+        "Blend into rough paste.",
+        "Add flour if too wet.",
+        "Form balls.",
+        "Heat oil in a pan.",
+        "Fry falafel until golden on all sides.",
+        "Cut vegetables.",
+        "Serve falafel with vegetables, pita and tahini/hummus."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "tahini",
+          "canonical_key": "tahini",
+          "allergen_keys": [
+            "sesame"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "value": "pita",
+          "canonical_key": "pita",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "hummus",
+          "canonical_key": "hummus",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "spicy sauce",
+          "canonical_key": "spicy-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "content_hash": "a8a28eaa702fff6e7d619643381cb029159d05bf5ed66b71cbeb42932a35ea25",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "sesame",
+              "cereals_with_gluten"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "sesame",
+          "cereals_with_gluten"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0013",
+      "name": "Stuffed Bell Peppers",
+      "description": "Stuff peppers and stew or bake.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "bell peppers",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "bell-peppers",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "rice",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "rice",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "tomato sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomato-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Rinse rice.",
+        "Boil rice for 8–10 min until half-cooked.",
+        "Soak soy mince in hot water for 5–10 min.",
+        "Drain soy mince.",
+        "Mix rice, soy mince, salt, spices, tomato sauce.",
+        "Cut tops off peppers.",
+        "Remove seeds.",
+        "Fill peppers.",
+        "Put peppers into a pot or baking dish.",
+        "Add tomato sauce and a little water.",
+        "Cover.",
+        "Simmer 30–40 min or bake at 190°C for 35–45 min."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "corn",
+          "canonical_key": "corn",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "beans",
+          "canonical_key": "beans",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "herbs",
+          "canonical_key": "herbs",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "content_hash": "49eaa377648f7d73687d952c5bf63f0b467b99ece59267c4244f44d9c126409e",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0014",
+      "name": "Vegan Pizzas",
+      "description": "Assemble pizza and bake.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "dough",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "dough",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "tomato sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomato-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "vegetables",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "vegan cheese",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Preheat oven to 220°C.",
+        "Roll out pizza dough.",
+        "Put dough on baking tray.",
+        "Spread tomato sauce.",
+        "Add vegan cheese.",
+        "Add vegetables, mushrooms, olives, soy mince if you want.",
+        "Bake 10–15 min.",
+        "Add fresh basil/arugula after baking."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "pesto",
+          "canonical_key": "pesto",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "olives",
+          "canonical_key": "olives",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "soy mince",
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        }
+      ],
+      "content_hash": "01cca8c5c8cd3bcc0867e90201ee25f58387a434b66b4490c7895d43a4579847",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "milk",
+              "soya"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "milk",
+          "soya"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0015",
+      "name": "Tacos/Burritos with Soy Mince",
+      "description": "Fry soy mince with spices and wrap everything.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "tortillas",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tortillas",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "beans",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "beans",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "vegetables",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Soak soy mince in hot water for 5–10 min.",
+        "Drain.",
+        "Heat oil in a pan.",
+        "Fry onion.",
+        "Add soy mince.",
+        "Add taco spices, tomato paste, salt.",
+        "Fry 5–7 min.",
+        "Warm tortillas.",
+        "Add soy mince, beans, vegetables, salsa.",
+        "Wrap as taco or burrito.",
+        "Toast if needed."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "guacamole",
+          "canonical_key": "guacamole",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "corn",
+          "canonical_key": "corn",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "salsa",
+          "canonical_key": "salsa",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "lime",
+          "canonical_key": "lime",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "67fa09d120a106c0127512c837d837193527dc49dfd8062eb2a1098696a8c60d",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0016",
+      "name": "Lasagna with Soy Mince",
+      "description": "Layer everything and bake.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "pasta"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "lasagna sheets",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "lasagna-sheets",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "tomato sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomato-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "bechamel",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "bechamel",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry onion and garlic.",
+        "Add soy mince.",
+        "Add tomato sauce.",
+        "Simmer 10 min.",
+        "Prepare vegan béchamel or use plant cream.",
+        "Preheat oven to 190°C.",
+        "Put tomato mince sauce in baking dish.",
+        "Add lasagna sheets.",
+        "Add béchamel.",
+        "Repeat layers.",
+        "Finish with sauce and vegan cheese.",
+        "Bake 30–40 min."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "spinach",
+          "canonical_key": "spinach",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "eggplant",
+          "canonical_key": "eggplant",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "vegan cheese",
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "content_hash": "d98aafbdc7de98dafdea6f32809ba9727460d7a7b8d4d0db949b9abb0c8fcb3f",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "cereals_with_gluten",
+              "soya",
+              "milk"
+            ]
+          },
+          {
+            "code": "dietary_claim_needs_ingredient_verification",
+            "severity": "high"
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "cereals_with_gluten",
+          "soya",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0017",
+      "name": "Vegan Navy-Style Pasta",
+      "description": "Cook pasta, fry soy mince with onion, mix.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "pasta"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "pasta",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "pasta",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "onion",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "onion",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Boil water.",
+        "Add salt.",
+        "Add pasta.",
+        "Cook according to package.",
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry onion in oil.",
+        "Add soy mince.",
+        "Add salt, pepper, garlic, tomato paste if you want.",
+        "Fry 5–7 min.",
+        "Drain pasta.",
+        "Mix pasta with soy mince.",
+        "Cook together 1–2 min."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "ketchup",
+          "canonical_key": "ketchup",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "garlic",
+          "canonical_key": "garlic",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "vegan cheese",
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "content_hash": "0cc8a70758351927b32bed2beb7f45de108e3919374093b93177fa46ab074767",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "cereals_with_gluten",
+              "soya",
+              "milk"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "cereals_with_gluten",
+          "soya",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0018",
+      "name": "Nachos with Soy Mince and Vegetables",
+      "description": "Layer everything and heat up.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "nachos",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "nachos",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "tomatoes",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomatoes",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "name": "beans",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "beans",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry soy mince with onion and spices.",
+        "Put nachos on a plate/tray.",
+        "Add soy mince.",
+        "Add beans, corn, tomatoes.",
+        "Add vegan cheese/sauce.",
+        "Heat in oven or microwave until warm.",
+        "Add jalapeños, guacamole or salsa."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "jalapenos",
+          "canonical_key": "jalapenos",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "guacamole",
+          "canonical_key": "guacamole",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "cheese sauce",
+          "canonical_key": "cheese-sauce",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "value": "corn",
+          "canonical_key": "corn",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "69f24eafecf6861c83ffd5f6eef5d86ef198b0f76858e20e1933e326c6c9d163",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "milk"
+            ]
+          },
+          {
+            "code": "dietary_claim_needs_ingredient_verification",
+            "severity": "high"
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0019",
+      "name": "Vegan Burgers with Soy Mince Patties",
+      "description": "Fry patties and assemble burgers.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "buns",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "buns",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "patty",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "patty",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "lettuce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "lettuce",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "name": "tomato",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomato",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Soak soy mince in hot water.",
+        "Drain very well.",
+        "Mix soy mince with breadcrumbs/flour, onion, spices.",
+        "Form patties.",
+        "Heat oil in a pan.",
+        "Fry patties 4–5 min per side.",
+        "Toast burger buns.",
+        "Add sauce to buns.",
+        "Add lettuce, tomato, patty.",
+        "Add pickles, onion, vegan cheese.",
+        "Close burger."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "caramelized onions",
+          "canonical_key": "caramelized-onions",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "BBQ sauce",
+          "canonical_key": "bbq-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "value": "vegan cheese",
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "content_hash": "156f5e6c46517b4a2e2462377ea684b326314e17c0467507bf3cb013929a6b6a",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "milk"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0020",
+      "name": "Cabbage Rolls with Rice and Soy Mince",
+      "description": "Wrap filling in cabbage leaves and stew.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "side"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "cabbage",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "cabbage",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "rice",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "rice",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "tomato sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomato-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Boil water in a large pot.",
+        "Put cabbage leaves in hot water for 3–5 min to soften.",
+        "Cook rice until half-ready.",
+        "Soak soy mince in hot water.",
+        "Drain soy mince.",
+        "Mix rice, soy mince, onion, salt, spices.",
+        "Put filling into cabbage leaves.",
+        "Roll tightly.",
+        "Put rolls into pot.",
+        "Add tomato sauce and water.",
+        "Cover.",
+        "Simmer 40–60 min."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "vegan sour cream",
+          "canonical_key": "vegan-sour-cream",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "herbs",
+          "canonical_key": "herbs",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "value": "garlic",
+          "canonical_key": "garlic",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "3b0b20703e6713fcf4af90076c2f839e8ab0f7bac0c8d5461800d5f054ff85a6",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "milk"
+            ]
+          },
+          {
+            "code": "dietary_claim_needs_ingredient_verification",
+            "severity": "high"
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0021",
+      "name": "Stuffed Eggplants or Zucchini",
+      "description": "Bake stuffed halves.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "eggplant/zucchini",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "eggplant-zucchini",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "tomatoes",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomatoes",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Preheat oven to 190°C.",
+        "Cut eggplants/zucchini in half.",
+        "Scoop out the middle.",
+        "Chop the scooped flesh.",
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry onion, soy mince and chopped flesh.",
+        "Add tomato sauce and spices.",
+        "Fill eggplant/zucchini halves.",
+        "Add vegan cheese if you want.",
+        "Bake 25–35 min."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "vegan cheese",
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 2,
+          "value": "herbs",
+          "canonical_key": "herbs",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "garlic",
+          "canonical_key": "garlic",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "2f3b35eb4b72a5fb31f5d503335fcee7785c35d3affb16431736613ab77ab553",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "milk"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0022",
+      "name": "Chili sin Carne with Beans",
+      "description": "Stew everything together with spices.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "soup"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "beans",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "beans",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "tomatoes",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomatoes",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "name": "onion",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "onion",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry onion and garlic.",
+        "Add soy mince.",
+        "Add canned tomatoes.",
+        "Add beans.",
+        "Add corn if you want.",
+        "Add chili, paprika, cumin, salt.",
+        "Simmer 20–30 min.",
+        "Serve with rice, nachos or bread."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "rice",
+          "canonical_key": "rice",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "nachos",
+          "canonical_key": "nachos",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "lime",
+          "canonical_key": "lime",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "avocado",
+          "canonical_key": "avocado",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "cd3bf75180b3139c03eef165019287b6f741f2d657bc06783a019c7472ea96cf",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0023",
+      "name": "Potato and Soy Mince Casserole",
+      "description": "Layer ingredients and bake.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "casserole"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "potatoes",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "potatoes",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "onion",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "onion",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "name": "sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Preheat oven to 190°C.",
+        "Peel potatoes.",
+        "Slice potatoes thinly or boil and mash them.",
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry onion and soy mince.",
+        "Add tomato sauce/spices.",
+        "Put potato layer in baking dish.",
+        "Add soy mince layer.",
+        "Add another potato layer.",
+        "Add vegan cheese or sauce.",
+        "Bake 30–40 min."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "vegan cheese",
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "garlic",
+          "canonical_key": "garlic",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "herbs",
+          "canonical_key": "herbs",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "content_hash": "80d2354724d4675f8991a61d06559ac7392c5a7ddd1674b43123010b25993499",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "milk"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0024",
+      "name": "Wok-Style Rice with Soy Mince and Vegetables",
+      "description": "Stir-fry everything over high heat.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "side"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "rice",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "rice",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "vegetables",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "soy sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-sauce",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Cook rice first.",
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Heat oil in a large pan.",
+        "Fry soy mince.",
+        "Add vegetables.",
+        "Fry on high heat 3–5 min.",
+        "Add cooked rice.",
+        "Add soy sauce, garlic, ginger.",
+        "Stir-fry 2–4 min.",
+        "Add sesame and green onion."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "sesame seeds",
+          "canonical_key": "sesame-seeds",
+          "allergen_keys": [
+            "sesame"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "value": "chili",
+          "canonical_key": "chili",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "ginger",
+          "canonical_key": "ginger",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "green onion",
+          "canonical_key": "green-onion",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "98b004d63e58c34fe7adb54c10655077cfdf7c2140642fb8c13173c908e99639",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "sesame"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "sesame"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0025",
+      "name": "Pita/Lavash with Soy Mince and Vegetables",
+      "description": "Fry filling and wrap it.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "wrap"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "pita/lavash",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "pita-lavash",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "vegetables",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry onion.",
+        "Add soy mince.",
+        "Add spices and tomato paste.",
+        "Fry 5–7 min.",
+        "Warm pita/lavash.",
+        "Spread hummus or sauce.",
+        "Add soy mince.",
+        "Add vegetables.",
+        "Wrap.",
+        "Toast on a pan if you want."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "fries",
+          "canonical_key": "fries",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "hummus",
+          "canonical_key": "hummus",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "spicy sauce",
+          "canonical_key": "spicy-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "value": "pickled onions",
+          "canonical_key": "pickled-onions",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "312546c8ddb67a5ed0c4680ca0ad86a5caae98241a93489bef8dac44c1b1ff50",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "cereals_with_gluten",
+              "soya"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "cereals_with_gluten",
+          "soya"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0026",
+      "name": "Vegan Meatballs in Tomato Sauce",
+      "description": "Shape meatballs, fry, then simmer in sauce.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "breadcrumbs",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "breadcrumbs",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "tomato sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomato-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Soak soy mince in hot water.",
+        "Drain very well.",
+        "Mix soy mince with breadcrumbs, onion, garlic, salt, spices.",
+        "Form balls.",
+        "Heat oil in a pan.",
+        "Fry meatballs until browned.",
+        "Add tomato sauce to the pan.",
+        "Cover.",
+        "Simmer 10–15 min.",
+        "Serve with pasta, rice or bread."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "pasta",
+          "canonical_key": "pasta",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "value": "basil",
+          "canonical_key": "basil",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "vegan cheese",
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "value": "garlic bread",
+          "canonical_key": "garlic-bread",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        }
+      ],
+      "content_hash": "b5da01fde1744d9e47df6819694c93aaa88cd12be4feedec975046541732dc63",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "cereals_with_gluten",
+              "milk"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "cereals_with_gluten",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0027",
+      "name": "Puff Pastries or Samsa with Soy Mince",
+      "description": "Fill pastry and bake.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "dumpling"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "puff pastry",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "puff-pastry",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "onion",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "onion",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Defrost puff pastry if frozen.",
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry onion.",
+        "Add soy mince.",
+        "Add salt, pepper, spices.",
+        "Cool filling slightly.",
+        "Cut pastry into squares.",
+        "Put filling in the center.",
+        "Fold and seal edges.",
+        "Put on baking tray.",
+        "Bake at 200°C for 15–25 min."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "sesame seeds",
+          "canonical_key": "sesame-seeds",
+          "allergen_keys": [
+            "sesame"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "potatoes",
+          "canonical_key": "potatoes",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "sauce",
+          "canonical_key": "sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "content_hash": "115fccc84cd3142649a8c4985fb893279d2d82146ae358a817b960ca584c9338",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "cereals_with_gluten",
+              "soya",
+              "sesame"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "cereals_with_gluten",
+          "soya",
+          "sesame"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0028",
+      "name": "Fried Dumplings/Gyoza with Soy Mince and Cabbage",
+      "description": "Shape dumplings, fry and steam.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "dumpling"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "dumpling wrappers",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "dumpling-wrappers",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "cabbage",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "cabbage",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "name": "soy sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-sauce",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Finely chop cabbage.",
+        "Mix soy mince, cabbage, garlic, ginger, soy sauce.",
+        "Put filling into dumpling wrappers.",
+        "Seal edges.",
+        "Heat oil in a pan.",
+        "Put dumplings flat side down.",
+        "Fry 2–3 min.",
+        "Add a little water.",
+        "Cover.",
+        "Steam 5–7 min.",
+        "Remove lid and fry until bottom is crispy."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "chili oil",
+          "canonical_key": "chili-oil",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "green onion",
+          "canonical_key": "green-onion",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "sesame seeds",
+          "canonical_key": "sesame-seeds",
+          "allergen_keys": [
+            "sesame"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 4,
+          "value": "ginger",
+          "canonical_key": "ginger",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "17b7c42e479b44a49cc68b51b32f12ad5cfccb63a30fa4f3105d1d50c1042f6a",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "cereals_with_gluten",
+              "soya",
+              "sesame"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "cereals_with_gluten",
+          "soya",
+          "sesame"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0029",
+      "name": "Shakshuka-Style Tomato Skillet with Soy Mince and Tofu",
+      "description": "Simmer everything together in skillet.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "tomatoes",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomatoes",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "tofu",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tofu",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "onion",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "onion",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry onion and garlic.",
+        "Add soy mince.",
+        "Add tomatoes or tomato sauce.",
+        "Add paprika, salt, pepper.",
+        "Simmer 10 min.",
+        "Crumble tofu.",
+        "Add tofu on top or mix in.",
+        "Cook 3–5 min.",
+        "Serve with pita/bread."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "pita bread",
+          "canonical_key": "pita-bread",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "value": "herbs",
+          "canonical_key": "herbs",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "chili pepper",
+          "canonical_key": "chili-pepper",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "beans",
+          "canonical_key": "beans",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "3bc89dd464b7e7226aba8cbbdafd03ae1529188852fe7071925b8de7592553af",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "cereals_with_gluten"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "cereals_with_gluten"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0030",
+      "name": "Vegan Sloppy Joe",
+      "description": "Simmer soy mince in sweet tomato sauce and put into buns.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "buns",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "buns",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "tomato sauce",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomato-sauce",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "onion",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "onion",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry onion.",
+        "Add soy mince.",
+        "Add tomato sauce/ketchup.",
+        "Add a little mustard, sugar/syrup, paprika.",
+        "Simmer 10–15 min until thick.",
+        "Toast burger buns.",
+        "Put filling into buns.",
+        "Add pickles or coleslaw."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "pickles",
+          "canonical_key": "pickles",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "coleslaw",
+          "canonical_key": "coleslaw",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "vegan cheese",
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "value": "jalapenos",
+          "canonical_key": "jalapenos",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "8e212f4e842eee06d4f764051b5f94152a6c5226c692a20076f120e2f959911a",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "milk"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0031",
+      "name": "Stuffed Mushrooms",
+      "description": "Stuff mushroom caps and bake.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "main"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "large mushrooms",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "large-mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "onion",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "onion",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Preheat oven to 190°C.",
+        "Clean large mushrooms.",
+        "Remove stems.",
+        "Chop stems.",
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry onion, chopped stems and soy mince.",
+        "Add garlic, salt, spices.",
+        "Fill mushroom caps.",
+        "Add breadcrumbs or vegan cheese.",
+        "Bake 15–25 min."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "vegan cheese",
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 2,
+          "value": "herbs",
+          "canonical_key": "herbs",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "garlic",
+          "canonical_key": "garlic",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "breadcrumbs",
+          "canonical_key": "breadcrumbs",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        }
+      ],
+      "content_hash": "a48f75fe52766009958ae64c652ffdca308d612ec9c55bc8a9a277ba758ce270",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "milk",
+              "cereals_with_gluten"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "milk",
+          "cereals_with_gluten"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0032",
+      "name": "Quesadilla with Soy Mince and Vegan Cheese",
+      "description": "Assemble and fry until crispy.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "wrap"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "tortilla",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tortilla",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "vegan cheese",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "tomatoes",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "tomatoes",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry soy mince with onion and spices.",
+        "Heat a dry pan.",
+        "Put tortilla in the pan.",
+        "Add vegan cheese.",
+        "Add soy mince.",
+        "Add tomatoes/corn/beans if you want.",
+        "Cover with another tortilla or fold in half.",
+        "Fry 2–3 min per side.",
+        "Cut into pieces.",
+        "Serve with salsa/guacamole."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "guacamole",
+          "canonical_key": "guacamole",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "salsa",
+          "canonical_key": "salsa",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "beans",
+          "canonical_key": "beans",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "corn",
+          "canonical_key": "corn",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "087480abf8065950e521a4db1a5cb51b559b36d180c108944bcfe7373f193c6b",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "cereals_with_gluten",
+              "soya",
+              "milk"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "cereals_with_gluten",
+          "soya",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0033",
+      "name": "Shepherd's Pie with Mashed Potato Topping",
+      "description": "Layer filling, top with mashed potatoes, bake.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "casserole"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "mashed potatoes",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "mashed-potatoes",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "vegetables",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        }
+      ],
+      "steps": [
+        "Peel potatoes.",
+        "Put potatoes in a pot.",
+        "Cover with water.",
+        "Bring to a boil.",
+        "Cook 15–20 min until soft.",
+        "Drain.",
+        "Mash with plant milk, salt and vegan butter/oil.",
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Fry onion, carrot, peas/mushrooms.",
+        "Add soy mince.",
+        "Add tomato paste or gravy.",
+        "Simmer 5–10 min.",
+        "Put filling into baking dish.",
+        "Spread mashed potatoes on top.",
+        "Bake at 200°C for 20–25 min."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "peas",
+          "canonical_key": "peas",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "mushrooms",
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 3,
+          "value": "vegan cheese",
+          "canonical_key": "vegan-cheese",
+          "allergen_keys": [
+            "milk"
+          ],
+          "issues": [
+            "potential_allergen",
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 4,
+          "value": "rosemary",
+          "canonical_key": "rosemary",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "content_hash": "5b970091f09d3971a282b3113b6bb6f40d91d2f64ad703dbe3fb987c73b64d72",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "soya",
+              "milk"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "soya",
+          "milk"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    },
+    {
+      "id": "seed-0034",
+      "name": "Ramen/Udon with Fried Soy Mince and Mushrooms",
+      "description": "Cook broth and add fried toppings.",
+      "source": "manual",
+      "source_type": "legacy_seed",
+      "source_url": null,
+      "license": "unknown",
+      "existing_labels": [
+        "vegan"
+      ],
+      "dish_type": "vegan",
+      "status": "approved",
+      "categories": [
+        "pasta"
+      ],
+      "ingredients": [
+        {
+          "position": 1,
+          "name": "noodles",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "noodles",
+          "allergen_keys": [
+            "cereals_with_gluten"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 2,
+          "name": "broth",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "broth",
+          "allergen_keys": [],
+          "issues": [
+            "ambiguous_ingredient_expression"
+          ]
+        },
+        {
+          "position": 3,
+          "name": "soy mince",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "soy-mince",
+          "allergen_keys": [
+            "soya"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 4,
+          "name": "mushrooms",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "canonical_key": "mushrooms",
+          "allergen_keys": [],
+          "issues": []
+        }
+      ],
+      "steps": [
+        "Boil water.",
+        "Cook ramen/udon according to package.",
+        "Drain or keep separately.",
+        "Soak soy mince in hot water.",
+        "Drain.",
+        "Slice mushrooms.",
+        "Fry mushrooms in oil.",
+        "Add soy mince.",
+        "Add soy sauce, garlic, ginger.",
+        "Fry 5–7 min.",
+        "Heat vegetable broth in a pot.",
+        "Add noodles to a bowl.",
+        "Pour broth over noodles.",
+        "Add fried soy mince and mushrooms.",
+        "Add green onion, sesame, nori or chili oil."
+      ],
+      "add_ons": [
+        {
+          "position": 1,
+          "value": "nori",
+          "canonical_key": "nori",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 2,
+          "value": "tofu egg substitute",
+          "canonical_key": "tofu-egg-substitute",
+          "allergen_keys": [
+            "soya",
+            "eggs"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        },
+        {
+          "position": 3,
+          "value": "green onion",
+          "canonical_key": "green-onion",
+          "allergen_keys": [],
+          "issues": []
+        },
+        {
+          "position": 4,
+          "value": "sesame seeds",
+          "canonical_key": "sesame-seeds",
+          "allergen_keys": [
+            "sesame"
+          ],
+          "issues": [
+            "potential_allergen"
+          ]
+        }
+      ],
+      "content_hash": "7091b719538eacb3433d6b76eb52ee71866833605db4696c7fcf2db636a1ecab",
+      "audit": {
+        "flags": [
+          {
+            "code": "ingredient_amount_or_unit_missing",
+            "severity": "high"
+          },
+          {
+            "code": "ambiguous_ingredient_expression",
+            "severity": "high"
+          },
+          {
+            "code": "potential_allergens_unverified",
+            "severity": "high",
+            "details": [
+              "cereals_with_gluten",
+              "soya",
+              "eggs",
+              "sesame"
+            ]
+          },
+          {
+            "code": "source_or_license_not_recorded",
+            "severity": "high"
+          },
+          {
+            "code": "servings_time_nutrition_not_recorded",
+            "severity": "medium"
+          }
+        ],
+        "potential_allergen_keys": [
+          "cereals_with_gluten",
+          "soya",
+          "eggs",
+          "sesame"
+        ],
+        "disposition": "verify_human",
+        "confidence": "high_for_structural_findings_low_for_safety"
+      }
+    }
+  ]
+}

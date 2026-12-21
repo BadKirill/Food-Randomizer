@@ -1,3 +1,4 @@
+import type { PrismaService } from '../../prisma/prisma.service';
 import { ConflictException, UnauthorizedException } from '@nestjs/common';
 import { Prisma } from '@prisma/client';
 import { AuthService } from './auth.service';
@@ -17,7 +18,7 @@ describe('AuthService', () => {
       create: userSessionCreate,
       findUnique: userSessionFindUnique,
     },
-  } as any;
+  };
 
   const originalSecret = process.env.SESSION_SECRET;
   let service: AuthService;
@@ -25,7 +26,7 @@ describe('AuthService', () => {
   beforeEach(() => {
     jest.clearAllMocks();
     process.env.SESSION_SECRET = 'test-session-secret';
-    service = new AuthService(prismaMock);
+    service = new AuthService(prismaMock as unknown as PrismaService);
   });
 
   afterAll(() => {
@@ -41,14 +42,16 @@ describe('AuthService', () => {
       password: 'supersecure123',
     });
 
-    expect(userCreate).toHaveBeenCalledWith(
-      expect.objectContaining({
-        data: expect.objectContaining({
-          email: 'test@food.app',
-          passwordHash: expect.any(String),
-        }),
-      }),
-    );
+    expect(userCreate.mock.calls).toMatchObject([
+      [
+        {
+          data: {
+            email: 'test@food.app',
+            passwordHash: expect.any(String) as unknown,
+          },
+        },
+      ],
+    ]);
     expect(result.user.id).toBe('u-1');
     expect(result.token).toEqual(expect.any(String));
     expect(result.expiresAt).toEqual(expect.any(String));
@@ -80,16 +83,16 @@ describe('AuthService', () => {
       'Missing bearer token',
     );
 
-    await expect(service.getSessionFromBearerHeader('Basic abc')).rejects.toThrow(
-      'Missing bearer token',
-    );
+    await expect(
+      service.getSessionFromBearerHeader('Basic abc'),
+    ).rejects.toThrow('Missing bearer token');
   });
 
   it('getSessionFromBearerHeader rejects unknown, revoked, and expired sessions', async () => {
     userSessionFindUnique.mockResolvedValueOnce(null);
-    await expect(service.getSessionFromBearerHeader('Bearer unknown-token')).rejects.toThrow(
-      'Invalid or expired session',
-    );
+    await expect(
+      service.getSessionFromBearerHeader('Bearer unknown-token'),
+    ).rejects.toThrow('Invalid or expired session');
 
     userSessionFindUnique.mockResolvedValueOnce({
       id: 's-revoked',
@@ -97,9 +100,9 @@ describe('AuthService', () => {
       expiresAt: new Date(Date.now() + 60_000),
       user: { id: 'u-1', email: 'test@food.app' },
     });
-    await expect(service.getSessionFromBearerHeader('Bearer revoked-token')).rejects.toThrow(
-      'Invalid or expired session',
-    );
+    await expect(
+      service.getSessionFromBearerHeader('Bearer revoked-token'),
+    ).rejects.toThrow('Invalid or expired session');
 
     userSessionFindUnique.mockResolvedValueOnce({
       id: 's-expired',
@@ -107,9 +110,9 @@ describe('AuthService', () => {
       expiresAt: new Date(Date.now() - 60_000),
       user: { id: 'u-1', email: 'test@food.app' },
     });
-    await expect(service.getSessionFromBearerHeader('Bearer expired-token')).rejects.toThrow(
-      'Invalid or expired session',
-    );
+    await expect(
+      service.getSessionFromBearerHeader('Bearer expired-token'),
+    ).rejects.toThrow('Invalid or expired session');
   });
 
   it('getSessionFromBearerHeader returns active session', async () => {
@@ -121,8 +124,8 @@ describe('AuthService', () => {
     };
     userSessionFindUnique.mockResolvedValue(activeSession);
 
-    await expect(service.getSessionFromBearerHeader('Bearer active-token')).resolves.toEqual(
-      activeSession,
-    );
+    await expect(
+      service.getSessionFromBearerHeader('Bearer active-token'),
+    ).resolves.toEqual(activeSession);
   });
 });

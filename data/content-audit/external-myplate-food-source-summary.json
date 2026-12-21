@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-08-27T17:37:04.530Z",
+  "source": {
+    "key": "myplate-food-archive",
+    "name": "MyPlate.food preserved USDA MyPlate Kitchen archive",
+    "source_url": "https://myplate.food/recipes",
+    "api_url": "https://myplate.food/api/v1",
+    "original_library_url": "https://www.myplate.gov/myplate-kitchen",
+    "license_url": "https://myplate.food/partners#recipe-licensing",
+    "license_status": "underlying-usda-public-domain-claim-and-independent-archive-layer-requires-verification"
+  },
+  "source_snapshot_sha256": "778a2c4e7a9e802c851ac511338189a03349c1062acc36b7a245042067a2c1fb",
+  "claimed_recipe_count": 1072,
+  "indexed_recipe_count": 1072,
+  "candidate_count": 0,
+  "existing_label_counts": {
+    "usual": 1072
+  },
+  "category_counts": {
+    "main": 518,
+    "salad": 136,
+    "dessert": 44,
+    "soup": 86,
+    "beverage": 16,
+    "breakfast": 32,
+    "sauce": 97,
+    "side": 176,
+    "bread": 29,
+    "pasta": 40
+  },
+  "flag_counts": {
+    "full_record_not_fetched_due_to_archive_bulk_license_gate": 1072,
+    "archive_layer_rights_requires_review": 1072
+  },
+  "candidate_disposition": "verify_human",
+  "collection_mode": "index_only",
+  "limitations": [
+    "The independent API explicitly excludes systematic bulk mirroring from its free tier; full records were not copied.",
+    "The archive claims the underlying USDA recipes are public domain, but its cleaned data, translations, images, and bulk delivery have separate licensing terms.",
+    "Individual recipe content requires an approved bulk license or an independently approved USDA export before intake."
+  ]
+}

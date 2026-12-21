@@ -44,8 +44,22 @@ Key variables:
 - `CORS_ORIGINS` (comma-separated)
 
 ## Local Development
-Prerequisite: Node.js `20.19.4` or newer. The repository pins the current baseline in `.nvmrc`.
-Run `npm run preflight` before installing or starting work.
+Prerequisite: Node.js `20.19.4` or newer and npm `10.8.2`. The repository pins the runtime
+baseline in `.nvmrc` and `package.json`.
+From the root of a clean checkout run the following commands. `npm run setup` checks
+the runtime first, installs the locked dependencies, generates Prisma Client and builds
+the shared contracts. It leaves the database untouched.
+
+```bash
+nvm use
+npm run setup
+npm run lint
+npm run test:runtime
+npm run test:content
+```
+
+Use a separate disposable test database for fixture loading and integration tests.
+The development database started by Compose is persistent.
 
 1. Start DB
 ```bash
@@ -87,9 +101,20 @@ npm run test:api
 npm run test:unit
 ```
 
-- Integration tests (API <-> DB with real Postgres):
+- Integration tests and export rehearsal clear fixture data. Run these commands in a
+  dedicated shell. Use a free loopback port, a new container and synthetic secrets only.
+  The test commands refuse the normal Compose database and remote hosts.
+
 ```bash
+docker run --rm -d --name randomeal-test --tmpfs /var/lib/postgresql/data \
+  -p 127.0.0.1:55432:5432 -e POSTGRES_USER=fixture -e POSTGRES_PASSWORD=fixture \
+  -e POSTGRES_DB=randomeal_test postgres:16-alpine
+until docker exec randomeal-test pg_isready -U fixture -d randomeal_test; do sleep 1; done
+export DATABASE_URL='postgresql://fixture:fixture@127.0.0.1:55432/randomeal_test?schema=public'
+export NODE_ENV=test RANDOMEAL_DISPOSABLE_DB=1 SESSION_SECRET=local-test-only
+npm run migrate:deploy
 npm run test:integration
+npm run seed:api
 ```
 
 - Critical-path e2e (API endpoint flow):
@@ -97,11 +122,22 @@ npm run test:integration
 npm run test:e2e:critical
 ```
 
-- Mobile->API/API->mobile contract checks:
+- The live mobile contract check registers a synthetic account. In the same test shell,
+  run the compiled API against the disposable database. Stop both after the tests.
+
 ```bash
-TEST_API_BASE_URL=http://localhost:3000 \
-npm run test:contract:mobile-api
+npm run build:api
+PORT=3100 node apps/api/dist/apps/api/src/main.js &
+api_pid=$!
+export TEST_API_BASE_URL=http://127.0.0.1:3100
+curl --retry 10 --retry-connrefused --retry-delay 1 -fsS "$TEST_API_BASE_URL/health" && npm run test:contract:mobile-api
+kill "$api_pid"
+docker stop randomeal-test
+unset TEST_API_BASE_URL NODE_ENV RANDOMEAL_DISPOSABLE_DB SESSION_SECRET DATABASE_URL
 ```
+
+- Headless and background runs require the same test environment and a running test API.
+  Run them before the cleanup commands above. The real suite resets the database.
 
 - Full headless suite:
 ```bash

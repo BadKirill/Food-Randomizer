@@ -1,0 +1,86 @@
+[
+  {
+    "key": "celery",
+    "label": "Celery",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "cereals_with_gluten",
+    "label": "Cereals containing gluten",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "crustaceans",
+    "label": "Crustaceans",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "eggs",
+    "label": "Eggs",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "fish",
+    "label": "Fish",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "lupin",
+    "label": "Lupin",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "milk",
+    "label": "Milk",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "molluscs",
+    "label": "Molluscs",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "mustard",
+    "label": "Mustard",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "peanuts",
+    "label": "Peanuts",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "sesame",
+    "label": "Sesame",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "soya",
+    "label": "Soya",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "sulphites",
+    "label": "Sulphites",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  },
+  {
+    "key": "tree_nuts",
+    "label": "Tree nuts",
+    "verification_required": true,
+    "unknown_is_not_safe": true
+  }
+]

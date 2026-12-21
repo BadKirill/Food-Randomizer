@@ -1,0 +1,1779 @@
+[
+  {
+    "key": "arugula",
+    "canonical_name": "arugula",
+    "aliases": [
+      "arugula"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0005"
+    ]
+  },
+  {
+    "key": "avocado",
+    "canonical_name": "avocado",
+    "aliases": [
+      "avocado"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0001",
+      "seed-0005",
+      "seed-0022"
+    ]
+  },
+  {
+    "key": "banana",
+    "canonical_name": "banana",
+    "aliases": [
+      "banana"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0007"
+    ]
+  },
+  {
+    "key": "basil",
+    "canonical_name": "basil",
+    "aliases": [
+      "basil"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0006",
+      "seed-0026"
+    ]
+  },
+  {
+    "key": "bbq-sauce",
+    "canonical_name": "BBQ sauce",
+    "aliases": [
+      "BBQ sauce"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0019"
+    ]
+  },
+  {
+    "key": "bean-sprouts",
+    "canonical_name": "bean sprouts",
+    "aliases": [
+      "bean sprouts"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0009"
+    ]
+  },
+  {
+    "key": "beans",
+    "canonical_name": "beans",
+    "aliases": [
+      "beans"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0013",
+      "seed-0015",
+      "seed-0018",
+      "seed-0022",
+      "seed-0029",
+      "seed-0032"
+    ]
+  },
+  {
+    "key": "bechamel",
+    "canonical_name": "bechamel",
+    "aliases": [
+      "bechamel"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "milk"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0016"
+    ]
+  },
+  {
+    "key": "bell-peppers",
+    "canonical_name": "bell peppers",
+    "aliases": [
+      "bell peppers"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0013"
+    ]
+  },
+  {
+    "key": "berries",
+    "canonical_name": "berries",
+    "aliases": [
+      "berries"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0007"
+    ]
+  },
+  {
+    "key": "bread",
+    "canonical_name": "bread",
+    "aliases": [
+      "bread"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0005"
+    ]
+  },
+  {
+    "key": "breadcrumbs",
+    "canonical_name": "breadcrumbs",
+    "aliases": [
+      "breadcrumbs"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0026",
+      "seed-0031"
+    ]
+  },
+  {
+    "key": "broth",
+    "canonical_name": "broth",
+    "aliases": [
+      "broth"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0034"
+    ]
+  },
+  {
+    "key": "buns",
+    "canonical_name": "buns",
+    "aliases": [
+      "buns"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0011",
+      "seed-0019",
+      "seed-0030"
+    ]
+  },
+  {
+    "key": "cabbage",
+    "canonical_name": "cabbage",
+    "aliases": [
+      "cabbage"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0002",
+      "seed-0020",
+      "seed-0028"
+    ]
+  },
+  {
+    "key": "caramelized-onions",
+    "canonical_name": "caramelized onions",
+    "aliases": [
+      "caramelized onions"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0004",
+      "seed-0011",
+      "seed-0019"
+    ]
+  },
+  {
+    "key": "carrot",
+    "canonical_name": "carrot",
+    "aliases": [
+      "carrot"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0001",
+      "seed-0003",
+      "seed-0010"
+    ]
+  },
+  {
+    "key": "cheese-sauce",
+    "canonical_name": "cheese sauce",
+    "aliases": [
+      "cheese sauce"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "milk"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0018"
+    ]
+  },
+  {
+    "key": "cheesy-sauce",
+    "canonical_name": "cheesy sauce",
+    "aliases": [
+      "cheesy sauce"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0004"
+    ]
+  },
+  {
+    "key": "chickpeas",
+    "canonical_name": "chickpeas",
+    "aliases": [
+      "chickpeas"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0012"
+    ]
+  },
+  {
+    "key": "chili",
+    "canonical_name": "chili",
+    "aliases": [
+      "chili"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0009",
+      "seed-0024"
+    ]
+  },
+  {
+    "key": "chili-oil",
+    "canonical_name": "chili oil",
+    "aliases": [
+      "chili oil"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0028"
+    ]
+  },
+  {
+    "key": "chili-pepper",
+    "canonical_name": "chili pepper",
+    "aliases": [
+      "chili pepper"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0029"
+    ]
+  },
+  {
+    "key": "cinnamon",
+    "canonical_name": "cinnamon",
+    "aliases": [
+      "cinnamon"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0007"
+    ]
+  },
+  {
+    "key": "coleslaw",
+    "canonical_name": "coleslaw",
+    "aliases": [
+      "coleslaw"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0030"
+    ]
+  },
+  {
+    "key": "corn",
+    "canonical_name": "corn",
+    "aliases": [
+      "corn"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0003",
+      "seed-0013",
+      "seed-0015",
+      "seed-0018",
+      "seed-0032"
+    ]
+  },
+  {
+    "key": "cucumber",
+    "canonical_name": "cucumber",
+    "aliases": [
+      "cucumber"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0001",
+      "seed-0002"
+    ]
+  },
+  {
+    "key": "curry-paste",
+    "canonical_name": "curry paste",
+    "aliases": [
+      "curry paste"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0010"
+    ]
+  },
+  {
+    "key": "dough",
+    "canonical_name": "dough",
+    "aliases": [
+      "dough"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0014"
+    ]
+  },
+  {
+    "key": "dumpling-wrappers",
+    "canonical_name": "dumpling wrappers",
+    "aliases": [
+      "dumpling wrappers"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0028"
+    ]
+  },
+  {
+    "key": "edamame-corn",
+    "canonical_name": "edamame/corn",
+    "aliases": [
+      "edamame/corn"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "soya"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0001"
+    ]
+  },
+  {
+    "key": "eggplant",
+    "canonical_name": "eggplant",
+    "aliases": [
+      "eggplant"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0016"
+    ]
+  },
+  {
+    "key": "eggplant-zucchini",
+    "canonical_name": "eggplant/zucchini",
+    "aliases": [
+      "eggplant/zucchini"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0021"
+    ]
+  },
+  {
+    "key": "falafel-or-tofu",
+    "canonical_name": "falafel or tofu",
+    "aliases": [
+      "falafel or tofu"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "soya"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0002"
+    ]
+  },
+  {
+    "key": "flour",
+    "canonical_name": "flour",
+    "aliases": [
+      "flour"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0007"
+    ]
+  },
+  {
+    "key": "fries",
+    "canonical_name": "fries",
+    "aliases": [
+      "fries"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0002",
+      "seed-0025"
+    ]
+  },
+  {
+    "key": "garlic",
+    "canonical_name": "garlic",
+    "aliases": [
+      "garlic"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0004",
+      "seed-0006",
+      "seed-0010",
+      "seed-0012",
+      "seed-0017",
+      "seed-0020",
+      "seed-0021",
+      "seed-0023",
+      "seed-0031"
+    ]
+  },
+  {
+    "key": "garlic-bread",
+    "canonical_name": "garlic bread",
+    "aliases": [
+      "garlic bread"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0026"
+    ]
+  },
+  {
+    "key": "garlic-sauce",
+    "canonical_name": "garlic sauce",
+    "aliases": [
+      "garlic sauce"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0002"
+    ]
+  },
+  {
+    "key": "ginger",
+    "canonical_name": "ginger",
+    "aliases": [
+      "ginger"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0024",
+      "seed-0028"
+    ]
+  },
+  {
+    "key": "green-onion",
+    "canonical_name": "green onion",
+    "aliases": [
+      "green onion"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0003",
+      "seed-0024",
+      "seed-0028",
+      "seed-0034"
+    ]
+  },
+  {
+    "key": "guacamole",
+    "canonical_name": "guacamole",
+    "aliases": [
+      "guacamole"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0015",
+      "seed-0018",
+      "seed-0032"
+    ]
+  },
+  {
+    "key": "herbs",
+    "canonical_name": "herbs",
+    "aliases": [
+      "herbs"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0004",
+      "seed-0008",
+      "seed-0012",
+      "seed-0013",
+      "seed-0020",
+      "seed-0021",
+      "seed-0023",
+      "seed-0029",
+      "seed-0031"
+    ]
+  },
+  {
+    "key": "hummus",
+    "canonical_name": "hummus",
+    "aliases": [
+      "hummus"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0005",
+      "seed-0012",
+      "seed-0025"
+    ]
+  },
+  {
+    "key": "jalapenos",
+    "canonical_name": "jalapenos",
+    "aliases": [
+      "jalapenos"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0002",
+      "seed-0018",
+      "seed-0030"
+    ]
+  },
+  {
+    "key": "jam",
+    "canonical_name": "jam",
+    "aliases": [
+      "jam"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0007"
+    ]
+  },
+  {
+    "key": "ketchup",
+    "canonical_name": "ketchup",
+    "aliases": [
+      "ketchup"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0017"
+    ]
+  },
+  {
+    "key": "kimchi",
+    "canonical_name": "kimchi",
+    "aliases": [
+      "kimchi"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0003"
+    ]
+  },
+  {
+    "key": "large-mushrooms",
+    "canonical_name": "large mushrooms",
+    "aliases": [
+      "large mushrooms"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0031"
+    ]
+  },
+  {
+    "key": "lasagna-sheets",
+    "canonical_name": "lasagna sheets",
+    "aliases": [
+      "lasagna sheets"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0016"
+    ]
+  },
+  {
+    "key": "lavash-tortilla",
+    "canonical_name": "lavash/tortilla",
+    "aliases": [
+      "lavash/tortilla"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0002"
+    ]
+  },
+  {
+    "key": "lemon",
+    "canonical_name": "lemon",
+    "aliases": [
+      "lemon"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0008"
+    ]
+  },
+  {
+    "key": "lentils",
+    "canonical_name": "lentils",
+    "aliases": [
+      "lentils"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0010",
+      "seed-0011"
+    ]
+  },
+  {
+    "key": "lettuce",
+    "canonical_name": "lettuce",
+    "aliases": [
+      "lettuce"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0005",
+      "seed-0019"
+    ]
+  },
+  {
+    "key": "lime",
+    "canonical_name": "lime",
+    "aliases": [
+      "lime"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0015",
+      "seed-0022"
+    ]
+  },
+  {
+    "key": "mashed-potatoes",
+    "canonical_name": "mashed potatoes",
+    "aliases": [
+      "mashed potatoes"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0033"
+    ]
+  },
+  {
+    "key": "mayo",
+    "canonical_name": "mayo",
+    "aliases": [
+      "mayo"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "milk"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0011"
+    ]
+  },
+  {
+    "key": "mushrooms",
+    "canonical_name": "mushrooms",
+    "aliases": [
+      "mushrooms"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0004",
+      "seed-0006",
+      "seed-0010",
+      "seed-0013",
+      "seed-0014",
+      "seed-0016",
+      "seed-0017",
+      "seed-0019",
+      "seed-0020",
+      "seed-0021",
+      "seed-0023",
+      "seed-0027",
+      "seed-0033",
+      "seed-0034"
+    ]
+  },
+  {
+    "key": "mushrooms-soy-meat",
+    "canonical_name": "mushrooms/soy meat",
+    "aliases": [
+      "mushrooms/soy meat"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "soya"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0008"
+    ]
+  },
+  {
+    "key": "mustard",
+    "canonical_name": "mustard",
+    "aliases": [
+      "mustard"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "mustard"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0011"
+    ]
+  },
+  {
+    "key": "nachos",
+    "canonical_name": "nachos",
+    "aliases": [
+      "nachos"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0018",
+      "seed-0022"
+    ]
+  },
+  {
+    "key": "noodles",
+    "canonical_name": "noodles",
+    "aliases": [
+      "noodles"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0009",
+      "seed-0034"
+    ]
+  },
+  {
+    "key": "noodles-pasta",
+    "canonical_name": "noodles/pasta",
+    "aliases": [
+      "noodles/pasta"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0006"
+    ]
+  },
+  {
+    "key": "nori",
+    "canonical_name": "nori",
+    "aliases": [
+      "nori"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0001",
+      "seed-0034"
+    ]
+  },
+  {
+    "key": "olives",
+    "canonical_name": "olives",
+    "aliases": [
+      "olives"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0005",
+      "seed-0006",
+      "seed-0008",
+      "seed-0014"
+    ]
+  },
+  {
+    "key": "onion",
+    "canonical_name": "onion",
+    "aliases": [
+      "onion"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0003",
+      "seed-0010",
+      "seed-0011",
+      "seed-0017",
+      "seed-0022",
+      "seed-0023",
+      "seed-0027",
+      "seed-0029",
+      "seed-0030",
+      "seed-0031"
+    ]
+  },
+  {
+    "key": "paprika",
+    "canonical_name": "paprika",
+    "aliases": [
+      "paprika"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0004"
+    ]
+  },
+  {
+    "key": "pasta",
+    "canonical_name": "pasta",
+    "aliases": [
+      "pasta"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0017",
+      "seed-0026"
+    ]
+  },
+  {
+    "key": "patty",
+    "canonical_name": "patty",
+    "aliases": [
+      "patty"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0019"
+    ]
+  },
+  {
+    "key": "peanut-butter",
+    "canonical_name": "peanut butter",
+    "aliases": [
+      "peanut butter"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "milk",
+      "peanuts"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0007"
+    ]
+  },
+  {
+    "key": "peanuts",
+    "canonical_name": "peanuts",
+    "aliases": [
+      "peanuts"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "peanuts"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0003",
+      "seed-0009"
+    ]
+  },
+  {
+    "key": "peas",
+    "canonical_name": "peas",
+    "aliases": [
+      "peas"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0033"
+    ]
+  },
+  {
+    "key": "pesto",
+    "canonical_name": "pesto",
+    "aliases": [
+      "pesto"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0014"
+    ]
+  },
+  {
+    "key": "pickled-ginger",
+    "canonical_name": "pickled ginger",
+    "aliases": [
+      "pickled ginger"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0001"
+    ]
+  },
+  {
+    "key": "pickled-onions",
+    "canonical_name": "pickled onions",
+    "aliases": [
+      "pickled onions"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0002",
+      "seed-0025"
+    ]
+  },
+  {
+    "key": "pickles",
+    "canonical_name": "pickles",
+    "aliases": [
+      "pickles"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0008",
+      "seed-0011",
+      "seed-0030"
+    ]
+  },
+  {
+    "key": "pita",
+    "canonical_name": "pita",
+    "aliases": [
+      "pita"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0012"
+    ]
+  },
+  {
+    "key": "pita-bread",
+    "canonical_name": "pita bread",
+    "aliases": [
+      "pita bread"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0029"
+    ]
+  },
+  {
+    "key": "pita-lavash",
+    "canonical_name": "pita/lavash",
+    "aliases": [
+      "pita/lavash"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0025"
+    ]
+  },
+  {
+    "key": "plant-based-yogurt-mayo",
+    "canonical_name": "plant-based yogurt/mayo",
+    "aliases": [
+      "plant-based yogurt/mayo"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "milk"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0004"
+    ]
+  },
+  {
+    "key": "potatoes",
+    "canonical_name": "potatoes",
+    "aliases": [
+      "potatoes"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0004",
+      "seed-0008",
+      "seed-0023",
+      "seed-0027"
+    ]
+  },
+  {
+    "key": "puff-pastry",
+    "canonical_name": "puff pastry",
+    "aliases": [
+      "puff pastry"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0027"
+    ]
+  },
+  {
+    "key": "rice",
+    "canonical_name": "rice",
+    "aliases": [
+      "rice"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0001",
+      "seed-0003",
+      "seed-0013",
+      "seed-0020",
+      "seed-0022",
+      "seed-0024"
+    ]
+  },
+  {
+    "key": "rosemary",
+    "canonical_name": "rosemary",
+    "aliases": [
+      "rosemary"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0033"
+    ]
+  },
+  {
+    "key": "salad",
+    "canonical_name": "salad",
+    "aliases": [
+      "salad"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0011"
+    ]
+  },
+  {
+    "key": "salsa",
+    "canonical_name": "salsa",
+    "aliases": [
+      "salsa"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0015",
+      "seed-0032"
+    ]
+  },
+  {
+    "key": "sauce",
+    "canonical_name": "sauce",
+    "aliases": [
+      "sauce"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0002",
+      "seed-0023",
+      "seed-0025",
+      "seed-0027"
+    ]
+  },
+  {
+    "key": "sesame-oil",
+    "canonical_name": "sesame oil",
+    "aliases": [
+      "sesame oil"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "sesame"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0009"
+    ]
+  },
+  {
+    "key": "sesame-seeds",
+    "canonical_name": "sesame seeds",
+    "aliases": [
+      "sesame seeds"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "sesame"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0001",
+      "seed-0024",
+      "seed-0027",
+      "seed-0028",
+      "seed-0034"
+    ]
+  },
+  {
+    "key": "smoked-paprika",
+    "canonical_name": "smoked paprika",
+    "aliases": [
+      "smoked paprika"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0008"
+    ]
+  },
+  {
+    "key": "soy-mince",
+    "canonical_name": "soy mince",
+    "aliases": [
+      "soy mince"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "soya"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0013",
+      "seed-0014",
+      "seed-0015",
+      "seed-0016",
+      "seed-0017",
+      "seed-0018",
+      "seed-0020",
+      "seed-0021",
+      "seed-0022",
+      "seed-0023",
+      "seed-0024",
+      "seed-0025",
+      "seed-0026",
+      "seed-0027",
+      "seed-0028",
+      "seed-0029",
+      "seed-0030",
+      "seed-0031",
+      "seed-0032",
+      "seed-0033",
+      "seed-0034"
+    ]
+  },
+  {
+    "key": "soy-sauce",
+    "canonical_name": "soy sauce",
+    "aliases": [
+      "soy sauce"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "soya"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0003",
+      "seed-0009",
+      "seed-0024",
+      "seed-0028"
+    ]
+  },
+  {
+    "key": "spicy-sauce",
+    "canonical_name": "spicy sauce",
+    "aliases": [
+      "spicy sauce"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0012",
+      "seed-0025"
+    ]
+  },
+  {
+    "key": "spinach",
+    "canonical_name": "spinach",
+    "aliases": [
+      "spinach"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0010",
+      "seed-0016"
+    ]
+  },
+  {
+    "key": "sugar-syrup",
+    "canonical_name": "sugar/syrup",
+    "aliases": [
+      "sugar/syrup"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0007"
+    ]
+  },
+  {
+    "key": "sun-dried-tomatoes",
+    "canonical_name": "sun-dried tomatoes",
+    "aliases": [
+      "sun-dried tomatoes"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0005"
+    ]
+  },
+  {
+    "key": "tahini",
+    "canonical_name": "tahini",
+    "aliases": [
+      "tahini"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "sesame"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0012"
+    ]
+  },
+  {
+    "key": "teriyaki-sauce",
+    "canonical_name": "teriyaki sauce",
+    "aliases": [
+      "teriyaki sauce"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "soya"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0001"
+    ]
+  },
+  {
+    "key": "tofu",
+    "canonical_name": "tofu",
+    "aliases": [
+      "tofu"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "soya"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0001",
+      "seed-0003",
+      "seed-0004",
+      "seed-0005",
+      "seed-0006",
+      "seed-0007",
+      "seed-0009",
+      "seed-0029"
+    ]
+  },
+  {
+    "key": "tofu-egg-substitute",
+    "canonical_name": "tofu egg substitute",
+    "aliases": [
+      "tofu egg substitute"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "eggs",
+      "soya"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0034"
+    ]
+  },
+  {
+    "key": "tomato",
+    "canonical_name": "tomato",
+    "aliases": [
+      "tomato"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0002",
+      "seed-0005",
+      "seed-0019"
+    ]
+  },
+  {
+    "key": "tomato-paste",
+    "canonical_name": "tomato paste",
+    "aliases": [
+      "tomato paste"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0008"
+    ]
+  },
+  {
+    "key": "tomato-sauce",
+    "canonical_name": "tomato sauce",
+    "aliases": [
+      "tomato sauce"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0006",
+      "seed-0013",
+      "seed-0014",
+      "seed-0016",
+      "seed-0020",
+      "seed-0026",
+      "seed-0030"
+    ]
+  },
+  {
+    "key": "tomatoes",
+    "canonical_name": "tomatoes",
+    "aliases": [
+      "tomatoes"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0010",
+      "seed-0018",
+      "seed-0021",
+      "seed-0022",
+      "seed-0029",
+      "seed-0032"
+    ]
+  },
+  {
+    "key": "tortilla",
+    "canonical_name": "tortilla",
+    "aliases": [
+      "tortilla"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "cereals_with_gluten"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0032"
+    ]
+  },
+  {
+    "key": "tortillas",
+    "canonical_name": "tortillas",
+    "aliases": [
+      "tortillas"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0015"
+    ]
+  },
+  {
+    "key": "vegan-cheese",
+    "canonical_name": "vegan cheese",
+    "aliases": [
+      "vegan cheese"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "milk"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0011",
+      "seed-0014",
+      "seed-0016",
+      "seed-0017",
+      "seed-0019",
+      "seed-0021",
+      "seed-0023",
+      "seed-0026",
+      "seed-0030",
+      "seed-0031",
+      "seed-0032",
+      "seed-0033"
+    ]
+  },
+  {
+    "key": "vegan-parmesan",
+    "canonical_name": "vegan parmesan",
+    "aliases": [
+      "vegan parmesan"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0006"
+    ]
+  },
+  {
+    "key": "vegan-sour-cream",
+    "canonical_name": "vegan sour cream",
+    "aliases": [
+      "vegan sour cream"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [
+      "milk"
+    ],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0008",
+      "seed-0020"
+    ]
+  },
+  {
+    "key": "vegetables",
+    "canonical_name": "vegetables",
+    "aliases": [
+      "vegetables"
+    ],
+    "category": "unclassified",
+    "allergen_keys": [],
+    "dietary_status": "unknown",
+    "verification_status": "unverified",
+    "source_recipe_ids": [
+      "seed-0009",
+      "seed-0012",
+      "seed-0014",
+      "seed-0015",
+      "seed-0024",
+      "seed-0025",
+      "seed-0033"
+    ]
+  }
+]

@@ -8,18 +8,18 @@ Start with the catalog, select no more than 7 relevant nodes, then read only the
 
 ## Coverage
 
-- Repository files discovered: 200
-- Files indexed semantically or by metadata: 200
-- Binary assets indexed by metadata: 4
-- Files with extracted sections: 154
-- Content fingerprint: `99c12f01f1e995d79727579419c0e8d6950d541e833eed9ec97fec9d12480e47`
+- Repository files discovered: 256
+- Files indexed semantically or by metadata: 256
+- Binary assets indexed by metadata: 6
+- Files with extracted sections: 205
+- Content fingerprint: `9988318e31d0999a7fb11bc3ecd13159c31b3063f84917241293169516a4871d`
 
 ## Knowledge tree
 
 ### Governance
 
 - [Knowledge system](RandoMeal--Governance--Knowledge-System) — Verified local General AI snapshot, deterministic project catalog and index, selective query, local Wiki renderer, explicit read-back-verified Notion synchronization, validation gates, repo skill, and read-only retrieval agent.
-- [Agent governance](RandoMeal--Governance--Agents) — Shared-baseline precedence, mandatory project instructions, design workflow, repository safety, selective knowledge retrieval, and the source-code comment prohibition.
+- [Agent governance](RandoMeal--Governance--Agents) — Shared-baseline precedence, mandatory project instructions, SDD and TDD code workflow, pragmatic Linus Torvalds and SOLID engineering doctrine, design workflow, repository safety, selective knowledge retrieval, and the source-code comment prohibition.
 - [Canonical Figma file governance](RandoMeal--Governance--Canonical-Figma) — Deny-by-default project governance allowing all RandoMeal design operations only in one canonical Figma file.
 - [Complete repository inventory](RandoMeal--Governance--Repository-Inventory) — Catch-all coverage node ensuring every tracked or non-ignored untracked repository file is represented even when no specialist node exists yet.
 
@@ -40,6 +40,8 @@ Start with the catalog, select no more than 7 relevant nodes, then read only the
 - [Current Prisma data model](RandoMeal--Data--Current-Prisma) — MVP PostgreSQL schema for users, sessions, dishes, structured recipe children, history, AI generation records, and image recognition records.
 - [Target product data model](RandoMeal--Data--Target-Model) — Normalized product model for identity, profiles, taxonomy, content versions, recommendation sessions and exposures, interactions, cooking, pantry, entitlements, configuration, and outbox events.
 - [Seed and legacy content](RandoMeal--Data--Seed-Content) — Legacy dish seed, ownership backfill, and data-quality risks that require quarantine, normalization, provenance, and review before product recommendations.
+- [Stage 3 content audit and licensed intake](RandoMeal--Data--Content-Audit-Stage-3) — Non-destructive seed export, quality audit, consolidated source-aware dictionaries, separate ordered recipe steps, per-recipe disposition, and source snapshots for legacy seed, Wikibooks, Adam Bouhmad, ForkRecipe, and the MyPlate index with source and license metadata.
+- [Recipe source research and coverage matrix](RandoMeal--Data--Recipe-Source-Research) — Layered recipe-source strategy for broad cuisine and meal-form coverage, with record-level licensing, provenance, safety, media, and existing-label rules.
 
 ### API and Contracts
 
@@ -76,6 +78,7 @@ Start with the catalog, select no more than 7 relevant nodes, then read only the
 - [Continuous integration and test runners](RandoMeal--Delivery--CI) — GitHub Actions API, mobile, and live contract jobs plus local headless, background, and mobile headful runners.
 - [Local runtime and environment](RandoMeal--Infrastructure--Local) — Local PostgreSQL Docker Compose, API and mobile environment examples, runtime safety checks, and development setup documentation.
 - [Production deployment and operations](RandoMeal--Infrastructure--Production) — API container build, GHCR publication, Oracle VM SSH deployment, production Compose, startup migration behavior, HTTPS setup, and operational runbooks.
+- [Stage 3 engineering baseline](RandoMeal--Delivery--Engineering-Baseline-Stage-3) — Versioned before-state evidence for runtime policy, clean checkout, CI, build and test health, coverage, synthetic API latency, mobile state, deployment topology and database recovery gaps before product redesign.
 
 ### Legacy Reference
 

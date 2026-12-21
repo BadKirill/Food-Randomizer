@@ -10,8 +10,14 @@ import type {
 } from '@food/contracts';
 
 export interface AIProvider {
-  generateDishFromPrompt(input: GenerateDishRequest): Promise<GenerateDishResponse>;
-  inferIngredients(input: InferIngredientsRequest): Promise<InferIngredientsResponse>;
+  generateDishFromPrompt(
+    input: GenerateDishRequest,
+  ): Promise<GenerateDishResponse>;
+  inferIngredients(
+    input: InferIngredientsRequest,
+  ): Promise<InferIngredientsResponse>;
   inferSteps(input: InferStepsRequest): Promise<InferStepsResponse>;
-  recognizeDishFromImage(input: RecognizeDishFromImageRequest): Promise<RecognizeDishFromImageResponse>;
+  recognizeDishFromImage(
+    input: RecognizeDishFromImageRequest,
+  ): Promise<RecognizeDishFromImageResponse>;
 }

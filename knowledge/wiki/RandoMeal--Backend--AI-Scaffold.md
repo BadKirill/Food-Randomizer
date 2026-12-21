@@ -15,7 +15,7 @@ Authority: **current-code**
 ## Source coverage
 
 - `apps/api/prisma/schema.prisma` — 16 indexed sections: client, db, DishSource, DishStatus, DishType, …. Sections: apps/api/prisma/schema.prisma (L1–156); client (L1–4); db (L5–9); DishSource (L10–15); DishStatus (L16–21); DishType (L22–27); User (L28–38); UserSession (L39–51)
-- `apps/api/src/modules/ai/ai-provider.interface.ts` — 1 indexed section: AIProvider. Sections: apps/api/src/modules/ai/ai-provider.interface.ts (L1–18); AIProvider (L12–18)
+- `apps/api/src/modules/ai/ai-provider.interface.ts` — 1 indexed section: AIProvider. Sections: apps/api/src/modules/ai/ai-provider.interface.ts (L1–24); AIProvider (L12–24)
 - `packages/contracts/src/index.ts` — 27 indexed sections: IngredientSchema, AddOnGroupSchema, DishSchema, RandomNextRequestSchema, ResolvedAddOnGroupSchema, …. Sections: packages/contracts/src/index.ts (L1–119); IngredientSchema (L3–9); AddOnGroupSchema (L10–14); DishSchema (L15–26); RandomNextRequestSchema (L27–31); ResolvedAddOnGroupSchema (L32–35); RandomNextResponseSchema (L36–45); GenerateDishRequestSchema (L46–53)
 
 ## Graph relations

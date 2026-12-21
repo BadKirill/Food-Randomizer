@@ -15,7 +15,7 @@ Authority: **accepted-contract-scaffold**
 ## Source coverage
 
 - `packages/contracts/src/index.ts` — 27 indexed sections: IngredientSchema, AddOnGroupSchema, DishSchema, RandomNextRequestSchema, ResolvedAddOnGroupSchema, …. Sections: packages/contracts/src/index.ts (L1–119); IngredientSchema (L3–9); AddOnGroupSchema (L10–14); DishSchema (L15–26); RandomNextRequestSchema (L27–31); ResolvedAddOnGroupSchema (L32–35); RandomNextResponseSchema (L36–45); GenerateDishRequestSchema (L46–53)
-- `packages/contracts/src/product-v2.ts` — 31 indexed sections: ProductIdentityHeadersSchema, DietTypeSchema, MealTypeSchema, RecommendationGoalSchema, PantryModeSchema, …. Sections: packages/contracts/src/product-v2.ts (L1–288); ProductIdentityHeadersSchema (L8–15); DietTypeSchema (L16–16); MealTypeSchema (L17–17); RecommendationGoalSchema (L18–26); PantryModeSchema (L27–27); RecommendationPresentationModeSchema (L28–33); RecommendationContextSchema (L34–54)
+- `packages/contracts/src/product-v2.ts` — 31 indexed sections: ProductIdentityHeadersSchema, DietTypeSchema, MealTypeSchema, RecommendationGoalSchema, PantryModeSchema, …. Sections: packages/contracts/src/product-v2.ts (L1–293); ProductIdentityHeadersSchema (L8–15); DietTypeSchema (L16–16); MealTypeSchema (L17–17); RecommendationGoalSchema (L18–26); PantryModeSchema (L27–27); RecommendationPresentationModeSchema (L28–33); RecommendationContextSchema (L34–54)
 
 ## Graph relations
 

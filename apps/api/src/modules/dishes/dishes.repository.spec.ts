@@ -1,3 +1,4 @@
+import type { PrismaService } from '../../prisma/prisma.service';
 import { DishesRepository } from './dishes.repository';
 
 describe('DishesRepository', () => {
@@ -10,7 +11,7 @@ describe('DishesRepository', () => {
       update: dishUpdate,
       findFirst: dishFindFirst,
     },
-    $transaction: jest.fn(async (callback: (tx: any) => Promise<any>) =>
+    $transaction: jest.fn((callback: (tx: object) => Promise<unknown>) =>
       callback({
         dish: {
           update: dishUpdate,
@@ -34,14 +35,16 @@ describe('DishesRepository', () => {
         },
       }),
     ),
-  } as any;
+  };
 
   let repository: DishesRepository;
 
   beforeEach(() => {
     jest.clearAllMocks();
-    repository = new DishesRepository(prismaMock);
-    jest.spyOn(repository, 'findApprovedById').mockImplementation(findApprovedById);
+    repository = new DishesRepository(prismaMock as unknown as PrismaService);
+    jest
+      .spyOn(repository, 'findApprovedById')
+      .mockImplementation(findApprovedById);
   });
 
   it('does not update when dish is missing', async () => {
@@ -55,7 +58,10 @@ describe('DishesRepository', () => {
   });
 
   it('does not update when user is not owner', async () => {
-    findApprovedById.mockResolvedValue({ id: 'dish-1', createdById: 'owner-1' });
+    findApprovedById.mockResolvedValue({
+      id: 'dish-1',
+      createdById: 'owner-1',
+    });
 
     const result = await repository.updateDish('dish-1', 'user-2', {
       name: 'new',
@@ -75,13 +81,19 @@ describe('DishesRepository', () => {
   });
 
   it('archives only owner dishes', async () => {
-    findApprovedById.mockResolvedValue({ id: 'dish-1', createdById: 'owner-1' });
+    findApprovedById.mockResolvedValue({
+      id: 'dish-1',
+      createdById: 'owner-1',
+    });
     dishUpdate.mockResolvedValue({ id: 'dish-1', archivedAt: new Date() });
 
     const ok = await repository.archiveDish('dish-1', 'owner-1');
     expect(ok?.id).toBe('dish-1');
 
-    findApprovedById.mockResolvedValue({ id: 'dish-1', createdById: 'owner-1' });
+    findApprovedById.mockResolvedValue({
+      id: 'dish-1',
+      createdById: 'owner-1',
+    });
     const denied = await repository.archiveDish('dish-1', 'other-user');
     expect(denied).toBeNull();
 
@@ -95,7 +107,10 @@ describe('DishesRepository', () => {
     const missing = await repository.unarchiveDish('dish-1', 'owner-1');
     expect(missing).toBeNull();
 
-    dishFindFirst.mockResolvedValueOnce({ id: 'dish-1', archivedAt: new Date() });
+    dishFindFirst.mockResolvedValueOnce({
+      id: 'dish-1',
+      archivedAt: new Date(),
+    });
     dishUpdate.mockResolvedValueOnce({ id: 'dish-1', archivedAt: null });
 
     const ok = await repository.unarchiveDish('dish-1', 'owner-1');

@@ -1,4 +1,4 @@
-import { HttpException } from '@nestjs/common';
+import { type ExecutionContext, HttpException } from '@nestjs/common';
 import { AuthRateLimitGuard } from './auth-rate-limit.guard';
 
 describe('AuthRateLimitGuard', () => {
@@ -19,7 +19,7 @@ describe('AuthRateLimitGuard', () => {
           socket: {},
         }),
       }),
-    } as any;
+    } as ExecutionContext;
 
     expect(guard.canActivate(context)).toBe(true);
     expect(guard.canActivate(context)).toBe(true);

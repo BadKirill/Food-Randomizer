@@ -2,7 +2,7 @@
   "moduleFileExtensions": ["js", "json", "ts"],
   "rootDir": ".",
   "testEnvironment": "node",
-  "testRegex": ".e2e-spec.ts$",
+  "testRegex": "^(?!.*\\.real\\.e2e-spec\\.ts$).*\\.e2e-spec\\.ts$",
   "moduleNameMapper": {
     "^@food/contracts$": "<rootDir>/mocks/contracts.ts"
   },

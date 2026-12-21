@@ -1,6 +1,8 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
 import * as SecureStore from 'expo-secure-store';
 import App from './App';
+import { createMvpAnalytics } from './src/analytics';
+import type { ProductEventEnvelope } from '@food/contracts';
 
 jest.mock('./src/config/api', () => ({
   API_BASE_URL: 'http://localhost:3000',
@@ -19,8 +21,20 @@ function createJsonResponse(body: unknown, status = 200) {
   return {
     ok: status >= 200 && status < 300,
     status,
+    headers: new Headers({ 'content-type': 'application/json' }),
     json: async () => body,
   } as Response;
+}
+
+function recordingSession() {
+  const sent: ProductEventEnvelope[] = [];
+  let id = 0;
+  const uuid = () => '00000000-0000-4000-8000-' + String(++id).padStart(12, '0');
+  const analytics = createMvpAnalytics({
+    sessionId: uuid(), anonymousId: uuid(), appVersion: '1.0.0', environment: 'test',
+    now: Date.now, uuid, send: e => { sent.push(e); },
+  });
+  return { sent, analytics };
 }
 
 describe('Mobile MVP flows', () => {
@@ -30,6 +44,30 @@ describe('Mobile MVP flows', () => {
     secureStore.setItemAsync.mockResolvedValue(undefined);
     secureStore.deleteItemAsync.mockResolvedValue(undefined);
     global.fetch = jest.fn();
+  });
+
+  it('records auto-display only on modal show and never includes private dish or filter data', async () => {
+    const { sent, analytics } = recordingSession();
+    (global.fetch as jest.Mock)
+      .mockResolvedValueOnce(createJsonResponse({
+        dish: { id: 'private-id', name: 'Private bowl', ingredients: [], steps: ['secret'], addOnGroups: [] },
+      }))
+      .mockResolvedValueOnce(createJsonResponse({ message: 'No dishes available' }, 404));
+    render(<App analytics={analytics} />);
+    fireEvent.press(screen.getByText('All'));
+    fireEvent.press(screen.getByText('Vegan'));
+    fireEvent(screen.getByTestId('random-action-button'), 'pressOut');
+    await screen.findByText('Your Dish');
+    expect(sent.map(e => e.eventName)).toEqual(['app_opened', 'random_screen_viewed', 'filters_opened', 'filter_changed', 'pick_clicked']);
+    fireEvent(screen.getByTestId('random-dish-modal'), 'show');
+    fireEvent(screen.getByTestId('random-dish-modal'), 'show');
+    fireEvent.press(screen.getByText('Close'));
+    fireEvent(screen.getByTestId('random-action-button'), 'pressOut');
+    await waitFor(() => expect(sent.map(e => e.eventName)).toContain('mvp_empty_observed'));
+    fireEvent.press(screen.getByText('Manage'));
+    expect(sent.slice(5).map(e => e.eventName)).toEqual(['recommendation_shown', 'recipe_opened',
+      'recommendation_closed', 'another_option_clicked', 'mvp_empty_observed', 'manage_viewed']);
+    expect(JSON.stringify(sent)).not.toMatch(/private|secret|vegan|tester@|localhost/i);
   });
 
   it('sends public random request with dishType filter when selected', async () => {
@@ -73,6 +111,31 @@ describe('Mobile MVP flows', () => {
     expect(url).toContain('dishType=vegan');
     expect(options).toBeUndefined();
   }, 15_000);
+
+  it('observes successful registration and creation without exposing the form', async () => {
+    const { sent, analytics } = recordingSession();
+    (global.fetch as jest.Mock)
+      .mockResolvedValueOnce(createJsonResponse({
+        token: 'private-token', user: { id: 'user-1', email: 'tester@foodrandomizer.app' },
+        expiresAt: new Date(Date.now() + 3600_000).toISOString(),
+      }))
+      .mockResolvedValueOnce(createJsonResponse([]))
+      .mockResolvedValueOnce(createJsonResponse({ id: 'private-dish' }))
+      .mockResolvedValueOnce(createJsonResponse([]));
+    render(<App analytics={analytics} />);
+    fireEvent.press(screen.getByText('Manage'));
+    fireEvent.changeText(screen.getByPlaceholderText('Password (min 8 chars)'), 'private-password');
+    fireEvent.press(screen.getByText('Register'));
+    await screen.findByText('Logged in: tester@foodrandomizer.app');
+    fireEvent.changeText(screen.getByPlaceholderText('Dish name'), 'Private name');
+    fireEvent.changeText(screen.getByPlaceholderText('Ingredients (one per line)'), 'Private ingredient');
+    fireEvent.changeText(screen.getByPlaceholderText('Steps (one per line)'), 'Private step');
+    fireEvent.press(screen.getByText('Save Dish'));
+    await waitFor(() => expect(sent.slice(3).map(e => e.eventName)).toEqual([
+      'signup_started', 'mvp_signup_observed', 'mvp_creation_observed',
+    ]));
+    expect(JSON.stringify(sent)).not.toMatch(/private|tester@|foodrandomizer|user-1/i);
+  });
 
   it('restores a valid stored session', async () => {
     secureStore.getItemAsync.mockResolvedValueOnce(
@@ -184,7 +247,8 @@ describe('Mobile MVP flows', () => {
       .mockResolvedValueOnce(createJsonResponse({ id: 'dish-1', archivedAt: new Date().toISOString() }))
       .mockResolvedValueOnce(createJsonResponse([]));
 
-    render(<App />);
+    const { sent, analytics } = recordingSession();
+    render(<App analytics={analytics} />);
 
     fireEvent.press(screen.getByText('Manage'));
     fireEvent.changeText(screen.getByPlaceholderText('Password (min 8 chars)'), 'password123');
@@ -205,6 +269,7 @@ describe('Mobile MVP flows', () => {
         return options?.method === 'DELETE';
       });
       expect(deleteCall).toBeTruthy();
+      expect(sent.filter(event => event.eventName === 'mvp_archive_observed')).toHaveLength(1);
     });
   });
 

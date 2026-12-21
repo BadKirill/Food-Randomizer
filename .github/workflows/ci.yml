@@ -16,16 +16,18 @@ jobs:
         env:
           POSTGRES_USER: food_user
           POSTGRES_PASSWORD: food_pass
-          POSTGRES_DB: food_randomizer
+          POSTGRES_DB: randomeal_test
         ports:
           - 5432:5432
         options: >-
-          --health-cmd "pg_isready -U food_user -d food_randomizer"
+          --health-cmd "pg_isready -U food_user -d randomeal_test"
           --health-interval 10s
           --health-timeout 5s
           --health-retries 10
     env:
-      DATABASE_URL: postgresql://food_user:food_pass@localhost:5432/food_randomizer?schema=public
+      NODE_ENV: test
+      RANDOMEAL_DISPOSABLE_DB: '1'
+      DATABASE_URL: postgresql://food_user:food_pass@localhost:5432/randomeal_test?schema=public
       SESSION_SECRET: ci-test-session-secret
       DISHES_WRITE_TOKEN: ci-test-write-token
     steps:
@@ -41,8 +43,17 @@ jobs:
           node-version: '20.19.4'
           cache: 'npm'
 
+      - name: Runtime preflight
+        run: npm run preflight
+
+      - name: Runtime checks
+        run: npm run test:runtime
+
       - name: Install dependencies
         run: npm ci
+
+      - name: Check all workspace dependencies for critical advisories
+        run: npm audit --audit-level=critical
 
       - name: Canonical Figma file policy
         run: npm run figma:guard
@@ -65,6 +76,12 @@ jobs:
       - name: Build API
         run: npm run build --workspace apps/api
 
+      - name: API lint and test types
+        run: npm run lint && npx tsc --noEmit -p apps/api/tsconfig.json
+
+      - name: Content integrity
+        run: npm run test:content
+
       - name: API unit tests + coverage gate
         run: npm run test:cov --workspace apps/api
 
@@ -72,7 +89,7 @@ jobs:
         run: npm run test:e2e --workspace apps/api
 
       - name: API real e2e tests (API <-> DB)
-        run: npm run test:e2e:real --workspace apps/api
+        run: npm run test:integration
 
   mobile:
     name: Mobile Tests and Typecheck
@@ -87,8 +104,14 @@ jobs:
           node-version: '20.19.4'
           cache: 'npm'
 
+      - name: Runtime preflight
+        run: npm run preflight
+
       - name: Install dependencies
         run: npm ci
+
+      - name: Build shared contracts
+        run: npm run build --workspace packages/contracts
 
       - name: Mobile tests
         run: npm run test --workspace apps/mobile
@@ -105,16 +128,18 @@ jobs:
         env:
           POSTGRES_USER: food_user
           POSTGRES_PASSWORD: food_pass
-          POSTGRES_DB: food_randomizer
+          POSTGRES_DB: randomeal_test
         ports:
           - 5432:5432
         options: >-
-          --health-cmd "pg_isready -U food_user -d food_randomizer"
+          --health-cmd "pg_isready -U food_user -d randomeal_test"
           --health-interval 10s
           --health-timeout 5s
           --health-retries 10
     env:
-      DATABASE_URL: postgresql://food_user:food_pass@localhost:5432/food_randomizer?schema=public
+      NODE_ENV: test
+      RANDOMEAL_DISPOSABLE_DB: '1'
+      DATABASE_URL: postgresql://food_user:food_pass@localhost:5432/randomeal_test?schema=public
       SESSION_SECRET: ci-test-session-secret
       DISHES_WRITE_TOKEN: ci-test-write-token
       TEST_API_BASE_URL: http://localhost:3000
@@ -128,6 +153,9 @@ jobs:
           node-version: '20.19.4'
           cache: 'npm'
 
+      - name: Runtime preflight
+        run: npm run preflight
+
       - name: Install dependencies
         run: npm ci
 
@@ -139,6 +167,9 @@ jobs:
 
       - name: Build API
         run: npm run build --workspace apps/api
+
+      - name: Load disposable contract fixtures
+        run: npm run seed:api
 
       - name: Start API in background
         run: |

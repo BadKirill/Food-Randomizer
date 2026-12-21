@@ -1,0 +1,9 @@
+{
+  "methods": [
+    "exact_name uses normalized case, apostrophes, and whitespace.",
+    "exact_content uses the normalized title, ingredients with quantities and optionality, ordered steps and grouped options.",
+    "Near-duplicate semantic titles are not auto-merged and require reviewer confirmation."
+  ],
+  "duplicate_group_count": 0,
+  "groups": []
+}
