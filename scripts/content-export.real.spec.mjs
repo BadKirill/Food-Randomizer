@@ -7,7 +7,6 @@ import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import test from 'node:test';
-import { PrismaClient } from '@prisma/client';
 
 const execute = promisify(execFile);
 
@@ -26,6 +25,7 @@ async function inventory(directory) {
 }
 
 test('real read-only inventory retains duplicate and archived rows and detects same-ID edits', async () => {
+  const { PrismaClient } = await import('@prisma/client');
   const prisma = new PrismaClient();
   const temp = await mkdtemp(path.join(os.tmpdir(), 'catalog-fixture-'));
   const ids = [];

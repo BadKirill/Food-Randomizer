@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogSchemaVersion": 1,
-  "contentFingerprint": "9b0f716b4f3fca4031898625e14897782dba6f2afde49783807748a13d3f3c1a",
+  "contentFingerprint": "9988318e31d0999a7fb11bc3ecd13159c31b3063f84917241293169516a4871d",
   "coverage": {
     "repositoryFiles": 256,
     "indexedFiles": 256,
@@ -17020,9 +17020,9 @@
       "kind": "configuration",
       "binary": false,
       "generated": false,
-      "bytes": 78178,
-      "lines": 1031,
-      "sha256": "053c735ca53a96c69cf6e1eae92fc3135c95a2db685fb694db1583e118ffbdd1",
+      "bytes": 78331,
+      "lines": 1032,
+      "sha256": "eaf027bb4c5b86659476b556d3baa33a75ae9b0fe41f03f65528b9ba0baad91b",
       "summary": "6 indexed sections: schemaVersion, project, readingPolicy, syncPolicy, nodes, …",
       "nodeIds": [
         "knowledge-system",
@@ -17038,7 +17038,7 @@
           "title": "knowledge/catalog.json",
           "line": 1,
           "depth": 0,
-          "endLine": 1031
+          "endLine": 1032
         },
         {
           "id": "section:knowledge/catalog.json#2",
@@ -17078,15 +17078,15 @@
           "title": "nodes",
           "line": 63,
           "depth": 1,
-          "endLine": 957
+          "endLine": 958
         },
         {
           "id": "section:knowledge/catalog.json#7",
           "kind": "key",
           "title": "routes",
-          "line": 958,
+          "line": 959,
           "depth": 1,
-          "endLine": 1031
+          "endLine": 1032
         }
       ],
       "symbols": []
@@ -21504,9 +21504,9 @@
       "kind": "test",
       "binary": false,
       "generated": false,
-      "bytes": 3447,
+      "bytes": 3459,
       "lines": 68,
-      "sha256": "5f8be9480f3a515ce9e6495b3834c769836990d838027e98f018832b42cde2fb",
+      "sha256": "f883cb96ad915f49d5e398d182fb8d0737ba6897bd4f755be09fd54435b2370c",
       "summary": "2 indexed sections: inventory, real read-only inventory retains duplicate and archived rows and detects same-ID edits",
       "nodeIds": [
         "repository-inventory",
@@ -21538,32 +21538,32 @@
           "id": "section:scripts/content-export.real.spec.mjs#2",
           "kind": "function",
           "title": "inventory",
-          "line": 14,
+          "line": 13,
           "depth": 1,
-          "endLine": 27
+          "endLine": 26
         },
         {
           "id": "section:scripts/content-export.real.spec.mjs#3",
           "kind": "test-case",
           "title": "real read-only inventory retains duplicate and archived rows and detects same-ID edits",
-          "line": 28,
+          "line": 27,
           "depth": 1,
           "endLine": 68
         }
       ],
       "symbols": [
         {
-          "id": "symbol:scripts/content-export.real.spec.mjs#function:inventory:14",
+          "id": "symbol:scripts/content-export.real.spec.mjs#function:inventory:13",
           "kind": "function",
           "name": "inventory",
-          "line": 14,
-          "endLine": 27
+          "line": 13,
+          "endLine": 26
         },
         {
-          "id": "symbol:scripts/content-export.real.spec.mjs#test-case:real read-only inventory retains duplicate and archived rows and detects same-ID edits:28",
+          "id": "symbol:scripts/content-export.real.spec.mjs#test-case:real read-only inventory retains duplicate and archived rows and detects same-ID edits:27",
           "kind": "test-case",
           "name": "real read-only inventory retains duplicate and archived rows and detects same-ID edits",
-          "line": 28,
+          "line": 27,
           "endLine": 68
         }
       ]

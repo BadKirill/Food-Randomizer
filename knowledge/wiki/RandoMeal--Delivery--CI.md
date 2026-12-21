@@ -11,6 +11,7 @@ Authority: **current-code**
 - CI validates local knowledge freshness and contracts without contacting Notion or gating pull requests on external Wiki freshness.
 - API CI uses PostgreSQL 16 and applies current Prisma migrations before real E2E tests.
 - CI runs npm audit on the entire installed workspace, including development tools. Critical advisories and audit failures block the API job.
+- Runtime and fixture guards run before npm ci. Test entry points must reject unsafe targets before loading Prisma or any installed dependency.
 - Mobile CI runs Jest and TypeScript no-emit checks.
 - The headless runner does not itself start the live API required by the contract smoke.
 - API CI runs lint, type checks, content integrity and disjoint mocked and disposable database suites. The contract job seeds its own local PostgreSQL service and requires a loopback API.

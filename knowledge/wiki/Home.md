@@ -12,7 +12,7 @@ Start with the catalog, select no more than 7 relevant nodes, then read only the
 - Files indexed semantically or by metadata: 256
 - Binary assets indexed by metadata: 6
 - Files with extracted sections: 205
-- Content fingerprint: `9b0f716b4f3fca4031898625e14897782dba6f2afde49783807748a13d3f3c1a`
+- Content fingerprint: `9988318e31d0999a7fb11bc3ecd13159c31b3063f84917241293169516a4871d`
 
 ## Knowledge tree
 

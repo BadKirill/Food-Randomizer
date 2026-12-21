@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "owner": "randomeal-knowledge",
   "repository": "BadKirill/Food-Randomizer",
-  "contentFingerprint": "9b0f716b4f3fca4031898625e14897782dba6f2afde49783807748a13d3f3c1a",
+  "contentFingerprint": "9988318e31d0999a7fb11bc3ecd13159c31b3063f84917241293169516a4871d",
   "externalSync": {
     "provider": "notion",
     "mode": "explicit-only-with-read-back",
@@ -35,7 +35,7 @@
       "slug": "Home",
       "title": "RandoMeal Knowledge Graph",
       "group": "System",
-      "sha256": "ecac56e2e674649cb95b8f91c8d551d0de2461c472922a4e05cb2987b913fa7f",
+      "sha256": "e8d1c99ecb10624fa3bb2ea7afe125ab0d92ef921a46c78262b48822e99f9cef",
       "nodeId": null
     },
     {
@@ -59,7 +59,7 @@
       "slug": "File-Index",
       "title": "Complete File Index",
       "group": "System",
-      "sha256": "fb3bd727b6fd65421234e7bc3947e285f91c835ecb94ffd8d494d67ba859092a",
+      "sha256": "3568bb63ccf965019ab74ccc4404072d9d23a56a4956431522c70b283813f1d3",
       "nodeId": null
     },
     {
@@ -67,7 +67,7 @@
       "slug": "RandoMeal--Governance--Knowledge-System",
       "title": "Knowledge system",
       "group": "Governance",
-      "sha256": "42d3c7d33f367e438fc899fd784d5fa4e5271bdbc86292b9f62481e2e83c84b8",
+      "sha256": "7af5f834ef44e347203a46c835c50dc8b162d9e8b995516a89b0cd51ff6238b7",
       "nodeId": "knowledge-system"
     },
     {
@@ -91,7 +91,7 @@
       "slug": "RandoMeal--Governance--Repository-Inventory",
       "title": "Complete repository inventory",
       "group": "Governance",
-      "sha256": "a5547d6befa972f26a0ed5f7c3686ca7e4e4004f4b6368dd2539fbfb01807388",
+      "sha256": "47e1e64e9c44eaca094907776c9d19ac4f1843e950481d4b847de7eaefe33b88",
       "nodeId": "repository-inventory"
     },
     {
@@ -171,7 +171,7 @@
       "slug": "RandoMeal--Data--Content-Audit-Stage-3",
       "title": "Stage 3 content audit and licensed intake",
       "group": "Data",
-      "sha256": "3b7c9030556f63b8cad3312b3591897e8025279491bd363c303a8bfbd2a67efd",
+      "sha256": "5c070a449f5a6454eb28bb3b7a224ae2c49df4b73f3a2d075f9bffe091f604f5",
       "nodeId": "content-audit-stage-3"
     },
     {
@@ -331,7 +331,7 @@
       "slug": "RandoMeal--Delivery--CI",
       "title": "Continuous integration and test runners",
       "group": "Delivery and Operations",
-      "sha256": "6e0f3b7c72d9dd36eca4e060c245d9f5386773ef7c1f4b9e9978b761f4923dcb",
+      "sha256": "405042082f87e4333f547d73ead53aac27acdb5e91b565c32614bfaf114abe46",
       "nodeId": "ci-quality"
     },
     {
