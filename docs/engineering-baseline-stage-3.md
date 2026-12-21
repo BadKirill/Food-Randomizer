@@ -1,6 +1,8 @@
 # Stage 3 Engineering Baseline
 
-Status: **partial — local evidence captured, exact runtime and database evidence pending**
+**December update** · [Local verification and open work](#december-verification)
+supersede the August status and remaining actions. The original measurements below are
+retained for comparison.
 
 Snapshot date: **2026-08-26**
 
@@ -10,7 +12,7 @@ This document records the before-state for Stage 3. The engineering package adds
 contract build ordering and CI checks only. It does not change the mobile flow, API behavior,
 database schema or stored data.
 
-## Runtime policy
+## Runtime policy at the August snapshot
 
 | Item | Repository policy | Observed locally |
 | --- | --- | --- |
@@ -126,7 +128,7 @@ evidence against that target.
 - CI still does not run API lint, contract typecheck as a separate gate, mobile device/binary E2E,
   load tests, security scanning or database backup/restore rehearsal.
 
-## Remaining actions before declaring P0-02 complete
+## Outstanding work at the August snapshot
 
 1. Install and rerun the exact Node `20.19.4` + npm `10.8.2` pair, including `npm ci` in a clean
    checkout and the documented local verification commands.
@@ -137,3 +139,93 @@ evidence against that target.
 4. Capture database-backed API latency percentiles using a versioned command and fixture set.
 5. Reconcile CI’s missing lint, security, load, mobile binary and recovery gates before the Stage 3
    engineering acceptance is signed.
+
+## Stage 3.1 acceptance contract (2026-12-21)
+
+Run setup from a clean checkout with Node 20.19.4 and npm 10.8.2. Install the root
+lockfile, generate Prisma Client and build contracts before running lint and tests. A bad
+runtime must fail before installation. The no-fix API lint gate allows zero errors and
+warnings. Keep existing HTTP payloads and status codes compatible. Unexpected bootstrap
+failures must exit unsuccessfully. Object-valued HTTP error messages must fall back to the
+exception message. Request logs must omit queries, authentication and bodies.
+
+Database reset is permitted only for a deliberately disposable local PostgreSQL database.
+Seed and real E2E must fail before constructing a client unless RANDOMEAL_DISPOSABLE_DB=1,
+the environment is test or development, the host is loopback, the database is randomeal_test
+or randomeal_test_<suffix>, and the only optional query parameter is schema=public.
+Never infer consent from the database name or CI alone. The mocked suite must never select
+real DB tests. Require the live contract check to have a loopback HTTP(S) origin and explicit
+disposable opt-in before it can register a synthetic account. Missing infrastructure must
+fail a required job. These rules apply to tests and fixture loading, leaving normal deployment
+and additive migrations unchanged. Check the CI fixture isolation, E2E suite partition,
+runtime checks, API lint, content integrity, mobile typecheck and contract smoke in CI.
+
+## December verification
+
+On 2026-12-21 the Stage 3.1 checks ran in a separate source copy without installed
+dependencies, generated contracts or Prisma Client from the working directory.
+`npm run setup` used Node 20.19.4 and npm 10.8.2. It installed 1,449 packages from the
+existing lockfile, generated the client and built the shared contracts. The default shell
+on the measurement machine still requires switching runtimes. See the
+[setup and test commands](../README.md#test-matrix).
+
+| Local check | Result |
+| --- | --- |
+| Runtime and fixture guard | 9 passed. Missing opt-in, wrong database names, remote targets and missing API origins fail closed. |
+| API | No-fix ESLint passed with zero warnings. API build and TypeScript including tests passed. |
+| API coverage | 29 unit tests passed. Statements 54.15%, branches 48.73%, functions 48.38%, lines 52.85%. |
+| PostgreSQL 16 Alpine | All six migrations applied on a fresh temporary volume. Schema current. 15 mocked tests and two separate real database E2E tests passed. |
+| Content | 11 offline tests and one database export rehearsal passed. Unchanged exports matched. A same-ID step edit changed the audit digest. |
+| Mobile | 13 Jest tests, no-emit TypeScript and live API contract smoke passed. Synthetic events only. |
+| Repository | Environment check, Figma guard and four tests, ten knowledge tests and local manifest validation passed. |
+
+The CI workflow runs all three jobs with the pinned runtime, two independent disposable
+PostgreSQL services and a separate contract fixture. Set the three checks **API Build and
+Tests**, **Mobile Tests and Typecheck** and **App <-> API Contract** as required after
+the first hosted run. Repository settings were left unchanged. CODEOWNERS uses the repository
+owner as the default reviewer. Review that assignment and the weekly npm and Actions
+Dependabot policy before merge.
+
+Before dependency remediation the root lockfile produced 77 npm audit findings including five critical. With
+`npm audit --omit=dev` the result was 51 (one low, 26 moderate, 20 high, four critical).
+The four critical transitive packages were `cross-spawn`, `proxy-addr`, `shell-quote`
+and `tar`. Triage the dependency paths and verify compatible upgrades separately.
+Severity is registry metadata. Runtime reachability has not been assessed.
+
+Pending evidence includes a hosted run on the submitted revision, branch enforcement,
+representative device and load measurements, backup retention and recovery rehearsal.
+A disposable fixture proves the export workflow only. The actual catalog, human review and
+coverage gate remain separate. [Mobile event QA](product/analytics.md#using-the-mobile-adapter)
+documents the opt-in setup and remaining vendor work. No D0 product choice was made here.
+
+## Critical dependency remediation
+
+Keep the existing direct dependency ranges and supported runtime. Resolve all critical
+npm advisories in the full root install and in its production subset. Keep matching
+transitive versions in the two legacy app lockfiles. Use the root lockfile for workspace
+installation. No API, database, mobile behavior or migration changes are required.
+
+The regression gate is `npm audit --audit-level=critical` against the entire workspace.
+Run it after a locked install in CI. A critical finding or registry failure must fail the
+job. Also run `npm audit --omit=dev --audit-level=critical` when validating the production
+subset. Findings below the threshold remain visible for separate triage. Verify API build,
+mobile typechecking, the database integration suite and the app contract with these versions.
+
+On 2026-12-21, npm 10.8.2 resolved only five transitive packages within their existing
+ranges. No direct requirements, lifecycle scripts or overrides changed for this fix.
+
+| Package | Previous | Installed |
+| --- | --- | --- |
+| cross-spawn | 7.0.6 | 7.1.2 |
+| handlebars | 4.7.9 | 4.7.10 |
+| proxy-addr | 2.0.7 | 2.0.8 |
+| shell-quote | 1.8.3 | 1.12.0 |
+| tar | 7.5.15 | 7.5.24 |
+
+After a clean install the full audit returned zero critical, 23 high, 49 moderate and
+one low finding. With dev dependencies omitted it returned zero critical, 21 high,
+26 moderate and one low. Both legacy lock snapshots were separately audited using
+their recorded root manifests and returned zero critical. Use the workspace root
+for normal installation because the application snapshots predate current workspace
+links. The 7.x line of tar retains high findings. Assess the parent dependency's
+support for tar 8 before a major upgrade. Counts are specific to the audit date.

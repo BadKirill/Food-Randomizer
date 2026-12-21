@@ -2,7 +2,10 @@ import { RandomNextRequestSchema } from '@food/contracts';
 import { Body, Controller, Get, Post, Query, UseGuards } from '@nestjs/common';
 import { z } from 'zod';
 import { AuthGuard } from '../../common/auth.guard';
-import { CurrentUser, type AuthUser } from '../../common/current-user.decorator';
+import {
+  CurrentUser,
+  type AuthUser,
+} from '../../common/current-user.decorator';
 import { RandomizerService } from './randomizer.service';
 
 const PublicRandomQuerySchema = z.object({

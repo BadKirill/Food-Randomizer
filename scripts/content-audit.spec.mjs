@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { execFile } from 'node:child_process';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { gunzipSync } from 'node:zlib';
 import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
@@ -87,9 +88,9 @@ test('consolidated audit covers every source and writes steps separately', async
   const unitDictionary = JSON.parse(await readFile(path.join(root, 'data/content-audit/unit-dictionary-all.json'), 'utf8'));
   const stepsArtifact = await readFile(path.join(root, 'data/content-audit/all-recipe-steps.jsonl.gz'));
   assert.equal(summary.recipe_count, 58904);
-  assert.equal(summary.full_recipe_count, 57832);
+  assert.equal(summary.full_recipe_count, 57831);
   assert.equal(summary.not_collected_recipe_count, 1072);
-  assert.equal(summary.missing_step_recipe_count, 0);
+  assert.equal(summary.missing_step_recipe_count, 1);
   assert.equal(summary.duplicate_recipe_id_count, 0);
   assert.deepEqual(summary.source_recipe_counts, {
     'legacy-seed': 34,
@@ -98,13 +99,36 @@ test('consolidated audit covers every source and writes steps separately', async
     'open-recipe-archive-adambouhmad': 54843,
     'myplate-food-archive': 1072,
   });
-  assert.equal(summary.disposition_counts.verify_human, 58904);
+  assert.equal(summary.disposition_counts.verify_human, 58903);
   assert.equal(audit.length, 58904);
+  assert.equal(audit.filter(row => row.name.includes('\uFFFD')).length, 0);
   assert.equal(new Set(audit.map((recipe) => recipe.id)).size, 58904);
-  assert.equal(audit.filter((recipe) => recipe.step_status === 'full').length, 57832);
+  assert.equal(audit.filter((recipe) => recipe.step_status === 'full').length, 57831);
   assert.equal(audit.filter((recipe) => recipe.step_status === 'not_collected').length, 1072);
   assert.equal(stepsSummary.step_artifact, 'all-recipe-steps.jsonl.gz');
-  assert.equal(stepsSummary.step_count, 325752);
+  assert.equal(stepsSummary.step_count, 325751);
+  const bicol = audit.find(row => row.id === 'wikibooks-464385');
+  assert.equal(bicol.step_status, 'missing');
+  assert.equal(bicol.disposition, 'exclude');
+  assert.ok(bicol.flags.includes('missing_steps'));
+  let count = 0;
+  const seen = new Set();
+  for (const line of gunzipSync(stepsArtifact).toString('utf8').trim().split('\n')) {
+    assert.ok(!line.includes('\uFFFD'));
+    const row = JSON.parse(line);
+    seen.add(row.recipe_id);
+    if (row.source_key === 'myplate-food-archive') {
+      assert.equal(row.steps, null);
+      assert.equal(row.step_status, 'not_collected');
+      continue;
+    }
+    assert.ok(row.steps.every(step => step.text.trim()));
+    assert.equal(row.step_count, row.steps.length);
+    assert.equal(row.step_status, row.steps.length ? 'full' : 'missing');
+    count += row.steps.length;
+  }
+  assert.equal(seen.size, audit.length);
+  assert.equal(count, summary.step_count);
   assert.deepEqual([...stepsArtifact.subarray(0, 2)], [0x1f, 0x8b]);
   assert.equal(ingredientDictionary.length > 110, true);
   assert.equal(unitDictionary.every((unit) => unit.observed_occurrence_count !== undefined), true);

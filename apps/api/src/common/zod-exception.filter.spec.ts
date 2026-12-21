@@ -1,8 +1,21 @@
-import { ArgumentsHost } from '@nestjs/common';
+import { ArgumentsHost, HttpException } from '@nestjs/common';
 import { z } from 'zod';
 import { ZodExceptionFilter } from './zod-exception.filter';
 
 describe('ZodExceptionFilter', () => {
+  it('does not stringify untrusted error objects', () => {
+    const json = jest.fn();
+    const status = jest.fn(() => ({ json }));
+    const host = {
+      switchToHttp: () => ({ getResponse: () => ({ status }) }),
+    } as unknown as ArgumentsHost;
+    const error = new HttpException({ message: { internal: true } }, 400);
+    new ZodExceptionFilter().catch(error, host);
+    expect(json).toHaveBeenCalledWith(
+      expect.objectContaining({ message: error.message }),
+    );
+  });
+
   it('returns readable validation details', () => {
     const json = jest.fn();
     const status = jest.fn(() => ({ json }));

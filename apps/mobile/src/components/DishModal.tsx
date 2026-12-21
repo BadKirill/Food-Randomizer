@@ -89,9 +89,9 @@ export function ConfirmDishActionModal({
   );
 }
 
-export function DishModal({ visible, dish, onClose }: { visible: boolean; dish: DishDetail | null; onClose: () => void }) {
+export function DishModal({ visible, dish, onClose, onShow }: { visible: boolean; dish: DishDetail | null; onClose: () => void; onShow?: () => void }) {
   return (
-    <Modal visible={visible} animationType="slide" onRequestClose={onClose}>
+    <Modal testID="random-dish-modal" visible={visible} onShow={onShow} animationType="slide" onRequestClose={onClose}>
       <SafeAreaView style={styles.modalContainer} edges={['top', 'right', 'bottom', 'left']}>
         <View style={styles.modalHeaderRow}>
           <Text style={styles.modalHeaderTitle}>Your Dish</Text>

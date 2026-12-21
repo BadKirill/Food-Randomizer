@@ -15,7 +15,7 @@
     "start:debug": "nest start --debug --watch",
     "start:prod": "node dist/apps/api/src/main.js",
     "start:prod:migrate": "npm run prisma:migrate:deploy && npm run start:prod",
-    "lint": "eslint \"{src,apps,libs,test}/**/*.ts\" --fix",
+    "lint": "eslint \"{src,apps,libs,test}/**/*.ts\" --no-fix --max-warnings=0",
     "pretest": "npm --prefix ../../packages/contracts run build",
     "test": "jest --watchman=false",
     "test:watch": "jest --watch --watchman=false",

@@ -1,19 +1,24 @@
+import type { HistoryRepository } from '../history/history.repository';
+import type { DishesRepository } from '../dishes/dishes.repository';
 import { NotFoundException } from '@nestjs/common';
 import { RandomizerService } from './randomizer.service';
 
 describe('RandomizerService', () => {
   const dishesRepositoryMock = {
     findApprovedWithRelations: jest.fn(),
-  } as any;
+  } satisfies Partial<DishesRepository>;
 
   const historyRepositoryMock = {
     ensureUser: jest.fn(),
     getRecentSelections: jest.fn(),
     getNextClickIndex: jest.fn(),
     addSelection: jest.fn(),
-  } as any;
+  } satisfies Partial<HistoryRepository>;
 
-  const service = new RandomizerService(dishesRepositoryMock, historyRepositoryMock);
+  const service = new RandomizerService(
+    dishesRepositoryMock as unknown as DishesRepository,
+    historyRepositoryMock as unknown as HistoryRepository,
+  );
 
   beforeEach(() => {
     jest.clearAllMocks();
@@ -36,7 +41,7 @@ describe('RandomizerService', () => {
           id: 'dish-1',
           name: 'A',
           dishType: 'vegan',
-          ingredients: [{ name: 'x' }],
+          ingredients: [{ name: 'x', optional: false }],
           steps: ['a'],
           addOnGroups: [],
           source: 'manual',
@@ -46,7 +51,7 @@ describe('RandomizerService', () => {
           id: 'dish-2',
           name: 'B',
           dishType: 'vegan',
-          ingredients: [{ name: 'x' }],
+          ingredients: [{ name: 'x', optional: false }],
           steps: ['a'],
           addOnGroups: [],
           source: 'manual',
@@ -69,7 +74,7 @@ describe('RandomizerService', () => {
           id: 'dish-1',
           name: 'A',
           dishType: 'vegan',
-          ingredients: [{ name: 'x' }],
+          ingredients: [{ name: 'x', optional: false }],
           steps: ['a'],
           addOnGroups: [],
           source: 'manual',
@@ -79,14 +84,17 @@ describe('RandomizerService', () => {
           id: 'dish-2',
           name: 'B',
           dishType: 'vegan',
-          ingredients: [{ name: 'x' }],
+          ingredients: [{ name: 'x', optional: false }],
           steps: ['a'],
           addOnGroups: [],
           source: 'manual',
           status: 'approved',
         },
       ],
-      history: [{ dishId: 'dish-1', clickIndex: 2 }, { dishId: 'dish-2', clickIndex: 1 }],
+      history: [
+        { dishId: 'dish-1', clickIndex: 2 },
+        { dishId: 'dish-2', clickIndex: 1 },
+      ],
       cooldownClicks: 2,
     });
 
@@ -104,7 +112,9 @@ describe('RandomizerService', () => {
         source: 'manual',
         status: 'approved',
         dishType: 'vegan',
-        ingredients: [{ name: 'tofu', amount: null, unit: null, optional: false }],
+        ingredients: [
+          { name: 'tofu', amount: null, unit: null, optional: false },
+        ],
         steps: [{ text: 'cook', position: 1 }],
         addGroups: [{ groupKey: 'can_add', options: [{ value: 'sesame' }] }],
       },
@@ -121,8 +131,12 @@ describe('RandomizerService', () => {
     });
 
     expect(historyRepositoryMock.ensureUser).toHaveBeenCalledWith('user-1');
-    expect(dishesRepositoryMock.findApprovedWithRelations).toHaveBeenCalledWith('vegan');
-    expect(historyRepositoryMock.getNextClickIndex).toHaveBeenCalledWith('user-1');
+    expect(dishesRepositoryMock.findApprovedWithRelations).toHaveBeenCalledWith(
+      'vegan',
+    );
+    expect(historyRepositoryMock.getNextClickIndex).toHaveBeenCalledWith(
+      'user-1',
+    );
     expect(historyRepositoryMock.addSelection).toHaveBeenCalledWith({
       userId: 'user-1',
       dishId: 'dish-1',
@@ -140,7 +154,9 @@ describe('RandomizerService', () => {
         source: 'manual',
         status: 'approved',
         dishType: 'vegan',
-        ingredients: [{ name: 'tofu', amount: null, unit: null, optional: false }],
+        ingredients: [
+          { name: 'tofu', amount: null, unit: null, optional: false },
+        ],
         steps: [{ text: 'cook', position: 1 }],
         addGroups: [],
       },

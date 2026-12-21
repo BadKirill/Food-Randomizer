@@ -364,12 +364,13 @@
       "authority": "current-code-with-audit-constraints",
       "summary": "Legacy dish seed, ownership backfill, and data-quality risks that require quarantine, normalization, provenance, and review before product recommendations.",
       "tags": ["seed", "content", "legacy data", "backfill", "recipes", "контент", "рецепты"],
-      "sources": ["apps/api/prisma/seed.js", "apps/api/prisma/assign-legacy-owner.js", "docs/product/audit-and-migration.md"],
+      "sources": ["apps/api/prisma/seed.js", "apps/api/prisma/assign-legacy-owner.js", "docs/product/audit-and-migration.md", "apps/api/prisma/check-fixtures.cjs", "apps/api/prisma/fixture-safety.cjs", "scripts/fixture-safety.spec.mjs"],
       "rules": [
         "Do not treat seed content as verified or allergen-safe product inventory.",
         "Preserve provenance and quarantine status during migration.",
         "Normalize ingredients, units, dietary labels, steps, and duplicate content before recommendation eligibility.",
-        "Legacy ownership assignment must be explicit and auditable."
+        "Legacy ownership assignment must be explicit and auditable.",
+        "Seed and real E2E require explicit RANDOMEAL_DISPOSABLE_DB=1 in test or development with a loopback randomeal_test database. Never run these resets against the persistent Compose database."
       ],
       "dependsOn": ["current-data-model"],
       "related": ["target-data-model", "catalog-ownership-current"],
@@ -385,7 +386,7 @@
       "authority": "current-repository-snapshot-and-source-provenance",
       "summary": "Non-destructive seed export, quality audit, consolidated source-aware dictionaries, separate ordered recipe steps, per-recipe disposition, and source snapshots for legacy seed, Wikibooks, Adam Bouhmad, ForkRecipe, and the MyPlate index with source and license metadata.",
       "tags": ["content audit", "recipes", "ingredients", "allergens", "units", "licenses", "контент-аудит", "лицензии"],
-      "sources": ["docs/content-audit-stage-3.md", "scripts/content-audit.mjs", "scripts/collect-wikibooks-recipes.mjs", "scripts/collect-open-recipe-sources.mjs", "scripts/collect-usda-recipe-sources.mjs", "scripts/consolidate-content-audit.mjs", "data/content-audit/**"],
+      "sources": ["docs/content-audit-stage-3.md", "scripts/content-audit.mjs", "scripts/collect-wikibooks-recipes.mjs", "scripts/collect-open-recipe-sources.mjs", "scripts/collect-usda-recipe-sources.mjs", "scripts/consolidate-content-audit.mjs", "data/content-audit/**", "scripts/content-audit.spec.mjs", "scripts/content-integrity.spec.mjs", "scripts/content-export.real.spec.mjs"],
       "rules": [
         "The seed export is a repository snapshot unless a live DATABASE_URL export is explicitly run.",
         "Export and collection are non-destructive; no recipe is automatically published or deleted.",
@@ -396,7 +397,9 @@
         "Adam Bouhmad historical records require historical safety, jurisdiction, source, and unit review; ForkRecipe ratio measurements require conversion before serving-based import.",
         "Compressed candidate snapshots may be stored as JSON Lines gzip artifacts when the full corpus would be too large for a practical plain JSON file.",
         "The consolidated audit must keep a separate ordered steps artifact for every recipe record; records unavailable under source licensing are marked not_collected rather than inferred.",
-        "The un-suffixed dictionaries describe the legacy seed export; the -all dictionaries consolidate legacy and collected external recipe observations without publishing them."
+        "The un-suffixed dictionaries describe the legacy seed export; the -all dictionaries consolidate legacy and collected external recipe observations without publishing them.",
+        "Live inventory requires a new absolute private output directory outside the checkout. Use a repeatable read-only transaction, omit owner and history data, hash image URLs and verify byte checksums separately from the snapshot digest.",
+        "Compare normalized recipe content independently of row IDs. Blank steps do not count. The current consolidated audit has 57,831 full records, one missing instruction excluded and 1,072 uncollected index records. Unknown rights or safety prevent automatic migration."
       ],
       "dependsOn": ["seed-content", "current-data-model", "target-data-model"],
       "related": ["catalog-ownership-current"],
@@ -733,7 +736,7 @@
       "authority": "accepted-analytics-design",
       "summary": "Actor identity, event ownership, recommendation funnel, experiment dimensions, decision metrics, dashboards, privacy controls, outbox delivery, and observability boundaries.",
       "tags": ["analytics", "posthog", "events", "metrics", "funnel", "experiment", "аналитика", "метрики"],
-      "sources": ["docs/product/analytics.md", "docs/product/stage-0-research-prototype.md", "docs/product/stage-0-maze-study.md", "packages/contracts/src/product-v2.ts"],
+      "sources": ["docs/product/analytics.md", "docs/product/stage-0-research-prototype.md", "docs/product/stage-0-maze-study.md", "packages/contracts/src/product-v2.ts", "apps/mobile/src/analytics.ts", "apps/mobile/src/analytics.test.ts", "apps/mobile/App.tsx", "apps/mobile/App.test.tsx", "apps/mobile/src/components/DishModal.tsx", "apps/mobile/src/api/index.ts"],
       "rules": [
         "Measure decision success and time to start cooking rather than catalog engagement.",
         "For Hybrid, report primary acceptance and alternative rescue separately by typed tradeoff code, with time-to-decision and abandonment guardrails.",
@@ -742,7 +745,9 @@
         "Do not send allergy details, sensitive free text, credentials, prompts, or raw model responses to analytics.",
         "Stage 0 Figma analytics annotations describe intended production instrumentation and do not claim that event delivery is implemented.",
         "Maze Stage 0 evidence combines observed prototype goal success, direct and indirect paths, time, misclicks and abandonment with five-point confidence and stated cooking intent; stated format preference cannot decide the gate alone.",
-        "The adaptive v4 task can compare interaction paths across serving limit, priority, time, first ingredient anchor, additional ingredient selections, Back revisions, skip, primary and alternative behavior, but Figma variables are private simulation state and do not replace production typed analytics."
+        "The adaptive v4 task can compare interaction paths across serving limit, priority, time, first ingredient anchor, additional ingredient selections, Back revisions, skip, primary and alternative behavior, but Figma variables are private simulation state and do not replace production typed analytics.",
+        "Legacy MVP measurement is opt-in per session. One request ID correlates each accepted pick with actual modal display. Automatic recipe opening never establishes acceptance or cooking intent.",
+        "Use stable envelope IDs on in-memory retry. Separate client observations from server outcomes. Do not export dish data or diet selections. QA counts distinct requests by app version and environment. Vendor delivery and real cohorts remain pending."
       ],
       "dependsOn": ["product-strategy", "choice-cardinality-gate", "target-data-model"],
       "related": ["product-v2-contracts", "qa-strategy"],
@@ -846,13 +851,16 @@
       "authority": "current-code",
       "summary": "GitHub Actions API, mobile, and live contract jobs plus local headless, background, and mobile headful runners.",
       "tags": ["ci", "github actions", "test runner", "coverage", "pipeline", "пайплайн"],
-      "sources": [".github/workflows/ci.yml", "scripts/run-tests*.sh", "scripts/run-mobile-headful.sh", "scripts/test-mobile-api-contract.mjs"],
+      "sources": [".github/workflows/ci.yml", "scripts/run-tests*.sh", "scripts/run-mobile-headful.sh", "scripts/test-mobile-api-contract.mjs", ".github/CODEOWNERS", ".github/pull_request_template.md", ".github/dependabot.yml", "apps/api/prisma/fixture-safety.cjs", "scripts/fixture-safety.spec.mjs"],
       "rules": [
         "Knowledge validation must run before expensive build and test jobs.",
         "CI validates local knowledge freshness and contracts without contacting Notion or gating pull requests on external Wiki freshness.",
         "API CI uses PostgreSQL 16 and applies current Prisma migrations before real E2E tests.",
+        "CI runs npm audit on the entire installed workspace, including development tools. Critical advisories and audit failures block the API job.",
         "Mobile CI runs Jest and TypeScript no-emit checks.",
-        "The headless runner does not itself start the live API required by the contract smoke."
+        "The headless runner does not itself start the live API required by the contract smoke.",
+        "API CI runs lint, type checks, content integrity and disjoint mocked and disposable database suites. The contract job seeds its own local PostgreSQL service and requires a loopback API.",
+        "Dependency updates are proposed weekly for npm workspaces and GitHub Actions. Administrator branch settings require separate verification."
       ],
       "dependsOn": ["workspace-tooling", "knowledge-system"],
       "related": ["qa-strategy", "production-infrastructure"],
@@ -910,13 +918,15 @@
       "authority": "current-code-and-measured-snapshot",
       "summary": "Versioned before-state evidence for runtime policy, clean checkout, CI, build and test health, coverage, synthetic API latency, mobile state, deployment topology and database recovery gaps before product redesign.",
       "tags": ["stage 3", "engineering baseline", "runtime", "coverage", "latency", "recovery", "baseline", "инженерный baseline"],
-      "sources": ["docs/engineering-baseline-stage-3.md", "package.json", ".nvmrc", ".npmrc", "scripts/check-node-version.mjs", "scripts/check-node-version.spec.mjs", ".github/workflows/ci.yml", "apps/api/package.json", "apps/mobile/package.json", "apps/api/test/**", "apps/mobile/App.test.tsx"],
+      "sources": ["docs/engineering-baseline-stage-3.md", "package.json", ".nvmrc", ".npmrc", "scripts/check-node-version.mjs", "scripts/check-node-version.spec.mjs", ".github/workflows/ci.yml", "apps/api/package.json", "apps/mobile/package.json", "apps/api/test/**", "apps/mobile/App.test.tsx", "README.md", "scripts/fixture-safety.spec.mjs", "apps/api/src/common/request-logger.middleware.spec.ts"],
       "rules": [
         "Treat the dated measurements as a before-state snapshot and rerun them after toolchain or infrastructure changes.",
         "The repository policy is Node 20.19.4 or newer with npm 10.8.2; preflight must reject both Node and package-manager mismatches.",
         "A clean checkout must generate Prisma Client and build the shared contracts package before API build or tests.",
         "Skipped database, live contract, device, latency and recovery checks are not release evidence.",
-        "Baseline work is additive and must preserve current user flow, API behavior, schema and stored data."
+        "Baseline work is additive and must preserve current user flow, API behavior, schema and stored data.",
+        "Run npm run setup on a clean checkout. Local December evidence uses Node 20.19.4, npm 10.8.2 and disposable PostgreSQL 16 fixtures. Hosted CI and representative device evidence remain separate.",
+        "Use no-fix API lint with zero warnings. Check test types as well as production builds and omit query strings from request logs."
       ],
       "dependsOn": ["workspace-tooling", "ci-quality", "local-infrastructure", "production-infrastructure"],
       "related": ["current-vs-target", "api-legacy-surface", "mobile-shell-current", "qa-strategy"],

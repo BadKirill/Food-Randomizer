@@ -1,8 +1,4 @@
-import {
-  Injectable,
-  Logger,
-  NestMiddleware,
-} from '@nestjs/common';
+import { Injectable, Logger, NestMiddleware } from '@nestjs/common';
 import { NextFunction, Request, Response } from 'express';
 
 @Injectable()
@@ -15,7 +11,7 @@ export class RequestLoggerMiddleware implements NestMiddleware {
     res.on('finish', () => {
       const duration = Date.now() - start;
       this.logger.log(
-        `${req.method} ${req.originalUrl} ${res.statusCode} - ${duration}ms`,
+        `${req.method} ${req.path} ${res.statusCode} - ${duration}ms`,
       );
     });
 

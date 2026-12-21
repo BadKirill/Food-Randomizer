@@ -1,12 +1,19 @@
+import type { AuthService } from '../modules/auth/auth.service';
 import type { ExecutionContext } from '@nestjs/common';
 import { AuthGuard } from './auth.guard';
 
 describe('AuthGuard', () => {
   const getSessionFromBearerHeader = jest.fn();
-  const authServiceMock = { getSessionFromBearerHeader } as any;
+  const authServiceMock = {
+    getSessionFromBearerHeader,
+  } satisfies Partial<AuthService>;
 
   const buildContext = (authorization?: string) => {
-    const request: any = {
+    const request: {
+      headers: { authorization?: string };
+      authUser?: unknown;
+      authSessionId?: string;
+    } = {
       headers: { authorization },
     };
 
@@ -29,7 +36,7 @@ describe('AuthGuard', () => {
       user: { id: 'user-1', email: 'u@food.app' },
     });
 
-    const guard = new AuthGuard(authServiceMock);
+    const guard = new AuthGuard(authServiceMock as unknown as AuthService);
     const { context, request } = buildContext('Bearer token-1');
 
     await expect(guard.canActivate(context)).resolves.toBe(true);

@@ -8,11 +8,11 @@ Start with the catalog, select no more than 7 relevant nodes, then read only the
 
 ## Coverage
 
-- Repository files discovered: 245
-- Files indexed semantically or by metadata: 245
+- Repository files discovered: 256
+- Files indexed semantically or by metadata: 256
 - Binary assets indexed by metadata: 6
-- Files with extracted sections: 194
-- Content fingerprint: `4636d71e27889c0fb3aeed0a615ffde8857da3e54338bcb804098fb997aeee33`
+- Files with extracted sections: 205
+- Content fingerprint: `9b0f716b4f3fca4031898625e14897782dba6f2afde49783807748a13d3f3c1a`
 
 ## Knowledge tree
 

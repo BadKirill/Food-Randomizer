@@ -1,3 +1,4 @@
+import { pathToFileURL } from 'node:url';
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import { createReadStream, createWriteStream } from 'node:fs';
@@ -21,8 +22,12 @@ function humanLabel(value) {
   return value.replaceAll('_', ' ').replace(/\b\w/g, (letter) => letter.toUpperCase());
 }
 
-function sha256(value) {
-  return crypto.createHash('sha256').update(value).digest('hex');
+export function snapshotDigest() {
+  const hash = crypto.createHash('sha256');
+  return {
+    add: value => hash.update(JSON.stringify(value)).update('\n'),
+    finish: () => hash.digest('hex'),
+  };
 }
 
 async function readJson(fileName) {
@@ -30,10 +35,10 @@ async function readJson(fileName) {
 }
 
 async function* readGzipJsonLines(fileName) {
-  const input = createReadStream(path.join(outputDir, fileName)).pipe(createGunzip());
+  const input = createReadStream(path.join(outputDir, fileName)).pipe(createGunzip()).setEncoding('utf8');
   let remainder = '';
   for await (const chunk of input) {
-    remainder += chunk.toString('utf8');
+    remainder += chunk;
     let newlineIndex = remainder.indexOf('\n');
     while (newlineIndex >= 0) {
       const line = remainder.slice(0, newlineIndex).trim();
@@ -61,14 +66,15 @@ function createJsonlGzipWriter(fileName) {
   };
 }
 
-function stepStatus(steps) {
-  if (steps === null) return 'not_collected';
-  return steps.length ? 'full' : 'missing';
+export function inspectSteps(raw) {
+  if (raw === null) return { steps: null, status: 'not_collected' };
+  const steps = normalizeSteps(raw).filter(step => step.text);
+  return { steps, status: steps.length && steps.length === raw.length ? 'full' : 'missing' };
 }
 
 function normalizeSteps(steps) {
-  if (steps === null) return null;
   return (steps ?? []).map((step, index) => {
+    if (!step) return { position: index + 1, text: '' };
     if (typeof step === 'string') return { position: index + 1, text: normalizeText(step) };
     const normalized = {
       position: step.position ?? index + 1,
@@ -263,15 +269,18 @@ async function main() {
   let totalStepCount = 0;
   let duplicateRecipeIds = 0;
 
-  const processRecipe = async (recipe) => {
+  const digest = snapshotDigest();
+  digest.add([legacyAllergens, legacyUnits, legacyCategories, foodData.records]);
+  const processRecipe = async (recipe, source = recipe) => {
+    digest.add(source);
     if (recipeIds.has(recipe.id)) duplicateRecipeIds += 1;
     recipeIds.add(recipe.id);
     const ingredients = recipe.ingredients ?? [];
     const addOns = recipe.add_ons ?? [];
-    const steps = normalizeSteps(recipe.steps);
-    const status = stepStatus(steps);
-    const disposition = recipe.audit?.disposition ?? 'verify_human';
+    const { steps, status } = inspectSteps(recipe.steps);
     const flags = flagsFromAudit(recipe.audit);
+    if (status === 'missing' && !flags.includes('missing_steps')) flags.push('missing_steps');
+    const disposition = status === 'missing' ? 'exclude' : recipe.audit?.disposition ?? 'verify_human';
     sourceRecipeCounts[recipe.source_key] = (sourceRecipeCounts[recipe.source_key] ?? 0) + 1;
     sourceDispositionCounts[recipe.source_key] ??= {};
     sourceDispositionCounts[recipe.source_key][disposition] = (sourceDispositionCounts[recipe.source_key][disposition] ?? 0) + 1;
@@ -326,11 +335,11 @@ async function main() {
     });
   };
 
-  for (const dish of seed.dishes) await processRecipe(adaptSeedDish(dish));
-  for (const recipe of wikibooks.candidates) await processRecipe(adaptWikibooksRecipe(recipe));
+  for (const dish of seed.dishes) await processRecipe(adaptSeedDish(dish), dish);
+  for (const recipe of wikibooks.candidates) await processRecipe(adaptWikibooksRecipe(recipe), recipe);
   for (const recipe of forkRecipe.candidates) await processRecipe({ ...recipe, source_key: recipe.source_key ?? 'forkrecipe-recipes' });
   for await (const recipe of readGzipJsonLines('external-adam-recipe-candidates.jsonl.gz')) await processRecipe(recipe);
-  for (const recipe of myPlate.records) await processRecipe(adaptIndexedMyPlateRecipe(recipe));
+  for (const recipe of myPlate.records) await processRecipe(adaptIndexedMyPlateRecipe(recipe), recipe);
   await stepsWriter.close();
 
   const fdcByKey = new Map();
@@ -356,7 +365,7 @@ async function main() {
   const notCollectedRecipeCount = Object.values(sourceStepStatusCounts).reduce((sum, counts) => sum + (counts.not_collected ?? 0), 0);
   const summary = {
     generated_at: new Date().toISOString(),
-    source_snapshot_hash: sha256(JSON.stringify({ sourceRecipeCounts, sourceStepCounts, sourceStepStatusCounts })),
+    source_snapshot_hash: digest.finish(),
     recipe_count: auditRecords.length,
     full_recipe_count: fullRecipeCount,
     not_collected_recipe_count: notCollectedRecipeCount,
@@ -396,7 +405,7 @@ async function main() {
   console.log(JSON.stringify({ recipe_count: summary.recipe_count, full_recipe_count: summary.full_recipe_count, not_collected_recipe_count: summary.not_collected_recipe_count, ingredient_occurrence_count: summary.ingredient_occurrence_count, step_count: summary.step_count, dictionary_sizes: { ingredients: ingredients.length, allergens: allergens.length, units: units.length, categories: categories.length } }));
 }
 
-main().catch((error) => {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main().catch((error) => {
   console.error(error.message);
   process.exitCode = 1;
 });

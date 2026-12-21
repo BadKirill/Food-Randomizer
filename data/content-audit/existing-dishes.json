@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-27T17:37:13.815Z",
+  "generated_at": "2026-12-21T02:05:31.037Z",
   "export_mode": "seed",
   "destructive_operations": [],
   "dishes": [
@@ -146,7 +146,7 @@
           "issues": []
         }
       ],
-      "content_hash": "30ef1b4f5ab5f92e3738401ceb8826ccc0e3ef2040e1de61ff9d210fc613b902",
+      "content_hash": "0c0feff9b4cb6723c5c70eb6c7dbf5e1dbd1b05da6b6bc92c484e840ddbd7f50",
       "audit": {
         "flags": [
           {
@@ -317,7 +317,7 @@
           ]
         }
       ],
-      "content_hash": "2dc2414d96f8212648f26d383858bcc7d7be411d6ce588e84dd5fd2d434e4f32",
+      "content_hash": "413242e53f1cab44cdf32eceecc6d9dd2b5c50056367b6ac929347685163688e",
       "audit": {
         "flags": [
           {
@@ -479,7 +479,7 @@
           ]
         }
       ],
-      "content_hash": "a84d7e87b6baeddf13fbbb2c589aba66a8cc28ccbb856fd101d829a2f991d297",
+      "content_hash": "944e0936759223d745b3b65d7abf4078720fa12b20ae3d9d1565a63246475b04",
       "audit": {
         "flags": [
           {
@@ -642,7 +642,7 @@
           ]
         }
       ],
-      "content_hash": "eab0d22b2ea6008800fced6755efe79c70923fbdba34bbb13fe89f53a6ed530d",
+      "content_hash": "d90c782885eeea551c013ee666e6eacb4c69ebb514a36cb671cd611fa798568e",
       "audit": {
         "flags": [
           {
@@ -798,7 +798,7 @@
           "issues": []
         }
       ],
-      "content_hash": "6401c7c3f7447e965e9a3b518f18f9adf38479c39558718152e4f1f3ab1d8e6c",
+      "content_hash": "61dfd05ff0283e5a1f5295413daed62a658b078d661cfc5f086e49238938b8c6",
       "audit": {
         "flags": [
           {
@@ -945,7 +945,7 @@
           "issues": []
         }
       ],
-      "content_hash": "40a146def5a02203fd3915164e53cc8aa760ab0f3ef8e307e9de8677ad461f64",
+      "content_hash": "9b51d51808d188ed3d1aafc3c9ad35d5168c4cb88ab4192f9782974bb5ab7a77",
       "audit": {
         "flags": [
           {
@@ -1096,7 +1096,7 @@
           "issues": []
         }
       ],
-      "content_hash": "2c59a5f9a94e1e6a1c719a6ed44e50531d4447b44cac6d5534ae0c5ad67022ca",
+      "content_hash": "91870930c8b017e6c7897582906b35c3a3a6cec147d09fc20952b6ebb810d4f3",
       "audit": {
         "flags": [
           {
@@ -1262,7 +1262,7 @@
           ]
         }
       ],
-      "content_hash": "a8dad99abd15e239ed6392405e81e9ea62c6bf55d4a1b1efc86ac7f6be26e8eb",
+      "content_hash": "eea5216bb5fd4462c6d4e2fcca7b8159c13a967f002dc7db6a1fc8485a68c8fe",
       "audit": {
         "flags": [
           {
@@ -1428,7 +1428,7 @@
           "issues": []
         }
       ],
-      "content_hash": "eb0e5c7cc3dee6ac80ed924b902db4a329788c8dbaaf0e15f228f9b0231bf6f3",
+      "content_hash": "c01a47ae26e0db4296afa14b722eebe8e32ec1e9dc717a0d343af25213041504",
       "audit": {
         "flags": [
           {
@@ -1572,7 +1572,7 @@
           "issues": []
         }
       ],
-      "content_hash": "70c834a2b000fa385417880327072776e73149c0af6dbce1d87dde78be4f7c36",
+      "content_hash": "3576973fea666e037c7a8890ca0e7a830dacbf831de83c0c03986590e90c1c4c",
       "audit": {
         "flags": [
           {
@@ -1722,7 +1722,7 @@
           ]
         }
       ],
-      "content_hash": "38aae672379c7ceb7780a51e63740f69d62c25ef6b638954819207fa6a847bb5",
+      "content_hash": "d49744f8b4ecb8411fd286a1425282eabee5e09151a45901a872d78e0930b3f7",
       "audit": {
         "flags": [
           {
@@ -1876,7 +1876,7 @@
           ]
         }
       ],
-      "content_hash": "b670ba4a96bb08fc1243ab476269c2679fa327ae273757843c0979163e9af847",
+      "content_hash": "a8a28eaa702fff6e7d619643381cb029159d05bf5ed66b71cbeb42932a35ea25",
       "audit": {
         "flags": [
           {
@@ -2022,7 +2022,7 @@
           ]
         }
       ],
-      "content_hash": "d850b09163305b5867164bdd96a8804ecdb37d666ff406cc647782f4b773fe58",
+      "content_hash": "49eaa377648f7d73687d952c5bf63f0b467b99ece59267c4244f44d9c126409e",
       "audit": {
         "flags": [
           {
@@ -2169,7 +2169,7 @@
           ]
         }
       ],
-      "content_hash": "0fe85cea03f28d9f7d737583c8adbdc561028e569eea3e72e1ad2df0de91af76",
+      "content_hash": "01cca8c5c8cd3bcc0867e90201ee25f58387a434b66b4490c7895d43a4579847",
       "audit": {
         "flags": [
           {
@@ -2312,7 +2312,7 @@
           "issues": []
         }
       ],
-      "content_hash": "b0f1acf4bf9bca2c4228c265ac98b08ed5f1e9627aa66f0bf82246c1f6bf1b68",
+      "content_hash": "67fa09d120a106c0127512c837d837193527dc49dfd8062eb2a1098696a8c60d",
       "audit": {
         "flags": [
           {
@@ -2470,7 +2470,7 @@
           ]
         }
       ],
-      "content_hash": "54b5f89b2cdb1496748cf35f7e9017e257bcabf6ecaceca5c2b4da411933477c",
+      "content_hash": "d98aafbdc7de98dafdea6f32809ba9727460d7a7b8d4d0db949b9abb0c8fcb3f",
       "audit": {
         "flags": [
           {
@@ -2618,7 +2618,7 @@
           ]
         }
       ],
-      "content_hash": "2c70a3e2b54dbd92292ba32c1fd8e416baa6506a3ee506a2acd18085896ed98d",
+      "content_hash": "0cc8a70758351927b32bed2beb7f45de108e3919374093b93177fa46ab074767",
       "audit": {
         "flags": [
           {
@@ -2760,7 +2760,7 @@
           "issues": []
         }
       ],
-      "content_hash": "090949182553ec8a3224ede96ab6189ad9b3211abcd069317ba40d69a058b1c0",
+      "content_hash": "69f24eafecf6861c83ffd5f6eef5d86ef198b0f76858e20e1933e326c6c9d163",
       "audit": {
         "flags": [
           {
@@ -2906,7 +2906,7 @@
           ]
         }
       ],
-      "content_hash": "93e73c940ff48cbac1e7dcebfc615a1f10c7659c694f08f23288ba765072e7ae",
+      "content_hash": "156f5e6c46517b4a2e2462377ea684b326314e17c0467507bf3cb013929a6b6a",
       "audit": {
         "flags": [
           {
@@ -3055,7 +3055,7 @@
           "issues": []
         }
       ],
-      "content_hash": "424dd2fa6821c563f1f3b149a7f4167f4c79020bc34f4902e4629c2d457ed4a3",
+      "content_hash": "3b0b20703e6713fcf4af90076c2f839e8ab0f7bac0c8d5461800d5f054ff85a6",
       "audit": {
         "flags": [
           {
@@ -3199,7 +3199,7 @@
           "issues": []
         }
       ],
-      "content_hash": "411b2cda298e2cb466c2b06245957f210c3a5aa7dad8f05f7749f0cb1201db9a",
+      "content_hash": "2f3b35eb4b72a5fb31f5d503335fcee7785c35d3affb16431736613ab77ab553",
       "audit": {
         "flags": [
           {
@@ -3339,7 +3339,7 @@
           "issues": []
         }
       ],
-      "content_hash": "dd2311fd976d0200d4225ad66bb1a8bbde9b3d221ee9900658c4769b3d5807be",
+      "content_hash": "cd3bf75180b3139c03eef165019287b6f741f2d657bc06783a019c7472ea96cf",
       "audit": {
         "flags": [
           {
@@ -3484,7 +3484,7 @@
           ]
         }
       ],
-      "content_hash": "555576809878589086a04d8421d8f75d6d0f2ea0084e0ec4d97bcae54b64c6b1",
+      "content_hash": "80d2354724d4675f8991a61d06559ac7392c5a7ddd1674b43123010b25993499",
       "audit": {
         "flags": [
           {
@@ -3636,7 +3636,7 @@
           "issues": []
         }
       ],
-      "content_hash": "4e7a1b9de83df117cbbb891e0ad3adb2e7ad5244bcd62759efddb8135e5a32b2",
+      "content_hash": "98b004d63e58c34fe7adb54c10655077cfdf7c2140642fb8c13173c908e99639",
       "audit": {
         "flags": [
           {
@@ -3789,7 +3789,7 @@
           "issues": []
         }
       ],
-      "content_hash": "6ca6a1c53ecbc5b39daba8d46427ae6c291aeb8f184518ce955461ce29512299",
+      "content_hash": "312546c8ddb67a5ed0c4680ca0ad86a5caae98241a93489bef8dac44c1b1ff50",
       "audit": {
         "flags": [
           {
@@ -3938,7 +3938,7 @@
           ]
         }
       ],
-      "content_hash": "2c24726e1d43cd72e72bf14d97eec1549354842958e35c32253f6a33d3502b65",
+      "content_hash": "b5da01fde1744d9e47df6819694c93aaa88cd12be4feedec975046541732dc63",
       "audit": {
         "flags": [
           {
@@ -4082,7 +4082,7 @@
           ]
         }
       ],
-      "content_hash": "16e399f1242238bf778863863150ec3077315321231f0bc1c8ac19108a13152c",
+      "content_hash": "115fccc84cd3142649a8c4985fb893279d2d82146ae358a817b960ca584c9338",
       "audit": {
         "flags": [
           {
@@ -4236,7 +4236,7 @@
           "issues": []
         }
       ],
-      "content_hash": "9d45fecebc6b6e0da9c54e1b1ba34c703b1ad1444e2f59708f02aa8aa80635a3",
+      "content_hash": "17b7c42e479b44a49cc68b51b32f12ad5cfccb63a30fa4f3105d1d50c1042f6a",
       "audit": {
         "flags": [
           {
@@ -4389,7 +4389,7 @@
           "issues": []
         }
       ],
-      "content_hash": "5d85039d28d6721cd5adbf7aff69b796331bbcd93aeb5bfad9cde26096ec3d93",
+      "content_hash": "3bc89dd464b7e7226aba8cbbdafd03ae1529188852fe7071925b8de7592553af",
       "audit": {
         "flags": [
           {
@@ -4532,7 +4532,7 @@
           "issues": []
         }
       ],
-      "content_hash": "f5c9b5470b399c000069dcc51d20c7fe0a7c1cccd45fd2e094d23850a2e4d3bc",
+      "content_hash": "8e212f4e842eee06d4f764051b5f94152a6c5226c692a20076f120e2f959911a",
       "audit": {
         "flags": [
           {
@@ -4674,7 +4674,7 @@
           ]
         }
       ],
-      "content_hash": "fc9cfa3249d80d14d12ee3cd7224c3bd9c740d86a0d8669f1246a039738f1bea",
+      "content_hash": "a48f75fe52766009958ae64c652ffdca308d612ec9c55bc8a9a277ba758ce270",
       "audit": {
         "flags": [
           {
@@ -4823,7 +4823,7 @@
           "issues": []
         }
       ],
-      "content_hash": "cfcc1c8b0317e046b9b94e725f813ef8b00d1b9c6d3f73c37aa50a6870d10e5b",
+      "content_hash": "087480abf8065950e521a4db1a5cb51b559b36d180c108944bcfe7373f193c6b",
       "audit": {
         "flags": [
           {
@@ -4968,7 +4968,7 @@
           "issues": []
         }
       ],
-      "content_hash": "7a6ed0ea12879a4ef8be30406a6edcee7be02b127633eb016086a52657e5c28e",
+      "content_hash": "5b970091f09d3971a282b3113b6bb6f40d91d2f64ad703dbe3fb987c73b64d72",
       "audit": {
         "flags": [
           {
@@ -5128,7 +5128,7 @@
           ]
         }
       ],
-      "content_hash": "7b020ad876b92e2e1ee724478b43490d50f45a0ffa8935bb4a71eb65c744d646",
+      "content_hash": "7091b719538eacb3433d6b76eb52ee71866833605db4696c7fcf2db636a1ecab",
       "audit": {
         "flags": [
           {

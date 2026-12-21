@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-08-28T01:36:22.265Z",
-  "source_snapshot_hash": "69e22d1517d35e62f4e423484f93f4f9c9fae1ee54001310601f819d51ecaea0",
+  "generated_at": "2026-12-21T02:06:26.657Z",
+  "source_snapshot_hash": "a72c86a596e2b762cdce94c9459a6bb6c00b9b647544daa99d14a253b8d13692",
   "recipe_count": 58904,
-  "full_recipe_count": 57832,
+  "full_recipe_count": 57831,
   "not_collected_recipe_count": 1072,
-  "missing_step_recipe_count": 0,
+  "missing_step_recipe_count": 1,
   "ingredient_occurrence_count": 412518,
-  "step_count": 325752,
+  "step_count": 325751,
   "duplicate_recipe_id_count": 0,
   "source_recipe_counts": {
     "legacy-seed": 34,
@@ -20,7 +20,8 @@
       "verify_human": 34
     },
     "wikibooks-cookbook": {
-      "verify_human": 2040
+      "verify_human": 2039,
+      "exclude": 1
     },
     "forkrecipe-recipes": {
       "verify_human": 915
@@ -34,7 +35,7 @@
   },
   "source_step_counts": {
     "legacy-seed": 404,
-    "wikibooks-cookbook": 12884,
+    "wikibooks-cookbook": 12883,
     "forkrecipe-recipes": 3605,
     "open-recipe-archive-adambouhmad": 308859,
     "myplate-food-archive": 0
@@ -44,7 +45,8 @@
       "full": 34
     },
     "wikibooks-cookbook": {
-      "full": 2040
+      "full": 2039,
+      "missing": 1
     },
     "forkrecipe-recipes": {
       "full": 915
@@ -119,7 +121,8 @@
     }
   },
   "disposition_counts": {
-    "verify_human": 58904
+    "verify_human": 58903,
+    "exclude": 1
   },
   "step_artifact": "all-recipe-steps.jsonl.gz",
   "dictionary_artifacts": {
@@ -134,7 +137,8 @@
     "Categories are normalized product facets; source category labels remain attached to audit records."
   ],
   "step_status_counts": {
-    "full": 57832,
+    "full": 57831,
+    "missing": 1,
     "not_collected": 1072
   }
 }

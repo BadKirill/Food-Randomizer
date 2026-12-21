@@ -1,4 +1,5 @@
-import { ForbiddenException, NotFoundException } from '@nestjs/common';
+import type { DishesRepository } from './dishes.repository';
+import { ForbiddenException } from '@nestjs/common';
 import { DishesController } from './dishes.controller';
 
 describe('DishesController ownership enforcement', () => {
@@ -11,14 +12,16 @@ describe('DishesController ownership enforcement', () => {
     listApprovedPaginated: jest.fn(),
     findApprovedById: jest.fn(),
     findApprovedByIdAnyArchive: jest.fn(),
-  } as any;
+  } satisfies Partial<DishesRepository>;
 
   const user = { id: 'user-1', email: 'user-1@food.app' };
   let controller: DishesController;
 
   beforeEach(() => {
     jest.clearAllMocks();
-    controller = new DishesController(dishesRepositoryMock);
+    controller = new DishesController(
+      dishesRepositoryMock as unknown as DishesRepository,
+    );
   });
 
   it('passes authenticated user id when creating a dish', async () => {

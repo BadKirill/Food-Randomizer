@@ -35,7 +35,11 @@ export class HistoryRepository {
     return (latest?.clickIdx ?? 0) + 1;
   }
 
-  async addSelection(params: { userId: string; dishId: string; clickIdx: number }) {
+  async addSelection(params: {
+    userId: string;
+    dishId: string;
+    clickIdx: number;
+  }) {
     return this.prisma.dishHistory.create({
       data: {
         userId: params.userId,

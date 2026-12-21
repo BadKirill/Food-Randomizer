@@ -1,6 +1,6 @@
 # Content audit and licensed recipe intake
 
-Audit date: 2026-08-27
+Original audit 2026-08-27. Integrity and disposition update 2026-12-21.
 
 Status: **repository snapshot and import candidates prepared; publication is not approved**
 
@@ -26,12 +26,20 @@ verified content facts.
 `destructive_operations` list is empty. A live export is intentionally separate:
 
 ```text
-DATABASE_URL=... npm run content:export
+npm run content:export -- --out=/absolute/private-parent/new-inventory
 ```
 
-The live command performs a read-only Prisma `findMany` with ingredient, step, and add-on
-relations. It was not run in this workspace because `DATABASE_URL` is not configured, so this
-package does not claim a live database row count.
+Inject `DATABASE_URL` for an approved read-only account through the environment. Use an
+existing private parent outside the checkout and supply a new absolute child directory.
+A successful run writes `checksums.sha256.json` last. Discard incomplete output if the
+command fails. Compare `audit-summary.json` field `source_sha256` between runs for changes
+to the ordered review projection. The byte checksums include timestamps and can differ
+between unchanged reads. Protect the entire directory as private recipe data.
+
+Two exports of the disposable PostgreSQL 16 fixture agreed on all 34 content matches and
+dispositions. An independent database test includes an archived duplicate, edits one step
+while retaining its ID, verifies the changed snapshot and recomputes all ten file digests.
+The production inventory and recovery backup remain outstanding.
 
 ## Existing seed findings
 
@@ -79,8 +87,8 @@ The consolidated pass covers the legacy seed and every collected external record
   ingredient counts, step status, flags, and disposition;
 - `all-recipe-steps.jsonl.gz`: one separate step record per recipe, with ordered step positions,
   text, and structured process fields where the source provides them;
-- `all-recipe-steps-summary.json`: 57,832 full step lists and 1,072 explicit `not_collected`
-  MyPlate index records;
+- `all-recipe-steps-summary.json`: 57,831 complete lists, one missing instruction and 1,072
+  explicit `not_collected` MyPlate index records. The file contains 325,751 non-blank steps.
 - `ingredient-dictionary-all.json`, `allergen-dictionary-all.json`, `unit-dictionary-all.json`,
   and `category-dictionary-all.json`: consolidated source-aware dictionaries. The original
   un-suffixed dictionaries remain the legacy seed export for reproducibility.
@@ -146,9 +154,14 @@ remains a curated partner intake because the portal was not available for a righ
 FoodData Central Foundation Foods was collected separately as 363 usable CC0 ingredient/nutrition records,
 not as recipe text.
 
-The consolidated audit currently assigns `verify_human` to all 58,904 records. No record is
-automatically migrated, repaired, or excluded; human review is required for rights, safety,
-labels, units, and incomplete MyPlate records.
+Of 58,904 records, 58,903 require human review. Bicol Express (`wikibooks-464385`) has a
+blank instruction after markup removal. Its audit row remains present as `exclude` with
+`missing_steps` and an empty step list. No raw source was changed. A reviewer must verify
+a usable instruction, rights, safety and units before reconsideration. The consolidated
+digest covers ordered source records and dictionary inputs, excluding run timestamps.
+The gzip reader decodes UTF-8 across chunk boundaries. Three damaged titles from the
+Adam archive now match the raw input. No other audit rows changed beyond those titles
+and the Bicol Express disposition.
 
 The collector can be rerun with:
 
@@ -183,3 +196,22 @@ npm run content:consolidate
 The generator is `scripts/content-audit.mjs`; the read-only external collectors are
 `scripts/collect-wikibooks-recipes.mjs` and `scripts/collect-open-recipe-sources.mjs`. Both preserve
 source hashes and are safe to rerun over the audit directory.
+
+## Stage 3.2 acceptance contract (2026-12-21)
+
+Run live inventory in one read-only, consistent PostgreSQL transaction. Require an explicit
+new private output directory outside the repository. Refuse existing destinations and
+repository paths, including symlink aliases. Never overwrite seed artifacts or log a DB URL.
+The inventory includes archived dishes, their ingredients, ordered steps, add-on groups and
+options, and image identities with a source fingerprint. Exclude owner identity, history,
+session data, raw image URLs and recognition payloads. This projection is for review. A
+separate database backup remains necessary for recovery.
+
+For both seed and live rows, exclude structurally missing content and require manual review
+of unknown provenance, licensing or safety. Blank step text cannot pass as a full instruction.
+Keep raw source snapshots intact. Flag incomplete harvested candidates, preserve their IDs for
+review and keep intentionally uncollected index entries distinct. Keep valid procedural order.
+Compare normalized recipe content independently of IDs, including quantities, optionality,
+ordered instructions and add-ons. Do not merge duplicates. A snapshot digest must be stable
+across repeated reads and sensitive to content changes with identical IDs and counts. Produce
+a separate byte checksum manifest for the live output. Audit findings never publish data.

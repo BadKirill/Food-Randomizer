@@ -1,3 +1,4 @@
+import { pathToFileURL } from 'node:url';
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -129,7 +130,7 @@ function parseIngredient(value, position) {
   };
 }
 
-function parsePage(page) {
+export function parsePage(page) {
   const categories = (page.categories ?? []).map((item) => item.title.replace(/^Category:/, ''));
   const content = page.revisions?.[0]?.slots?.main?.content ?? '';
   const sections = getSections(content);
@@ -138,7 +139,7 @@ function parsePage(page) {
   const ingredientValues = ingredientLines.filter((line) => /^\s*[*;#]/.test(line) && !/^\s*#/.test(line));
   const stepValues = procedureLines.filter((line) => /^\s*#+\s+/.test(line));
   const ingredients = ingredientValues.map((line, index) => parseIngredient(line, index + 1));
-  const steps = stepValues.map((line, index) => ({ position: index + 1, text: cleanWikiText(line.replace(/^\s*#+\s*/, '')) }));
+  const steps = stepValues.map((line, index) => ({ position: index + 1, text: cleanWikiText(line.replace(/^\s*#+\s*/, '')) })).filter(step => step.text);
   const sourceLabels = categories.filter((category) => /recipe|vegan|vegetarian|breakfast|dessert|soup|salad|beverage|bread|sauce|pasta|dumpling|main course/i.test(category));
   const dietLabels = categories.filter((category) => /vegan|vegetarian/i.test(category)).map((category) => (/vegan/i.test(category) ? 'vegan' : 'vegetarian'));
   const existingLabels = [...new Set(dietLabels)];
@@ -148,7 +149,8 @@ function parsePage(page) {
   const allText = ingredients.map((item) => item.name).join(' | ');
   const flags = [];
   if (!ingredients.length) flags.push({ code: 'missing_ingredients', severity: 'high' });
-  if (!steps.length) flags.push({ code: 'missing_steps', severity: 'high' });
+  const complete = steps.length > 0 && steps.length === stepValues.length;
+  if (!complete) flags.push({ code: 'missing_steps', severity: 'high' });
   if (ingredients.some((item) => item.issues.length)) flags.push({ code: 'ingredient_parse_needs_review', severity: 'high' });
   const allergenKeys = [...new Set(ingredients.flatMap((item) => item.allergen_keys))];
   if (allergenKeys.length) flags.push({ code: 'potential_allergens_unverified', severity: 'high', details: allergenKeys });
@@ -181,7 +183,7 @@ function parsePage(page) {
       confidence: 'high_for_parser_findings_low_for_safety_and_license',
     },
   };
-  const parseStatus = ingredients.length && steps.length ? 'structured_candidate' : ingredients.length ? 'missing_steps' : steps.length ? 'missing_ingredients' : 'unstructured';
+  const parseStatus = ingredients.length && complete ? 'structured_candidate' : ingredients.length ? 'missing_steps' : steps.length ? 'missing_ingredients' : 'unstructured';
   return { parsed, parseStatus, categoryCount: categories.length, wikitextLength: content.length, allText };
 }
 
@@ -308,7 +310,7 @@ async function main() {
   console.log(JSON.stringify({ output_dir: outputDir, recipe_count: index.length, structured_candidate_count: candidates.length, parse_status_counts: parseCounts }));
 }
 
-main().catch((error) => {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main().catch((error) => {
   console.error(error.message);
   process.exitCode = 1;
 });

@@ -1,6 +1,9 @@
 import type { RandomNextResponse } from '@food/contracts';
 import { Injectable, NotFoundException } from '@nestjs/common';
-import { DishesRepository, type DishWithRelations } from '../dishes/dishes.repository';
+import {
+  DishesRepository,
+  type DishWithRelations,
+} from '../dishes/dishes.repository';
 import { HistoryRepository } from '../history/history.repository';
 
 export type SelectionHistoryItem = {
@@ -70,7 +73,9 @@ export class RandomizerService {
       cooldownClicks: params.cooldownClicks,
     });
 
-    const clickIdx = await this.historyRepository.getNextClickIndex(params.userId);
+    const clickIdx = await this.historyRepository.getNextClickIndex(
+      params.userId,
+    );
     await this.historyRepository.addSelection({
       userId: params.userId,
       dishId: picked.selectedDish.id,

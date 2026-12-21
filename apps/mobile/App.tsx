@@ -2,6 +2,7 @@ import { StatusBar } from 'expo-status-bar';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Animated, KeyboardAvoidingView, PanResponder, Platform, Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import type { MvpAnalytics, PickAttempt } from './src/analytics';
 import * as api from './src/api';
 import { ConfirmDishActionModal, DishModal, SelectedDishModal } from './src/components/DishModal';
 import { useAuthSession } from './src/hooks/useAuthSession';
@@ -14,8 +15,12 @@ import { parseLines } from './src/utils/forms';
 const OWNER_ONLY_MESSAGE = 'Only the creator can edit or archive this dish';
 type PendingDishAction = { action: 'archive' | 'unarchive'; dishId: string; dishName: string } | null;
 
-export default function App() {
+export default function App({ analytics }: { analytics?: MvpAnalytics } = {}) {
+  const [attempt, setAttempt] = useState<PickAttempt>();
   const [mode, setMode] = useState<ScreenMode>('random');
+  useEffect(() => {
+    analytics?.view(mode);
+  }, [analytics, mode]);
   const [manageTab, setManageTab] = useState<ManageTab>('form');
   const auth = useAuthSession();
 
@@ -99,14 +104,21 @@ export default function App() {
   }
 
   async function fetchRandomDish() {
+    const pick = analytics?.pick();
     setRandomLoading(true);
     setRandomError(null);
 
     try {
       const payload = await api.fetchRandomDish(randomDishTypeFilter);
+      setAttempt(pick);
       setRandomData(payload);
       setDishModalOpen(true);
     } catch (e) {
+      if (e instanceof api.ApiError) {
+        pick?.failed(e.status === 404 && e.message === 'No dishes available' ? 'empty' : 'http');
+      } else {
+        pick?.failed('network');
+      }
       setRandomError(api.formatClientError(e, 'Failed to fetch dish from backend'));
     } finally {
       setRandomLoading(false);
@@ -211,6 +223,7 @@ export default function App() {
 
     try {
       await api.createDish(auth.sessionToken, buildDishPayload());
+      analytics?.dishCreated();
       showManageToast('Dish saved and ready for future picks.');
       clearDishForm();
       setEditingDishId(null);
@@ -323,6 +336,7 @@ export default function App() {
 
     try {
       await api.archiveDish(auth.sessionToken, selectedDish.id);
+      analytics?.dishArchived();
       showManageToast('Dish moved to Archived. You can restore it anytime.');
       setSelectedDish(null);
       if (editingDishId === selectedDish.id) {
@@ -412,11 +426,13 @@ export default function App() {
   }
 
   async function register() {
+    analytics?.signupStarted();
     setSaveLoading(true);
     setManageError(null);
     setManageMessage(null);
     try {
       const payload = await api.register(auth.loginEmail, auth.loginPassword);
+      analytics?.signupSucceeded();
       try {
         await auth.storeSession(payload);
         setManageMessage('Registration successful');
@@ -512,8 +528,14 @@ export default function App() {
               randomLoaderFrame={randomLoaderFrame}
               randomButtonOpacity={randomButtonOpacity}
               randomButtonScale={randomButtonScale}
-              setFilterSheetOpen={setFilterSheetOpen}
-              setRandomDishTypeFilter={setRandomDishTypeFilter}
+              setFilterSheetOpen={(open) => {
+                if (open && !filterSheetOpen) analytics?.filterOpened();
+                setFilterSheetOpen(open);
+              }}
+              setRandomDishTypeFilter={(filter) => {
+                analytics?.filterSelected();
+                setRandomDishTypeFilter(filter);
+              }}
               onRandomPressIn={handleRandomPressIn}
               onRandomPressOut={handleRandomPressOut}
             />
@@ -577,7 +599,17 @@ export default function App() {
         </ScrollView>
       </KeyboardAvoidingView>
 
-      <DishModal visible={dishModalOpen} dish={randomData?.dish ?? null} onClose={() => setDishModalOpen(false)} />
+      <DishModal
+        visible={dishModalOpen}
+        dish={randomData?.dish ?? null}
+        onShow={() => {
+          if (dishModalOpen && randomData?.dish) attempt?.shown();
+        }}
+        onClose={() => {
+          attempt?.closed();
+          setDishModalOpen(false);
+        }}
+      />
       <SelectedDishModal
         visible={selectedDishModalOpen}
         selectedDish={selectedDish}

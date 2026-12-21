@@ -1,9 +1,10 @@
+import { pathToFileURL } from 'node:url';
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
 
-const root = process.cwd();
+const root = path.resolve(import.meta.dirname, '..');
 const seedPath = path.join(root, 'apps/api/prisma/seed.js');
 const defaultOutputDir = path.join(root, 'data/content-audit');
 
@@ -185,7 +186,48 @@ function auditIngredient(rawName) {
   };
 }
 
-function normalizeDish(raw, index, stepsByDish) {
+function inspectDish(name, ingredients, steps, addOns) {
+  const instructions = steps.map(step => normalizeText(typeof step === 'string' ? step : step.text));
+  const flags = [];
+  const ingredientNames = [...ingredients.map((item) => item.name), ...addOns.map((item) => item.value)].join(' | ');
+  if (!name?.trim()) flags.push({ code: 'missing_name', severity: 'critical' });
+  if (!ingredients.length || ingredients.some(item => !item.name?.trim())) flags.push({ code: 'missing_ingredients', severity: 'critical' });
+  if (!instructions.length || instructions.some(text => !text)) flags.push({ code: 'missing_steps', severity: 'critical' });
+  if (ingredients.some((item) => !item.amount?.trim() || !item.unit?.trim())) {
+    flags.push({ code: 'ingredient_amount_or_unit_missing', severity: 'high' });
+  }
+  if (ingredients.some((item) => item.issues.includes('ambiguous_ingredient_expression'))) {
+    flags.push({ code: 'ambiguous_ingredient_expression', severity: 'high' });
+  }
+  const allergenKeys = [...new Set([...ingredients.flatMap((item) => item.allergen_keys), ...addOns.flatMap((item) => item.allergen_keys)])];
+  if (allergenKeys.length) flags.push({ code: 'potential_allergens_unverified', severity: 'high', details: allergenKeys });
+  if (/(mayo|mayonnaise|bechamel|cheese sauce|yogurt\/mayo|vegan sour cream)/i.test(ingredientNames)) {
+    flags.push({ code: 'dietary_claim_needs_ingredient_verification', severity: 'high' });
+  }
+  flags.push({ code: 'source_or_license_not_recorded', severity: 'high' });
+  flags.push({ code: 'servings_time_nutrition_not_recorded', severity: 'medium' });
+  const content = {
+    name: normalizeText(name),
+    ingredients: ingredients.map(item => JSON.stringify([
+      normalizeText(item.name), normalizeText(item.amount), normalizeText(item.unit), item.optional,
+    ])).sort(),
+    steps: instructions,
+    options: addOns.map(item => JSON.stringify([
+      normalizeText(item.group_key ?? 'can_add'), normalizeText(item.value),
+    ])).sort(),
+  };
+  return {
+    content_hash: sha256(JSON.stringify(content)),
+    audit: {
+      flags,
+      potential_allergen_keys: allergenKeys,
+      disposition: flags.some(item => item.severity === 'critical') ? 'exclude' : 'verify_human',
+      confidence: 'high_for_structural_findings_low_for_safety',
+    },
+  };
+}
+
+export function normalizeDish(raw, index, stepsByDish) {
   const name = String(raw.name ?? '').trim();
   const ingredients = (raw.ingredients ?? []).map((nameValue, ingredientIndex) => {
     const audit = auditIngredient(nameValue);
@@ -215,32 +257,6 @@ function normalizeDish(raw, index, stepsByDish) {
     .map((value) => value.trim())
     .filter(Boolean)
     .map((text, stepIndex) => ({ position: stepIndex + 1, text }));
-  const rawText = `${name}|${ingredients.map((item) => item.name).join('|')}|${steps.map((item) => item.text).join('|')}`;
-  const flags = [];
-  const ingredientNames = [...ingredients.map((item) => item.name), ...addOns.map((item) => item.value)].join(' | ');
-  if (!name) flags.push({ code: 'missing_name', severity: 'critical' });
-  if (!ingredients.length) flags.push({ code: 'missing_ingredients', severity: 'critical' });
-  if (!steps.length) flags.push({ code: 'missing_steps', severity: 'critical' });
-  if (ingredients.some((item) => item.amount === null || item.unit === null)) {
-    flags.push({ code: 'ingredient_amount_or_unit_missing', severity: 'high' });
-  }
-  if (ingredients.some((item) => item.issues.includes('ambiguous_ingredient_expression'))) {
-    flags.push({ code: 'ambiguous_ingredient_expression', severity: 'high' });
-  }
-  const allergenKeys = [...new Set([...ingredients.flatMap((item) => item.allergen_keys), ...addOns.flatMap((item) => item.allergen_keys)])];
-  if (allergenKeys.length) flags.push({ code: 'potential_allergens_unverified', severity: 'high', details: allergenKeys });
-  if (/(mayo|mayonnaise|bechamel|cheese sauce|yogurt\/mayo|vegan sour cream)/i.test(ingredientNames)) {
-    flags.push({ code: 'dietary_claim_needs_ingredient_verification', severity: 'high' });
-  }
-  flags.push({ code: 'source_or_license_not_recorded', severity: 'high' });
-  flags.push({ code: 'servings_time_nutrition_not_recorded', severity: 'medium' });
-  const disposition = flags.some((item) => item.severity === 'critical')
-    ? 'exclude'
-    : flags.some((item) => item.code === 'source_or_license_not_recorded' || item.code === 'potential_allergens_unverified')
-      ? 'verify_human'
-      : flags.length
-        ? 'fix'
-        : 'migrate';
   return {
     id: `seed-${String(index + 1).padStart(4, '0')}`,
     name,
@@ -256,21 +272,21 @@ function normalizeDish(raw, index, stepsByDish) {
     ingredients,
     steps,
     add_ons: addOns,
-    content_hash: sha256(rawText),
-    audit: {
-      flags,
-      potential_allergen_keys: allergenKeys,
-      disposition,
-      confidence: 'high_for_structural_findings_low_for_safety',
-    },
+    ...inspectDish(name, ingredients, steps, addOns),
   };
 }
 
-function normalizeLiveDish(raw, index) {
+function orderedById(rows = []) {
+  return [...rows].sort((a, b) => a.id === b.id ? 0 : a.id < b.id ? -1 : 1);
+}
+
+export function normalizeLiveDish(raw, index) {
+  const groups = orderedById(raw.addGroups);
   const source = raw.source ?? 'manual';
-  const ingredients = (raw.ingredients ?? []).map((item, ingredientIndex) => {
+  const ingredients = orderedById(raw.ingredients).map((item, ingredientIndex) => {
     const audit = auditIngredient(item.name);
     return {
+      id: item.id,
       position: ingredientIndex + 1,
       name: item.name,
       amount: item.amount ?? null,
@@ -281,10 +297,12 @@ function normalizeLiveDish(raw, index) {
       issues: audit.issues,
     };
   });
-  const steps = (raw.steps ?? []).map((item) => ({ position: item.position, text: item.text }));
-  const addOns = (raw.addGroups ?? []).flatMap((group) => (group.options ?? []).map((option, optionIndex) => {
+  const steps = (raw.steps ?? []).map(({ id, position, text }) => ({ id, position, text })).sort((a, b) => a.position - b.position);
+  const addOns = groups.flatMap((group) => orderedById(group.options).map((option, optionIndex) => {
     const audit = auditIngredient(option.value);
     return {
+      id: option.id,
+      group_id: group.id,
       group_key: group.groupKey,
       position: optionIndex + 1,
       value: option.value,
@@ -293,20 +311,6 @@ function normalizeLiveDish(raw, index) {
       issues: audit.issues,
     };
   }));
-  const rawText = `${raw.id}|${raw.name}|${ingredients.map((item) => `${item.name}|${item.amount}|${item.unit}`).join('|')}|${steps.map((item) => item.text).join('|')}`;
-  const allergenKeys = [...new Set([...ingredients.flatMap((item) => item.allergen_keys), ...addOns.flatMap((item) => item.allergen_keys)])];
-  const flags = [];
-  if (!raw.name?.trim()) flags.push({ code: 'missing_name', severity: 'critical' });
-  if (!ingredients.length) flags.push({ code: 'missing_ingredients', severity: 'critical' });
-  if (!steps.length) flags.push({ code: 'missing_steps', severity: 'critical' });
-  if (ingredients.some((item) => item.amount === null || item.unit === null)) flags.push({ code: 'ingredient_amount_or_unit_missing', severity: 'high' });
-  if (ingredients.some((item) => item.issues.includes('ambiguous_ingredient_expression'))) flags.push({ code: 'ambiguous_ingredient_expression', severity: 'high' });
-  if (allergenKeys.length) flags.push({ code: 'potential_allergens_unverified', severity: 'high', details: allergenKeys });
-  const disposition = flags.some((item) => item.severity === 'critical')
-    ? 'exclude'
-    : flags.length
-      ? 'verify_human'
-      : 'migrate';
   return {
     id: raw.id ?? `live-${String(index + 1).padStart(4, '0')}`,
     name: raw.name,
@@ -323,14 +327,17 @@ function normalizeLiveDish(raw, index) {
     ingredients,
     steps,
     add_ons: addOns,
-    content_hash: sha256(rawText),
-    audit: {
-      flags,
-      potential_allergen_keys: allergenKeys,
-      disposition,
-      confidence: 'high_for_structural_findings_low_for_safety',
-    },
+    add_groups: groups.map(({ id, groupKey, label }) => ({ id, group_key: groupKey, label })),
+    images: orderedById(raw.images).map(({ id, createdAt, imageUrl }) => ({
+      id, created_at: createdAt, url_sha256: sha256(imageUrl),
+    })),
+    ...inspectDish(raw.name, ingredients, steps, addOns),
   };
+}
+
+export function liveSnapshot(rows) {
+  const dishes = orderedById(rows).map(normalizeLiveDish);
+  return { dishes, sourceHash: sha256(JSON.stringify(dishes)) };
 }
 
 function buildIngredientDictionary(dishes) {
@@ -557,7 +564,7 @@ function buildSourceRegistry() {
   ];
 }
 
-function buildDuplicateReport(dishes) {
+export function buildDuplicateReport(dishes) {
   const groups = [];
   const addGroups = (type, keyFn) => {
     const buckets = new Map();
@@ -575,8 +582,8 @@ function buildDuplicateReport(dishes) {
   addGroups('exact_content', (dish) => dish.content_hash);
   return {
     methods: [
-      'exact_name uses normalized case, whitespace, and punctuation-insensitive text.',
-      'exact_content uses the normalized title, ingredient strings, and step strings.',
+      'exact_name uses normalized case, apostrophes, and whitespace.',
+      'exact_content uses the normalized title, ingredients with quantities and optionality, ordered steps and grouped options.',
       'Near-duplicate semantic titles are not auto-merged and require reviewer confirmation.',
     ],
     duplicate_group_count: groups.length,
@@ -665,11 +672,26 @@ async function loadDishes(mode) {
   const { PrismaClient } = await import('@prisma/client');
   const prisma = new PrismaClient();
   try {
-    const dishes = await prisma.dish.findMany({
-      orderBy: { createdAt: 'asc' },
-      include: { ingredients: true, steps: true, addGroups: { include: { options: true } } },
-    });
-    return { dishes: dishes.map(normalizeLiveDish), sourceHash: sha256(JSON.stringify(dishes.map((dish) => dish.id))) };
+    const rows = await prisma.$transaction(async tx => {
+      await tx.$executeRaw`SET TRANSACTION READ ONLY`;
+      const orderBy = { id: 'asc' };
+      return tx.dish.findMany({
+        orderBy,
+        select: {
+          id: true, name: true, description: true, source: true, dishType: true, status: true, archivedAt: true,
+          ingredients: { orderBy, select: { id: true, name: true, amount: true, unit: true, optional: true } },
+          steps: { orderBy: { position: 'asc' }, select: { id: true, position: true, text: true } },
+          addGroups: { orderBy, select: {
+            id: true, groupKey: true, label: true,
+            options: { orderBy, select: { id: true, value: true } },
+          } },
+          images: { orderBy, select: { id: true, imageUrl: true, createdAt: true } },
+        },
+      });
+    }, { isolationLevel: 'RepeatableRead', timeout: 60000 });
+    return liveSnapshot(rows);
+  } catch {
+    throw new Error('Read-only inventory failed. Check the PostgreSQL connection and permissions.');
   } finally {
     await prisma.$disconnect();
   }
@@ -679,12 +701,30 @@ async function writeJson(outputDir, fileName, value) {
   await fs.writeFile(path.join(outputDir, fileName), `${JSON.stringify(value, null, 2)}\n`, 'utf8');
 }
 
+export async function privateDirectory(destination) {
+  if (typeof destination !== 'string' || !destination.trim() || !path.isAbsolute(destination)) {
+    throw new Error('Live export requires --out=/absolute/new-directory outside this checkout.');
+  }
+  const target = path.resolve(destination);
+  const parent = await fs.realpath(path.dirname(target));
+  const repository = await fs.realpath(root);
+  const relative = path.relative(repository, parent);
+  if (relative !== '..' && !relative.startsWith('..' + path.sep)) {
+    throw new Error('Choose a new directory outside this checkout.');
+  }
+  const directory = path.join(parent, path.basename(target));
+  await fs.mkdir(directory, { mode: 0o700 });
+  return directory;
+}
+
 async function main() {
   const args = parseArguments(process.argv);
   const mode = args.get('source') ?? 'seed';
-  const outputDir = path.resolve(String(args.get('out') ?? defaultOutputDir));
+  const outputDir = mode === 'live'
+    ? await privateDirectory(args.get('out'))
+    : path.resolve(String(args.get('out') ?? defaultOutputDir));
   const { dishes, sourceHash } = await loadDishes(mode);
-  await fs.mkdir(outputDir, { recursive: true });
+  if (mode === 'seed') await fs.mkdir(outputDir, { recursive: true });
   await writeJson(outputDir, 'existing-dishes.json', { generated_at: new Date().toISOString(), export_mode: mode, destructive_operations: [], dishes });
   await writeJson(outputDir, 'recipe-audit.json', dishes.map((dish) => ({ id: dish.id, name: dish.name, existing_labels: dish.existing_labels, categories: dish.categories, ingredient_count: dish.ingredients.length, step_count: dish.steps.length, flags: dish.audit.flags, potential_allergen_keys: dish.audit.potential_allergen_keys, disposition: dish.audit.disposition, confidence: dish.audit.confidence })));
   await writeJson(outputDir, 'ingredient-dictionary.json', buildIngredientDictionary(dishes));
@@ -695,10 +735,17 @@ async function main() {
   await writeJson(outputDir, 'duplicate-analysis.json', buildDuplicateReport(dishes));
   await writeJson(outputDir, 'data-quality-profile.json', buildDataQualityProfile(dishes));
   await writeJson(outputDir, 'audit-summary.json', summarize(dishes, mode, sourceHash));
+  if (mode === 'live') {
+    const checksums = {};
+    for (const file of (await fs.readdir(outputDir)).sort()) {
+      checksums[file] = sha256(await fs.readFile(path.join(outputDir, file)));
+    }
+    await writeJson(outputDir, 'checksums.sha256.json', checksums);
+  }
   console.log(JSON.stringify({ output_dir: outputDir, export_mode: mode, recipe_count: dishes.length, disposition_counts: summarize(dishes, mode, sourceHash).disposition_counts }));
 }
 
-main().catch((error) => {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main().catch((error) => {
   console.error(error.message);
   process.exitCode = 1;
 });

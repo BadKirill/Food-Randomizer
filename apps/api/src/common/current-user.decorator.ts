@@ -1,4 +1,8 @@
-import { createParamDecorator, ExecutionContext, UnauthorizedException } from '@nestjs/common';
+import {
+  createParamDecorator,
+  ExecutionContext,
+  UnauthorizedException,
+} from '@nestjs/common';
 
 export type AuthUser = {
   id: string;
@@ -14,4 +18,3 @@ export const CurrentUser = createParamDecorator(
     return request.authUser;
   },
 );
-

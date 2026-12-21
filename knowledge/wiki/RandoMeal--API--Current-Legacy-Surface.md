@@ -18,9 +18,9 @@ Authority: **current-code-over-legacy-docs**
 - `apps/api/src/modules/auth/auth.controller.ts` — 3 HTTP routes: POST /auth/register, POST /auth/login, POST /auth/logout. Sections: apps/api/src/modules/auth/auth.controller.ts (L1–43); AuthController (L19–43)
 - `apps/api/src/modules/dishes/dishes.controller.ts` — 6 HTTP routes: POST /dishes, GET /dishes, GET /dishes/:dishId, PATCH /dishes/:dishId, DELETE /dishes/:dishId, POST /dishes/:dishId/unarchive. Sections: apps/api/src/modules/dishes/dishes.controller.ts (L1–197); DishesController (L50–197)
 - `apps/api/src/modules/health/health.controller.ts` — 1 HTTP route: GET /health. Sections: apps/api/src/modules/health/health.controller.ts (L1–14); HealthController (L4–14)
-- `apps/api/src/modules/randomizer/randomizer.controller.ts` — 2 HTTP routes: GET /random, POST /random/next. Sections: apps/api/src/modules/randomizer/randomizer.controller.ts (L1–39); RandomizerController (L14–39)
+- `apps/api/src/modules/randomizer/randomizer.controller.ts` — 2 HTTP routes: GET /random, POST /random/next. Sections: apps/api/src/modules/randomizer/randomizer.controller.ts (L1–42); RandomizerController (L17–42)
 - `docs/api-spec.md` — 17 indexed sections: API Spec (v1 draft), Health, `GET /health`, Dishes, `POST /dishes`, …. Sections: docs/api-spec.md (L1–89); API Spec (v1 draft) (L1–89); Health (L5–8); `GET /health` (L6–8); Dishes (L9–22); `POST /dishes` (L10–12); `GET /dishes/:dishId` (L13–17); `GET /dishes` (L18–22)
-- `scripts/test-mobile-api-contract.mjs` — javascript file test-mobile-api-contract.mjs. Sections: scripts/test-mobile-api-contract.mjs (L1–98)
+- `scripts/test-mobile-api-contract.mjs` — javascript file test-mobile-api-contract.mjs. Sections: scripts/test-mobile-api-contract.mjs (L1–93)
 
 ## Graph relations
 

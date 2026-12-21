@@ -13,10 +13,16 @@ async function parseApiError(response: Response): Promise<string | null> {
   }
 }
 
+export class ApiError extends Error {
+  constructor(readonly status: number, message: string) {
+    super(message);
+  }
+}
+
 async function readJson<T>(response: Response, fallback: string): Promise<T> {
   if (!response.ok) {
     const apiMessage = await parseApiError(response);
-    throw new Error(apiMessage ?? `${fallback}: ${response.status}`);
+    throw new ApiError(response.status, apiMessage ?? `${fallback}: ${response.status}`);
   }
   return (await response.json()) as T;
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-08-27T17:37:13.837Z",
+  "generated_at": "2026-12-21T02:05:31.079Z",
   "export_mode": "seed",
   "source_file": "apps/api/prisma/seed.js",
-  "source_sha256": "363799fdcdaa0252f7b7631a89aafcccb444f3f890512ea70a6e9d2b2925f3a0",
+  "source_sha256": "8d41e6409a72347b694e6f265149a6bc6bc77cd3be34b0aeb775307e72487ff8",
   "recipe_count": 34,
   "disposition_counts": {
     "migrate": 0,

@@ -1,5 +1,6 @@
 import { Logger, ValidationPipe } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
+import type { NestExpressApplication } from '@nestjs/platform-express';
 import { AppModule } from './app.module';
 
 function parseCorsOrigins(value?: string): string[] {
@@ -20,11 +21,11 @@ function assertRequiredEnv() {
 
 async function bootstrap() {
   assertRequiredEnv();
-  const app = await NestFactory.create(AppModule, {
+  const app = await NestFactory.create<NestExpressApplication>(AppModule, {
     bufferLogs: true,
   });
   const logger = new Logger('Bootstrap');
-  app.getHttpAdapter().getInstance().set('trust proxy', 1);
+  app.set('trust proxy', 1);
 
   app.useGlobalPipes(
     new ValidationPipe({
@@ -45,4 +46,10 @@ async function bootstrap() {
   logger.log(`API listening on port ${port}`);
 }
 
-bootstrap();
+bootstrap().catch(() => {
+  Logger.error(
+    'API startup failed. Check environment and database connectivity.',
+    'Bootstrap',
+  );
+  process.exitCode = 1;
+});

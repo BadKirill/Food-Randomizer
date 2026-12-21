@@ -214,7 +214,7 @@ describe('API endpoints (e2e)', () => {
 
     expect(Array.isArray(response.body)).toBe(true);
     expect(response.body).toHaveLength(1);
-    expect(response.body[0].dishType).toBe('vegan');
+    expect(response.body).toHaveProperty('0.dishType', 'vegan');
     expect(dishesRepositoryMock.listApprovedBasic).toHaveBeenCalledWith(
       'vegan',
       'active',
@@ -268,9 +268,13 @@ describe('API endpoints (e2e)', () => {
       .send({ email: 'not-an-email', password: 'short' })
       .expect(400);
 
-    expect(response.body.error).toBe('Validation failed');
-    expect(response.body.message).toBe('Please check the submitted fields.');
-    expect(response.body.details).toEqual(
+    expect(response.body).toHaveProperty('error', 'Validation failed');
+    expect(response.body).toHaveProperty(
+      'message',
+      'Please check the submitted fields.',
+    );
+    expect(response.body).toHaveProperty(
+      'details',
       expect.arrayContaining([expect.objectContaining({ field: 'email' })]),
     );
   });
@@ -305,7 +309,7 @@ describe('API endpoints (e2e)', () => {
       })
       .expect(201);
 
-    expect(response.body.name).toBe('Tofu Bowl');
+    expect(response.body).toHaveProperty('name', 'Tofu Bowl');
     expect(dishesRepositoryMock.createDish).toHaveBeenCalled();
   });
 
@@ -335,7 +339,7 @@ describe('API endpoints (e2e)', () => {
       .set('Authorization', 'Bearer test-session-token')
       .expect(200);
 
-    expect(response.body.id).toBe('dish-1');
+    expect(response.body).toHaveProperty('id', 'dish-1');
     expect(dishesRepositoryMock.archiveDish).toHaveBeenCalledWith(
       'dish-1',
       'user-1',
@@ -348,8 +352,8 @@ describe('API endpoints (e2e)', () => {
       .set('Authorization', 'Bearer test-session-token')
       .expect(200);
 
-    expect(response.body.id).toBe('dish-1');
-    expect(response.body.archivedAt).toBeNull();
+    expect(response.body).toHaveProperty('id', 'dish-1');
+    expect(response.body).toHaveProperty('archivedAt', null);
     expect(dishesRepositoryMock.unarchiveDish).toHaveBeenCalledWith(
       'dish-1',
       'user-1',
@@ -376,7 +380,7 @@ describe('API endpoints (e2e)', () => {
       })
       .expect(201);
 
-    expect(response.body.dish.dishType).toBe('vegan');
+    expect(response.body).toHaveProperty('dish.dishType', 'vegan');
     expect(dishesRepositoryMock.findApprovedWithRelations).toHaveBeenCalledWith(
       'vegan',
     );
@@ -400,7 +404,7 @@ describe('API endpoints (e2e)', () => {
       .get('/random?dishType=vegan&cooldownClicks=4')
       .expect(200);
 
-    expect(response.body.dish.dishType).toBe('vegan');
+    expect(response.body).toHaveProperty('dish.dishType', 'vegan');
     expect(dishesRepositoryMock.findApprovedWithRelations).toHaveBeenCalledWith(
       'vegan',
     );
@@ -419,6 +423,6 @@ describe('API endpoints (e2e)', () => {
       })
       .expect(404);
 
-    expect(response.body.message).toBe('No dishes available');
+    expect(response.body).toHaveProperty('message', 'No dishes available');
   });
 });

@@ -1,3 +1,5 @@
+import '../prisma/check-fixtures.cjs';
+import { z } from 'zod';
 import { INestApplication } from '@nestjs/common';
 import { Test } from '@nestjs/testing';
 import request from 'supertest';
@@ -5,9 +7,10 @@ import { App } from 'supertest/types';
 import { AppModule } from '../src/app.module';
 import { PrismaService } from '../src/prisma/prisma.service';
 
-const describeIfDatabase = process.env.DATABASE_URL ? describe : describe.skip;
+const session = z.object({ token: z.string().min(1) });
+const dish = z.object({ id: z.string().min(1) });
 
-describeIfDatabase('API real e2e (api -> db -> api)', () => {
+describe('API real e2e (api -> db -> api)', () => {
   let app: INestApplication<App>;
   let prisma: PrismaService;
 
@@ -50,7 +53,7 @@ describeIfDatabase('API real e2e (api -> db -> api)', () => {
       .send({ email, password })
       .expect(201);
 
-    const token = registerRes.body.token as string;
+    const token = session.parse(registerRes.body).token;
     expect(token).toBeTruthy();
 
     const createRes = await request(app.getHttpServer())
@@ -66,13 +69,15 @@ describeIfDatabase('API real e2e (api -> db -> api)', () => {
       })
       .expect(201);
 
-    const dishId = createRes.body.id as string;
+    const dishId = dish.parse(createRes.body).id;
 
     const listRes = await request(app.getHttpServer())
       .get('/dishes?archived=all')
       .set('Authorization', `Bearer ${token}`)
       .expect(200);
-    expect(listRes.body.some((d: { id: string }) => d.id === dishId)).toBe(true);
+    expect(listRes.body).toContainEqual(
+      expect.objectContaining({ id: dishId }),
+    );
 
     const randomRes = await request(app.getHttpServer())
       .post('/random/next')
@@ -80,7 +85,7 @@ describeIfDatabase('API real e2e (api -> db -> api)', () => {
       .send({ cooldownClicks: 4, dishType: 'vegan' })
       .expect(201);
 
-    expect(randomRes.body.dish.id).toBe(dishId);
+    expect(randomRes.body).toHaveProperty('dish.id', dishId);
 
     await request(app.getHttpServer())
       .delete(`/dishes/${dishId}`)
@@ -106,7 +111,7 @@ describeIfDatabase('API real e2e (api -> db -> api)', () => {
     const publicRandomRes = await request(app.getHttpServer())
       .get('/random?dishType=vegan')
       .expect(200);
-    expect(publicRandomRes.body.dish.id).toBe(dishId);
+    expect(publicRandomRes.body).toHaveProperty('dish.id', dishId);
   });
 
   it('enforces ownership: another user cannot archive dish', async () => {
@@ -122,7 +127,7 @@ describeIfDatabase('API real e2e (api -> db -> api)', () => {
 
     const createRes = await request(app.getHttpServer())
       .post('/dishes')
-      .set('Authorization', `Bearer ${owner.body.token}`)
+      .set('Authorization', `Bearer ${session.parse(owner.body).token}`)
       .send({
         name: 'Owned Dish',
         dishType: 'vegan',
@@ -133,10 +138,13 @@ describeIfDatabase('API real e2e (api -> db -> api)', () => {
       .expect(201);
 
     const denied = await request(app.getHttpServer())
-      .delete(`/dishes/${createRes.body.id}`)
-      .set('Authorization', `Bearer ${attacker.body.token}`)
+      .delete(`/dishes/${dish.parse(createRes.body).id}`)
+      .set('Authorization', `Bearer ${session.parse(attacker.body).token}`)
       .expect(403);
 
-    expect(denied.body?.message).toBe('Only the creator can edit or archive this dish');
+    expect(denied.body).toHaveProperty(
+      'message',
+      'Only the creator can edit or archive this dish',
+    );
   });
 });
